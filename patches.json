@@ -1,7 +1,7 @@
 {
- "builtAt": 1795884784457,
- "name": "pla",
- "title": "pla · 词条更新：最近加了 拾光集 神经漫游指南、拾光集 克苏鲁神话迷宫、拾光集 蒸汽迷城 等",
+ "builtAt": 1795885051353,
+ "name": "plb",
+ "title": "plb · 词条更新：最近加了 拾光集 香榭云庭、拾光集 栖云雅舍、拾光集 神经漫游指南 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,46 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-dd7d6be409",
+   "name": "香榭云庭",
+   "shop": "拾光集",
+   "series": "10.0",
+   "films": "",
+   "desc": "云栖雅境系列",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "阿拉丹",
+   "src": "宣传图（用户 11-29 发）"
+  },
+  {
+   "_id": "xhs-9fc5c19636",
+   "name": "栖云雅舍",
+   "shop": "拾光集",
+   "series": "10.0",
+   "films": "",
+   "desc": "云栖雅境系列",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "阿拉丹",
+   "src": "宣传图（用户 11-29 发）"
   },
   {
    "_id": "xhs-5aadf9351a",
