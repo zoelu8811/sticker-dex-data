@@ -1,7 +1,7 @@
 {
- "builtAt": 1795961539426,
- "name": "pmc",
- "title": "pmc · 词条更新：最近加了 宝星文化 海港集市、宝星文化 鲸字号、宝星文化 周末去逛逛 等",
+ "builtAt": 1795961612734,
+ "name": "pmd",
+ "title": "pmd · 词条更新：最近加了 宝星文化 渔港集市、宝星文化 海港集市、宝星文化 鲸字号 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,26 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-869d15d7f0",
+   "name": "渔港集市",
+   "shop": "宝星文化",
+   "series": "6.0",
+   "films": "",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "参考图 24×32",
+   "sheets": "PET 贴纸 ×4",
+   "fit": "",
+   "craft": "柔板特油印刷，卷筒刀模，印刷式模切",
+   "pieces": "",
+   "artist": "",
+   "src": "商品详情图（用户 11-29 发）"
   },
   {
    "_id": "xhs-8aa69f3850",
