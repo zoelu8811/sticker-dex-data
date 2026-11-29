@@ -1,7 +1,7 @@
 {
- "builtAt": 1795924104261,
- "name": "plg",
- "title": "plg · 词条更新：最近加了 米糯米 上街赶早、米糯米 冬夜小镇、米糯米 心动小镇 等",
+ "builtAt": 1795924986107,
+ "name": "plh",
+ "title": "plh · 词条更新：最近加了 米糯米 上街赶早、米糯米 冬夜小镇、米糯米 心动小镇 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -6605,26 +6605,6 @@
    "note": "7.0 上架"
   },
   {
-   "key": "d39fb8b883dab2c05",
-   "shop": "艺蓝",
-   "name": "兔兔面包店",
-   "start": 1795838400000,
-   "end": null,
-   "platform": "抖音",
-   "price": "",
-   "note": "上架"
-  },
-  {
-   "key": "d9f7441fa7ed31bd5",
-   "shop": "艺蓝",
-   "name": "兔兔魔法屋",
-   "start": 1795838400000,
-   "end": null,
-   "platform": "抖音",
-   "price": "",
-   "note": "上架"
-  },
-  {
    "key": "dc53f40775c92721f",
    "shop": "三脚喵",
    "name": "猫之来信",
@@ -6813,16 +6793,6 @@
    "platform": "抖音",
    "price": "",
    "note": "6.0 补货"
-  },
-  {
-   "key": "dd8ac6bf2a61094ac",
-   "shop": "十一玖",
-   "name": "雪河至怪",
-   "start": 1795950000000,
-   "end": null,
-   "platform": "抖音",
-   "price": "",
-   "note": "7.0 补货"
   },
   {
    "key": "de424a570dc9e2c94",
@@ -7092,7 +7062,7 @@
    "end": null,
    "platform": "抖音",
    "price": "",
-   "note": "上架"
+   "note": "7.0 上架"
   }
  ],
  "dropsBySeries": [
