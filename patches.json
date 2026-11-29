@@ -1,7 +1,7 @@
 {
- "builtAt": 1795923735424,
- "name": "pld",
- "title": "pld · 词条更新：最近加了 满月 无畏生长、满月 非标准答案、满月 芭蕾絮语 等",
+ "builtAt": 1795923914411,
+ "name": "ple",
+ "title": "ple · 词条更新：最近加了 米糯米 冬夜小镇、米糯米 心动小镇、满月 无畏生长 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,46 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-a7b10e7aa7",
+   "name": "冬夜小镇",
+   "shop": "米糯米",
+   "series": "1.0",
+   "films": "特油亮膜",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "13.8",
+   "size": "示意图 295×194mm，场景背卡 269×194mm",
+   "sheets": "示意图 ×1 + 场景背卡 ×1 + 特油亮膜贴纸 ×3 + 辅助贴 ×1",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 米糯米文创商品页（用户 11-29 发）"
+  },
+  {
+   "_id": "xhs-5b843e252b",
+   "name": "心动小镇",
+   "shop": "米糯米",
+   "series": "1.0",
+   "films": "特油亮膜",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "13.8",
+   "size": "示意图 295×194mm，场景背卡 269×194mm",
+   "sheets": "示意图 ×1 + 场景背卡 ×1 + 特油亮膜贴纸 ×3 + 辅助贴 ×1",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 米糯米文创商品页（用户 11-29 发）"
   },
   {
    "_id": "xhs-8c92b208b9",
