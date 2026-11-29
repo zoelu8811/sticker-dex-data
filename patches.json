@@ -1,7 +1,7 @@
 {
- "builtAt": 1795941632901,
- "name": "plu",
- "title": "plu · 词条更新：最近加了 大宝贝 茶餐厅、大宝贝 台湾夜市、大宝贝 日本寿司 等",
+ "builtAt": 1795941975204,
+ "name": "plv",
+ "title": "plv · 词条更新：最近加了 大宝贝 茶餐厅、大宝贝 台湾夜市、大宝贝 日本寿司 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1448,9 +1448,9 @@
    "_id": "xhs-4dfda9e20b",
    "name": "海滩野餐",
    "shop": "大宝贝",
-   "series": "美食系列",
+   "series": "1.0",
    "films": "",
-   "desc": "",
+   "desc": "美食系列 Delicious Diaries",
    "official": false,
    "type": "",
    "set": "",
@@ -1468,9 +1468,9 @@
    "_id": "xhs-d529851989",
    "name": "下午茶",
    "shop": "大宝贝",
-   "series": "美食系列",
+   "series": "1.0",
    "films": "",
-   "desc": "",
+   "desc": "美食系列 Delicious Diaries",
    "official": false,
    "type": "",
    "set": "",
@@ -1488,9 +1488,9 @@
    "_id": "xhs-e850e943c5",
    "name": "快乐冰箱",
    "shop": "大宝贝",
-   "series": "美食系列",
+   "series": "1.0",
    "films": "",
-   "desc": "",
+   "desc": "美食系列 Delicious Diaries",
    "official": false,
    "type": "",
    "set": "",
@@ -7377,7 +7377,17 @@
    "shop": "大宝贝",
    "name": "快乐冰箱",
    "data": {
+    "series": "1.0"
+   },
+   "expect": {
     "series": "美食系列"
+   }
+  },
+  {
+   "shop": "大宝贝",
+   "name": "快乐冰箱",
+   "data": {
+    "series": "1.0"
    },
    "expect": {
     "series": "Delicious Diaries"
@@ -7387,7 +7397,17 @@
    "shop": "大宝贝",
    "name": "下午茶",
    "data": {
+    "series": "1.0"
+   },
+   "expect": {
     "series": "美食系列"
+   }
+  },
+  {
+   "shop": "大宝贝",
+   "name": "下午茶",
+   "data": {
+    "series": "1.0"
    },
    "expect": {
     "series": "Delicious Diaries"
@@ -7397,7 +7417,17 @@
    "shop": "大宝贝",
    "name": "海滩野餐",
    "data": {
+    "series": "1.0"
+   },
+   "expect": {
     "series": "美食系列"
+   }
+  },
+  {
+   "shop": "大宝贝",
+   "name": "海滩野餐",
+   "data": {
+    "series": "1.0"
    },
    "expect": {
     "series": "Delicious Diaries"
