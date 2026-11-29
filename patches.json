@@ -1,7 +1,7 @@
 {
- "builtAt": 1795923914411,
- "name": "ple",
- "title": "ple · 词条更新：最近加了 米糯米 冬夜小镇、米糯米 心动小镇、满月 无畏生长 等",
+ "builtAt": 1795924032793,
+ "name": "plf",
+ "title": "plf · 词条更新：最近加了 米糯米 上班赶早、米糯米 冬夜小镇、米糯米 心动小镇 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,26 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-6088c8442e",
+   "name": "上班赶早",
+   "shop": "米糯米",
+   "series": "3.0",
+   "films": "",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "13.9",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "用户 11-29 告知"
   },
   {
    "_id": "xhs-a7b10e7aa7",
@@ -7044,9 +7064,9 @@
    "note": "3.0 爆品补货"
   },
   {
-   "key": "d0e9069307e943a53",
+   "key": "d784c95b87c2db894",
    "shop": "米糯米",
-   "name": "上街赶早",
+   "name": "上班赶早",
    "start": 1796040000000,
    "end": null,
    "platform": "抖音",
