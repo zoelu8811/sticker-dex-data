@@ -1,7 +1,7 @@
 {
- "builtAt": 1795961834357,
- "name": "pmf",
- "title": "pmf · 词条更新：最近加了 宝星文化 周末广场、宝星文化 网事如烟、宝星文化 玩具乐园 等",
+ "builtAt": 1795962594266,
+ "name": "pmg",
+ "title": "pmg · 词条更新：最近加了 薄荷小财文创 小猫圆舞曲、薄荷小财文创 摇尾巴俱乐部、宝星文化 周末广场 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,46 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-f8dafde35d",
+   "name": "小猫圆舞曲",
+   "shop": "薄荷小财文创",
+   "series": "",
+   "films": "",
+   "desc": "浅紫色 / 米白色",
+   "official": false,
+   "type": "工具",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "小红书 薄荷小财文创（用户 11-29 发）"
+  },
+  {
+   "_id": "xhs-5e34aaa756",
+   "name": "摇尾巴俱乐部",
+   "shop": "薄荷小财文创",
+   "series": "",
+   "films": "",
+   "desc": "浅紫色 / 米白色",
+   "official": false,
+   "type": "工具",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "小红书 薄荷小财文创（用户 11-29 发）"
   },
   {
    "_id": "xhs-faec91c538",
@@ -8854,6 +8894,26 @@
    "platform": "抖音",
    "price": "12.9",
    "note": "开售"
+  },
+  {
+   "key": "d7f6fad4ccdb3c941",
+   "shop": "薄荷小财文创",
+   "name": "摇尾巴俱乐部",
+   "start": 1796011200000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "镊子上架"
+  },
+  {
+   "key": "d9040947559a39f07",
+   "shop": "薄荷小财文创",
+   "name": "小猫圆舞曲",
+   "start": 1796011200000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "镊子上架"
   }
  ],
  "dropsBySeries": [
