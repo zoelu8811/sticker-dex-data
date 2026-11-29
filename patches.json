@@ -1,7 +1,7 @@
 {
- "builtAt": 1795941975204,
- "name": "plv",
- "title": "plv · 词条更新：最近加了 大宝贝 茶餐厅、大宝贝 台湾夜市、大宝贝 日本寿司 等",
+ "builtAt": 1795942002266,
+ "name": "plw",
+ "title": "plw · 词条更新：最近加了 大宝贝 茶餐厅、大宝贝 台湾夜市、大宝贝 日本寿司 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1108,7 +1108,7 @@
    "_id": "xhs-4dcfaf18de",
    "name": "茶餐厅",
    "shop": "大宝贝",
-   "series": "3.0",
+   "series": "美食系列3.0",
    "films": "",
    "desc": "美食系列 Delicious Diaries",
    "official": false,
@@ -1128,7 +1128,7 @@
    "_id": "xhs-3d13086806",
    "name": "台湾夜市",
    "shop": "大宝贝",
-   "series": "3.0",
+   "series": "美食系列3.0",
    "films": "",
    "desc": "美食系列 Delicious Diaries",
    "official": false,
@@ -1148,7 +1148,7 @@
    "_id": "xhs-ca2868c202",
    "name": "日本寿司",
    "shop": "大宝贝",
-   "series": "3.0",
+   "series": "美食系列3.0",
    "films": "",
    "desc": "美食系列 Delicious Diaries",
    "official": false,
@@ -1168,7 +1168,7 @@
    "_id": "xhs-a82126a616",
    "name": "济州岛食物",
    "shop": "大宝贝",
-   "series": "3.0",
+   "series": "美食系列3.0",
    "films": "",
    "desc": "美食系列 Delicious Diaries",
    "official": false,
@@ -1328,7 +1328,7 @@
    "_id": "xhs-cc412499f2",
    "name": "娘惹菜",
    "shop": "大宝贝",
-   "series": "2.0",
+   "series": "美食系列2.0",
    "films": "",
    "desc": "美食系列 Delicious Diaries",
    "official": false,
@@ -1348,7 +1348,7 @@
    "_id": "xhs-3e83dc4829",
    "name": "法国大餐",
    "shop": "大宝贝",
-   "series": "2.0",
+   "series": "美食系列2.0",
    "films": "",
    "desc": "美食系列 Delicious Diaries",
    "official": false,
@@ -1368,7 +1368,7 @@
    "_id": "xhs-9260c78942",
    "name": "年夜饭",
    "shop": "大宝贝",
-   "series": "2.0",
+   "series": "美食系列2.0",
    "films": "",
    "desc": "美食系列 Delicious Diaries",
    "official": false,
@@ -1448,7 +1448,7 @@
    "_id": "xhs-4dfda9e20b",
    "name": "海滩野餐",
    "shop": "大宝贝",
-   "series": "1.0",
+   "series": "美食系列1.0",
    "films": "",
    "desc": "美食系列 Delicious Diaries",
    "official": false,
@@ -1468,7 +1468,7 @@
    "_id": "xhs-d529851989",
    "name": "下午茶",
    "shop": "大宝贝",
-   "series": "1.0",
+   "series": "美食系列1.0",
    "films": "",
    "desc": "美食系列 Delicious Diaries",
    "official": false,
@@ -1488,7 +1488,7 @@
    "_id": "xhs-e850e943c5",
    "name": "快乐冰箱",
    "shop": "大宝贝",
-   "series": "1.0",
+   "series": "美食系列1.0",
    "films": "",
    "desc": "美食系列 Delicious Diaries",
    "official": false,
@@ -7377,7 +7377,17 @@
    "shop": "大宝贝",
    "name": "快乐冰箱",
    "data": {
+    "series": "美食系列1.0"
+   },
+   "expect": {
     "series": "1.0"
+   }
+  },
+  {
+   "shop": "大宝贝",
+   "name": "快乐冰箱",
+   "data": {
+    "series": "美食系列1.0"
    },
    "expect": {
     "series": "美食系列"
@@ -7387,7 +7397,7 @@
    "shop": "大宝贝",
    "name": "快乐冰箱",
    "data": {
-    "series": "1.0"
+    "series": "美食系列1.0"
    },
    "expect": {
     "series": "Delicious Diaries"
@@ -7397,7 +7407,17 @@
    "shop": "大宝贝",
    "name": "下午茶",
    "data": {
+    "series": "美食系列1.0"
+   },
+   "expect": {
     "series": "1.0"
+   }
+  },
+  {
+   "shop": "大宝贝",
+   "name": "下午茶",
+   "data": {
+    "series": "美食系列1.0"
    },
    "expect": {
     "series": "美食系列"
@@ -7407,7 +7427,7 @@
    "shop": "大宝贝",
    "name": "下午茶",
    "data": {
-    "series": "1.0"
+    "series": "美食系列1.0"
    },
    "expect": {
     "series": "Delicious Diaries"
@@ -7417,7 +7437,17 @@
    "shop": "大宝贝",
    "name": "海滩野餐",
    "data": {
+    "series": "美食系列1.0"
+   },
+   "expect": {
     "series": "1.0"
+   }
+  },
+  {
+   "shop": "大宝贝",
+   "name": "海滩野餐",
+   "data": {
+    "series": "美食系列1.0"
    },
    "expect": {
     "series": "美食系列"
@@ -7427,10 +7457,80 @@
    "shop": "大宝贝",
    "name": "海滩野餐",
    "data": {
-    "series": "1.0"
+    "series": "美食系列1.0"
    },
    "expect": {
     "series": "Delicious Diaries"
+   }
+  },
+  {
+   "shop": "大宝贝",
+   "name": "年夜饭",
+   "data": {
+    "series": "美食系列2.0"
+   },
+   "expect": {
+    "series": "2.0"
+   }
+  },
+  {
+   "shop": "大宝贝",
+   "name": "法国大餐",
+   "data": {
+    "series": "美食系列2.0"
+   },
+   "expect": {
+    "series": "2.0"
+   }
+  },
+  {
+   "shop": "大宝贝",
+   "name": "娘惹菜",
+   "data": {
+    "series": "美食系列2.0"
+   },
+   "expect": {
+    "series": "2.0"
+   }
+  },
+  {
+   "shop": "大宝贝",
+   "name": "济州岛食物",
+   "data": {
+    "series": "美食系列3.0"
+   },
+   "expect": {
+    "series": "3.0"
+   }
+  },
+  {
+   "shop": "大宝贝",
+   "name": "日本寿司",
+   "data": {
+    "series": "美食系列3.0"
+   },
+   "expect": {
+    "series": "3.0"
+   }
+  },
+  {
+   "shop": "大宝贝",
+   "name": "台湾夜市",
+   "data": {
+    "series": "美食系列3.0"
+   },
+   "expect": {
+    "series": "3.0"
+   }
+  },
+  {
+   "shop": "大宝贝",
+   "name": "茶餐厅",
+   "data": {
+    "series": "美食系列3.0"
+   },
+   "expect": {
+    "series": "3.0"
    }
   }
  ],
