@@ -1,7 +1,7 @@
 {
- "builtAt": 1795940847565,
- "name": "pls",
- "title": "pls · 词条更新：最近加了 大宝贝 豪门聚餐日、大宝贝 黑猫的家、大宝贝 猫咪学校 等",
+ "builtAt": 1795941364220,
+ "name": "plt",
+ "title": "plt · 词条更新：最近加了 大宝贝 豪门聚餐日、大宝贝 黑猫的家、大宝贝 猫咪学校 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1368,7 +1368,7 @@
    "_id": "xhs-4dfda9e20b",
    "name": "海滩野餐",
    "shop": "大宝贝",
-   "series": "Delicious Diaries",
+   "series": "美食系列",
    "films": "",
    "desc": "",
    "official": false,
@@ -1388,7 +1388,7 @@
    "_id": "xhs-d529851989",
    "name": "下午茶",
    "shop": "大宝贝",
-   "series": "Delicious Diaries",
+   "series": "美食系列",
    "films": "",
    "desc": "",
    "official": false,
@@ -1408,7 +1408,7 @@
    "_id": "xhs-e850e943c5",
    "name": "快乐冰箱",
    "shop": "大宝贝",
-   "series": "Delicious Diaries",
+   "series": "美食系列",
    "films": "",
    "desc": "",
    "official": false,
@@ -7291,6 +7291,36 @@
    },
    "expect": {
     "name": "角落物语·咖啡隅"
+   }
+  },
+  {
+   "shop": "大宝贝",
+   "name": "快乐冰箱",
+   "data": {
+    "series": "美食系列"
+   },
+   "expect": {
+    "series": "Delicious Diaries"
+   }
+  },
+  {
+   "shop": "大宝贝",
+   "name": "下午茶",
+   "data": {
+    "series": "美食系列"
+   },
+   "expect": {
+    "series": "Delicious Diaries"
+   }
+  },
+  {
+   "shop": "大宝贝",
+   "name": "海滩野餐",
+   "data": {
+    "series": "美食系列"
+   },
+   "expect": {
+    "series": "Delicious Diaries"
    }
   }
  ],
