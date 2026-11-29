@@ -1,7 +1,7 @@
 {
- "builtAt": 1795927353408,
- "name": "pln",
- "title": "pln · 词条更新：最近加了 微屿计划 木屋雪夜、微屿计划 壹人居、微屿计划 美好配送站 等",
+ "builtAt": 1795929775804,
+ "name": "plo",
+ "title": "plo · 词条更新：最近加了 子亦文创 堆堆杂货铺方形本、微屿计划 木屋雪夜、微屿计划 壹人居 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,26 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-8e88dd9a7b",
+   "name": "堆堆杂货铺方形本",
+   "shop": "子亦文创",
+   "series": "11.0",
+   "films": "",
+   "desc": "含 冰淇淋店、乐器店、裁缝铺、水果超市、爱宠店、文具店、占卜店、植物店",
+   "official": false,
+   "type": "合集本",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "",
+   "sheets": "8 款店铺场景，16 张 PET 贴纸",
+   "fit": "",
+   "craft": "无覆膜，刀版模切，全定位",
+   "pieces": "1000+",
+   "artist": "",
+   "src": "小红书 子亦图透（用户 11-29 发）"
   },
   {
    "_id": "xhs-7f1dd08fb2",
@@ -7475,6 +7495,16 @@
    "note": "3.0 爆品补货"
   },
   {
+   "key": "d39f2a697f98318d6",
+   "shop": "子亦文创",
+   "name": "堆堆杂货铺方形本",
+   "start": 1795946400000,
+   "end": null,
+   "platform": "抖音",
+   "price": "",
+   "note": "11.0 合集本上架"
+  },
+  {
    "key": "dd34f3d721d9a84d9",
    "shop": "十一玖",
    "name": "血河志怪",
@@ -7637,17 +7667,6 @@
    "platform": "抖音",
    "price": "",
    "note": "补货（下雪天的氛围感）"
-  },
-  {
-   "tool": false,
-   "key": "s3b4d95f04cb5885b",
-   "shop": "子亦文创",
-   "series": "11.0",
-   "start": 1795946400000,
-   "end": null,
-   "platform": "抖音",
-   "price": "",
-   "note": "11.0 合集本上架"
   },
   {
    "tool": false,
