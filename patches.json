@@ -1,7 +1,7 @@
 {
- "builtAt": 1795885051353,
- "name": "plb",
- "title": "plb · 词条更新：最近加了 拾光集 香榭云庭、拾光集 栖云雅舍、拾光集 神经漫游指南 等",
+ "builtAt": 1795923562898,
+ "name": "plc",
+ "title": "plc · 词条更新：最近加了 拾光集 香榭云庭、拾光集 栖云雅舍、拾光集 神经漫游指南 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -2265,9 +2265,9 @@
    "src": "商品页截图（用户 11-28 发）"
   },
   {
-   "_id": "xhs-9650fa1315",
+   "_id": "xhs-a8fd42e26d",
    "name": "漫游小巷",
-   "shop": "漫享时光",
+   "shop": "漫享时光文创",
    "series": "6.0",
    "films": "",
    "desc": "",
@@ -2285,9 +2285,9 @@
    "src": "商品页截图（用户 11-28 发）"
   },
   {
-   "_id": "xhs-08de1b5387",
+   "_id": "xhs-cd4ab9828b",
    "name": "风栖夏苑",
-   "shop": "漫享时光",
+   "shop": "漫享时光文创",
    "series": "6.0",
    "films": "",
    "desc": "",
@@ -2305,9 +2305,9 @@
    "src": "商品页截图（用户 11-28 发）"
   },
   {
-   "_id": "xhs-21fe76554e",
+   "_id": "xhs-1fac3e2860",
    "name": "庭院清夏",
-   "shop": "漫享时光",
+   "shop": "漫享时光文创",
    "series": "6.0",
    "films": "",
    "desc": "",
@@ -2325,9 +2325,9 @@
    "src": "商品页截图（用户 11-28 发）"
   },
   {
-   "_id": "xhs-aeca5dea09",
+   "_id": "xhs-d9468f50c0",
    "name": "星辰小筑",
-   "shop": "漫享时光",
+   "shop": "漫享时光文创",
    "series": "6.0",
    "films": "",
    "desc": "",
@@ -2345,9 +2345,9 @@
    "src": "商品页截图（用户 11-28 发）"
   },
   {
-   "_id": "xhs-5f31d728b3",
+   "_id": "xhs-507463636a",
    "name": "月纱萤梦",
-   "shop": "漫享时光",
+   "shop": "漫享时光文创",
    "series": "7.0",
    "films": "",
    "desc": "",
@@ -2365,9 +2365,9 @@
    "src": "商品页截图（用户 11-28 发）"
   },
   {
-   "_id": "xhs-0c81d64f41",
+   "_id": "xhs-08f65397a2",
    "name": "夏日小院",
-   "shop": "漫享时光",
+   "shop": "漫享时光文创",
    "series": "7.0",
    "films": "",
    "desc": "",
@@ -2385,9 +2385,9 @@
    "src": "商品页截图（用户 11-28 发）"
   },
   {
-   "_id": "xhs-a9dd9494d3",
+   "_id": "xhs-d1bb0399f1",
    "name": "绮梦收藏室",
-   "shop": "漫享时光",
+   "shop": "漫享时光文创",
    "series": "7.0",
    "films": "",
    "desc": "",
@@ -2405,9 +2405,9 @@
    "src": "商品页截图（用户 11-28 发）"
   },
   {
-   "_id": "xhs-f3c720ad23",
+   "_id": "xhs-c62d15b93d",
    "name": "南洋别院",
-   "shop": "漫享时光",
+   "shop": "漫享时光文创",
    "series": "7.0",
    "films": "",
    "desc": "",
@@ -2425,9 +2425,9 @@
    "src": "商品页截图（用户 11-28 发）"
   },
   {
-   "_id": "xhs-35b5be502f",
+   "_id": "xhs-d6ebed31ff",
    "name": "礼物派送站",
-   "shop": "漫享时光",
+   "shop": "漫享时光文创",
    "series": "7.0",
    "films": "",
    "desc": "",
@@ -5964,7 +5964,8 @@
   "语闲（有控生活馆）": "语闲",
   "慢一点": "慢一点文创",
   "又木": "又木文创",
-  "望月": "望月文创"
+  "望月": "望月文创",
+  "漫享时光": "漫享时光文创"
  },
  "dedupeShop": [
   "慢一点文创"
@@ -6941,6 +6942,16 @@
    "platform": "抖音",
    "price": "",
    "note": "3.0 爆品补货"
+  },
+  {
+   "key": "dd34f3d721d9a84d9",
+   "shop": "十一玖",
+   "name": "血河志怪",
+   "start": 1795950000000,
+   "end": null,
+   "platform": "抖音",
+   "price": "",
+   "note": "上架"
   }
  ],
  "dropsBySeries": [
@@ -7075,6 +7086,94 @@
    "platform": "抖音",
    "price": "",
    "note": "补货（下雪天的氛围感）"
+  },
+  {
+   "tool": false,
+   "key": "s3b4d95f04cb5885b",
+   "shop": "子亦文创",
+   "series": "11.0",
+   "start": 1795946400000,
+   "end": null,
+   "platform": "抖音",
+   "price": "",
+   "note": "11.0 合集本上架"
+  },
+  {
+   "tool": false,
+   "key": "s9794b7af3bf6c7da",
+   "shop": "十一玖",
+   "series": "6.0",
+   "start": 1795950000000,
+   "end": null,
+   "platform": "抖音",
+   "price": "",
+   "note": "6.0 上架"
+  },
+  {
+   "tool": false,
+   "key": "s8b1af1bc04cd3fd7",
+   "shop": "十一玖",
+   "series": "7.0",
+   "start": 1795950000000,
+   "end": null,
+   "platform": "抖音",
+   "price": "",
+   "note": "7.0 上架"
+  },
+  {
+   "tool": false,
+   "key": "sbbef5d4994c49010",
+   "shop": "纸次方",
+   "series": "39.0",
+   "start": 1795950900000,
+   "end": null,
+   "platform": "抖音",
+   "price": "",
+   "note": "补货"
+  },
+  {
+   "tool": false,
+   "key": "s69b98467dfa112cb",
+   "shop": "纸次方",
+   "series": "40.0",
+   "start": 1795950900000,
+   "end": null,
+   "platform": "抖音",
+   "price": "",
+   "note": "补货"
+  },
+  {
+   "tool": false,
+   "key": "s10c8f7eb0f1130bc",
+   "shop": "纸次方",
+   "series": "41.0",
+   "start": 1795950900000,
+   "end": null,
+   "platform": "抖音",
+   "price": "",
+   "note": "补货"
+  },
+  {
+   "tool": false,
+   "key": "s5abf9bf1071135e9",
+   "shop": "漫享时光文创",
+   "series": "5.0",
+   "start": 1796040000000,
+   "end": null,
+   "platform": "抖音",
+   "price": "",
+   "note": "5.0 上架（蔷薇的衣橱、林间小派对、魔女的家、柠檬小镇）"
+  },
+  {
+   "tool": false,
+   "key": "sfba85b2673041ae0",
+   "shop": "星眠",
+   "series": "6.0",
+   "start": 1796126400000,
+   "end": null,
+   "platform": "抖音",
+   "price": "",
+   "note": "6.0 上架"
   }
  ]
 }
