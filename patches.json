@@ -1,7 +1,7 @@
 {
- "builtAt": 1796057097030,
- "name": "pnf",
- "title": "pnf · 词条更新：最近加了 织纸间 客厅里的美好定格、织纸间 厨房里的秘密行动、织纸间 院子里的小团圆 等",
+ "builtAt": 1796057134747,
+ "name": "png",
+ "title": "png · 词条更新：最近加了 织纸间 最后的聚会、织纸间 星尘街区、织纸间 客厅里的美好定格 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,46 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-08a9d6e0fe",
+   "name": "最后的聚会",
+   "shop": "织纸间",
+   "series": "大侦探2.0",
+   "films": "特油",
+   "desc": "精刀刀模",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "21.9",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 织纸间 商品页截图（用户 12-02 发）"
+  },
+  {
+   "_id": "xhs-851f721b6c",
+   "name": "星尘街区",
+   "shop": "织纸间",
+   "series": "大侦探2.0",
+   "films": "特油",
+   "desc": "激光模切",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "21.9",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 织纸间 商品页截图（用户 12-02 发）"
   },
   {
    "_id": "xhs-703af63ec7",
