@@ -1,7 +1,7 @@
 {
- "builtAt": 1796057260107,
- "name": "pnj",
- "title": "pnj · 词条更新：最近加了 织纸间 花园秘境、织纸间 余晖旧梦、织纸间 邮件档案馆 等",
+ "builtAt": 1796057316806,
+ "name": "pnk",
+ "title": "pnk · 词条更新：最近加了 织纸间 魔法学院案、织纸间 古堡惊奇案、织纸间 花园秘境 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,46 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-bc60d3722a",
+   "name": "魔法学院案",
+   "shop": "织纸间",
+   "series": "大侦探1.0",
+   "films": "",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "织纸间 大侦探系列图片（用户 12-02 发）"
+  },
+  {
+   "_id": "xhs-15165ab7ac",
+   "name": "古堡惊奇案",
+   "shop": "织纸间",
+   "series": "大侦探1.0",
+   "films": "",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "织纸间 大侦探系列图片（用户 12-02 发）"
   },
   {
    "_id": "xhs-1b2c1e89e0",
