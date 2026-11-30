@@ -1,7 +1,7 @@
 {
- "builtAt": 1796057221496,
- "name": "pni",
- "title": "pni · 词条更新：最近加了 织纸间 邮件档案馆、织纸间 森林女巫的咖啡店、织纸间 绿植小屋 等",
+ "builtAt": 1796057260107,
+ "name": "pnj",
+ "title": "pnj · 词条更新：最近加了 织纸间 花园秘境、织纸间 余晖旧梦、织纸间 邮件档案馆 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,46 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-1b2c1e89e0",
+   "name": "花园秘境",
+   "shop": "织纸间",
+   "series": "5.0",
+   "films": "",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "织纸间 5.0 图片（用户 12-02 发）"
+  },
+  {
+   "_id": "xhs-333a879ce4",
+   "name": "余晖旧梦",
+   "shop": "织纸间",
+   "series": "5.0",
+   "films": "",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "织纸间 5.0 图片（用户 12-02 发）"
   },
   {
    "_id": "xhs-356f488d45",
