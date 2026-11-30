@@ -1,7 +1,7 @@
 {
- "builtAt": 1796042808076,
- "name": "pms",
- "title": "pms · 词条更新：最近加了 dokyou 敢敢小熊、dokyou 松塔小咪、dokyou 流萤粉兔 等",
+ "builtAt": 1796043522827,
+ "name": "pmt",
+ "title": "pmt · 词条更新：最近加了 dokyou 敢敢小熊、dokyou 松塔小咪、dokyou 流萤粉兔 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -9316,6 +9316,4066 @@
    },
    "expect": {
     "sheets": "背纸卡板×1 + 场景卡×1（哑膜）+ PET贴纸×3（数码特油亮膜）"
+   }
+  },
+  {
+   "shop": "舒里舒外工作室",
+   "name": "帽帽拾趣甜铺街",
+   "data": {
+    "size": "301×214mm"
+   },
+   "expect": {
+    "size": "造景卡301×214mm；背卡214×366.4mm"
+   }
+  },
+  {
+   "shop": "舒里舒外工作室",
+   "name": "空山遗境",
+   "data": {
+    "size": "301×214mm"
+   },
+   "expect": {
+    "size": "造景卡301×214mm；背卡214×351mm"
+   }
+  },
+  {
+   "shop": "纸间童话",
+   "name": "国风雅室",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "场景卡×1 + PET贴纸×3"
+   }
+  },
+  {
+   "shop": "时空工坊",
+   "name": "童年外婆家",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "白卡纸底板1张 + PET 2张"
+   }
+  },
+  {
+   "shop": "纸泡",
+   "name": "下班吧事务所",
+   "data": {
+    "sheets": "贴纸×4"
+   },
+   "expect": {
+    "sheets": "背卡×1 + 场景卡×1 + 贴纸页×4 + 辅助贴×1"
+   }
+  },
+  {
+   "shop": "一亩恬文创",
+   "name": "青瓦落雨时",
+   "data": {
+    "sheets": "贴纸×4"
+   },
+   "expect": {
+    "sheets": "贴纸×4 + 双面场景卡×1 + 氛围卡×1 + 辅助贴×1"
+   }
+  },
+  {
+   "shop": "一亩恬文创",
+   "name": "魔法师的白日幻梦",
+   "data": {
+    "sheets": "贴纸×4"
+   },
+   "expect": {
+    "sheets": "贴纸×4 + 双面场景卡×1 + 辅助贴×1"
+   }
+  },
+  {
+   "shop": "艺蓝",
+   "name": "海岸黄昏",
+   "data": {
+    "size": "27×17.5cm"
+   },
+   "expect": {
+    "size": "PET贴纸27×17.5cm（参考同系列，以实物为准）"
+   }
+  },
+  {
+   "shop": "艺蓝",
+   "name": "海岸黄昏",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "PET贴纸×3 + 双面场景卡×1 + 场景效果卡×1"
+   }
+  },
+  {
+   "shop": "艺蓝",
+   "name": "林间清晨",
+   "data": {
+    "size": "27×17.5cm"
+   },
+   "expect": {
+    "size": "PET贴纸27×17.5cm（参考同系列，以实物为准）"
+   }
+  },
+  {
+   "shop": "艺蓝",
+   "name": "林间清晨",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "PET贴纸×3 + 双面场景卡×1 + 场景效果卡×1"
+   }
+  },
+  {
+   "shop": "叁分间",
+   "name": "街角诗篇",
+   "data": {
+    "size": "140×996mm"
+   },
+   "expect": {
+    "size": "场景卡140×996mm（折叠款）"
+   }
+  },
+  {
+   "shop": "艺蓝",
+   "name": "农场的一天",
+   "data": {
+    "size": "30.2×21.6cm"
+   },
+   "expect": {
+    "size": "场景效果卡31×23cm；PET贴纸27×17.5cm；双面场景卡30.2×21.6cm"
+   }
+  },
+  {
+   "shop": "艺蓝",
+   "name": "农场的一天",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "PET贴纸×3 + 双面场景卡×1 + 场景效果卡×1"
+   }
+  },
+  {
+   "shop": "艺蓝",
+   "name": "动物园的一天",
+   "data": {
+    "size": "30.2×21.6cm"
+   },
+   "expect": {
+    "size": "场景效果卡31×23cm；PET贴纸27×17.5cm；双面场景卡30.2×21.6cm"
+   }
+  },
+  {
+   "shop": "艺蓝",
+   "name": "动物园的一天",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "PET贴纸×3 + 双面场景卡×1 + 场景效果卡×1"
+   }
+  },
+  {
+   "shop": "艺蓝",
+   "name": "我的厨房",
+   "data": {
+    "size": "29.6×19.6cm"
+   },
+   "expect": {
+    "size": "场景效果卡28×21cm；PET贴纸27×17.5cm；双面场景卡29.6×19.6cm"
+   }
+  },
+  {
+   "shop": "艺蓝",
+   "name": "我的厨房",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "PET贴纸×3 + 双面场景卡×1 + 场景效果卡×1"
+   }
+  },
+  {
+   "shop": "艺蓝",
+   "name": "我的房间",
+   "data": {
+    "size": "29.6×19.6cm"
+   },
+   "expect": {
+    "size": "场景效果卡28×21cm；PET贴纸27×17.5cm；双面场景卡29.6×19.6cm"
+   }
+  },
+  {
+   "shop": "艺蓝",
+   "name": "我的房间",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "PET贴纸×3 + 双面场景卡×1 + 场景效果卡×1"
+   }
+  },
+  {
+   "shop": "艺蓝",
+   "name": "小熊烘焙城堡",
+   "data": {
+    "size": "28.2×21cm"
+   },
+   "expect": {
+    "size": "场景效果卡33.9×25.2cm；PET贴纸27×17.5cm；双面场景卡28.2×21cm"
+   }
+  },
+  {
+   "shop": "艺蓝",
+   "name": "小熊烘焙城堡",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "PET贴纸×3 + 双面场景卡×1 + 场景效果卡×1"
+   }
+  },
+  {
+   "shop": "艺蓝",
+   "name": "小熊森系小屋",
+   "data": {
+    "size": "28.2×21cm"
+   },
+   "expect": {
+    "size": "场景效果卡33.9×25.2cm；PET贴纸27×17.5cm；双面场景卡28.2×21cm"
+   }
+  },
+  {
+   "shop": "艺蓝",
+   "name": "小熊森系小屋",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "PET贴纸×3 + 双面场景卡×1 + 场景效果卡×1"
+   }
+  },
+  {
+   "shop": "艺蓝",
+   "name": "绮梦之家",
+   "data": {
+    "size": "26.9×19.1cm"
+   },
+   "expect": {
+    "size": "场景效果卡28×21cm；PET贴纸27×17.5cm；双面场景卡26.9×19.1cm"
+   }
+  },
+  {
+   "shop": "艺蓝",
+   "name": "绮梦之家",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "PET贴纸×3 + 双面场景卡×1 + 场景效果卡×1"
+   }
+  },
+  {
+   "shop": "艺蓝",
+   "name": "汀上青芜宅",
+   "data": {
+    "size": "26.9×19.1cm"
+   },
+   "expect": {
+    "size": "场景效果卡28×21cm；PET贴纸27×17.5cm；双面场景卡26.9×19.1cm"
+   }
+  },
+  {
+   "shop": "艺蓝",
+   "name": "汀上青芜宅",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "PET贴纸×3 + 双面场景卡×1 + 场景效果卡×1"
+   }
+  },
+  {
+   "shop": "艺蓝",
+   "name": "房客的春",
+   "data": {
+    "size": "29.4×20.9cm"
+   },
+   "expect": {
+    "size": "场景效果卡35.5×24.5cm；PET贴纸27×17.5cm；双面场景卡29.4×20.9cm"
+   }
+  },
+  {
+   "shop": "艺蓝",
+   "name": "房客的春",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "PET贴纸×3 + 双面场景卡×1 + 场景效果卡×1"
+   }
+  },
+  {
+   "shop": "艺蓝",
+   "name": "房客的秋",
+   "data": {
+    "size": "29.4×20.9cm"
+   },
+   "expect": {
+    "size": "场景效果卡35.5×24.5cm；PET贴纸27×17.5cm；双面场景卡29.4×20.9cm"
+   }
+  },
+  {
+   "shop": "艺蓝",
+   "name": "房客的秋",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "PET贴纸×3 + 双面场景卡×1 + 场景效果卡×1"
+   }
+  },
+  {
+   "shop": "艺蓝",
+   "name": "旧物叙梦",
+   "data": {
+    "size": "24.9×18cm"
+   },
+   "expect": {
+    "size": "场景效果卡30.6×23cm（展开61.3×23cm）；PET贴纸27×17.5cm；双面场景卡24.9×18cm（展开49.7×18cm）"
+   }
+  },
+  {
+   "shop": "艺蓝",
+   "name": "旧物叙梦",
+   "data": {
+    "sheets": "PET×4"
+   },
+   "expect": {
+    "sheets": "PET贴纸×4 + 双面场景卡×1 + 场景效果卡×1"
+   }
+  },
+  {
+   "shop": "艺蓝",
+   "name": "深海小铺",
+   "data": {
+    "size": "24.9×18cm"
+   },
+   "expect": {
+    "size": "场景效果卡30.6×23cm（展开61.3×23cm）；PET贴纸27×17.5cm；双面场景卡24.9×18cm（展开49.7×18cm）"
+   }
+  },
+  {
+   "shop": "艺蓝",
+   "name": "深海小铺",
+   "data": {
+    "sheets": "PET×4"
+   },
+   "expect": {
+    "sheets": "PET贴纸×4 + 双面场景卡×1 + 场景效果卡×1"
+   }
+  },
+  {
+   "shop": "一亩恬文创",
+   "name": "玩偶补给站",
+   "data": {
+    "sheets": "贴纸×2"
+   },
+   "expect": {
+    "sheets": "贴纸×2 + 双面场景卡×1 + 辅助贴×1"
+   }
+  },
+  {
+   "shop": "一亩恬文创",
+   "name": "消失的礼服",
+   "data": {
+    "sheets": "贴纸×2"
+   },
+   "expect": {
+    "sheets": "贴纸×2 + 双面场景卡×1 + 辅助贴×1"
+   }
+  },
+  {
+   "shop": "雀麦",
+   "name": "挖宝藏",
+   "data": {
+    "sheets": "贴纸×4"
+   },
+   "expect": {
+    "sheets": "贴纸×4（20.4×26.2cm×2 + 20.4×18.6cm×2）+ 场景卡×1 + 折页参考图×1"
+   }
+  },
+  {
+   "shop": "雀麦",
+   "name": "幼儿园翻新中",
+   "data": {
+    "sheets": "贴纸×4"
+   },
+   "expect": {
+    "sheets": "贴纸×4（21×27.8cm×2 + 21×19cm×2）+ 场景卡×1 + 折页参考图×1"
+   }
+  },
+  {
+   "shop": "雀麦",
+   "name": "热闹市集",
+   "data": {
+    "sheets": "贴纸×4"
+   },
+   "expect": {
+    "sheets": "贴纸×4（21×29.1cm×2 + 21×24.5cm×2）+ 场景卡×1 + 折页参考图×1"
+   }
+  },
+  {
+   "shop": "雀麦",
+   "name": "萨瓦迪卡",
+   "data": {
+    "sheets": "贴纸×4"
+   },
+   "expect": {
+    "sheets": "贴纸×4（20.4×28.6cm×2 + 20.4×20.6cm×2）+ 场景卡×1 + 折页参考图×1"
+   }
+  },
+  {
+   "shop": "纸间童话",
+   "name": "红白皇后",
+   "data": {
+    "size": "190×267mm"
+   },
+   "expect": {
+    "size": "场景卡190×267mm；PET贴纸175×255mm"
+   }
+  },
+  {
+   "shop": "纸泡",
+   "name": "暴走平安夜",
+   "data": {
+    "sheets": "贴纸×2"
+   },
+   "expect": {
+    "sheets": "背卡×1 + 场景卡×1 + 贴纸页×2 + 辅助贴×1"
+   }
+  },
+  {
+   "shop": "纸先生",
+   "name": "星芒公馆",
+   "data": {
+    "size": "190×227mm"
+   },
+   "expect": {
+    "size": "场景卡190×227mm；PVC 188×225mm"
+   }
+  },
+  {
+   "shop": "纸先生",
+   "name": "星芒公馆",
+   "data": {
+    "sheets": "贴纸×3"
+   },
+   "expect": {
+    "sheets": "PVC素材贴纸×3 + 场景卡纸×1"
+   }
+  },
+  {
+   "shop": "造梦管理局",
+   "name": "圣诞面包房",
+   "data": {
+    "size": "235×175mm"
+   },
+   "expect": {
+    "size": "产品235×217mm；场景卡235×175mm"
+   }
+  },
+  {
+   "shop": "巷语",
+   "name": "咩咩农场",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "1张拼贴卡 + 2张PET贴纸"
+   }
+  },
+  {
+   "shop": "巷语",
+   "name": "菜市场",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "1张拼贴卡 + 3张PET贴纸"
+   }
+  },
+  {
+   "shop": "盒子行动",
+   "name": "侦探档案",
+   "data": {
+    "size": "172×252mm"
+   },
+   "expect": {
+    "size": "整体176×256mm；场景卡172×252mm；贴纸172×252mm×2 + 172×104mm"
+   }
+  },
+  {
+   "shop": "盒子行动",
+   "name": "旅人记忆",
+   "data": {
+    "size": "172×252mm"
+   },
+   "expect": {
+    "size": "整体176×256mm；场景卡172×252mm；贴纸172×252mm×2 + 172×148mm"
+   }
+  },
+  {
+   "shop": "盒子行动",
+   "name": "航海日志",
+   "data": {
+    "size": "172×252mm"
+   },
+   "expect": {
+    "size": "整体176×256mm；场景卡172×252mm；贴纸172×252mm×2 + 172×222mm"
+   }
+  },
+  {
+   "shop": "盒子行动",
+   "name": "裁缝印迹",
+   "data": {
+    "size": "172×252mm"
+   },
+   "expect": {
+    "size": "整体176×256mm；场景卡172×252mm；贴纸172×252mm×2 + 172×211mm"
+   }
+  },
+  {
+   "shop": "满庄",
+   "name": "圣诞小镇",
+   "data": {
+    "size": "500×350mm"
+   },
+   "expect": {
+    "size": "场景效果卡500×710mm；场景卡500×350mm；PET贴纸300×200mm×9张"
+   }
+  },
+  {
+   "shop": "满庄",
+   "name": "海边别墅",
+   "data": {
+    "size": "303×426mm"
+   },
+   "expect": {
+    "size": "场景效果卡303×471mm；场景卡303×426mm；PET贴纸303×216mm×4张"
+   }
+  },
+  {
+   "shop": "一只猫喵",
+   "name": "万圣尖叫派对杀人事件·下",
+   "data": {
+    "size": "230×207mm"
+   },
+   "expect": {
+    "size": "230×207mm；全包背卡295×422mm"
+   }
+  },
+  {
+   "shop": "纸迹",
+   "name": "秘境探宝日志",
+   "data": {
+    "size": "290×180mm"
+   },
+   "expect": {
+    "size": "内页290×180mm；包装335×195×10mm"
+   }
+  },
+  {
+   "shop": "纸迹",
+   "name": "秘境探宝日志",
+   "data": {
+    "sheets": "PET×12"
+   },
+   "expect": {
+    "sheets": "底卡×7 + PET贴纸×12"
+   }
+  },
+  {
+   "shop": "纸迹",
+   "name": "花园小筑",
+   "data": {
+    "size": "180×244mm"
+   },
+   "expect": {
+    "size": "封面+背景180×244mm；贴纸185×235mm"
+   }
+  },
+  {
+   "shop": "纸迹",
+   "name": "花园小筑",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "场景卡×1 + PET贴纸×3 + PVC封面×1"
+   }
+  },
+  {
+   "shop": "纸迹",
+   "name": "艺术加油站",
+   "data": {
+    "size": "176×242mm"
+   },
+   "expect": {
+    "size": "贴纸160×220mm；造景卡纸176×242mm；包装185×295mm"
+   }
+  },
+  {
+   "shop": "纸迹",
+   "name": "艺术加油站",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "造景卡纸×1 + PET贴纸×3"
+   }
+  },
+  {
+   "shop": "纸迹",
+   "name": "海浪止步处",
+   "data": {
+    "size": "180×250mm"
+   },
+   "expect": {
+    "size": "内页180×250mm；包装298×195×2mm"
+   }
+  },
+  {
+   "shop": "纸迹",
+   "name": "暮烬庄园",
+   "data": {
+    "size": "180×290mm"
+   },
+   "expect": {
+    "size": "内页180×290mm；包装335×195×10mm"
+   }
+  },
+  {
+   "shop": "纸迹",
+   "name": "暮烬庄园",
+   "data": {
+    "sheets": "PET×12"
+   },
+   "expect": {
+    "sheets": "背景卡×7 + PET贴纸×12"
+   }
+  },
+  {
+   "shop": "纸迹",
+   "name": "夜光许愿池",
+   "data": {
+    "size": "180×250mm"
+   },
+   "expect": {
+    "size": "内页180×250mm；包装300×200×2mm"
+   }
+  },
+  {
+   "shop": "纸迹",
+   "name": "空笼蝶影",
+   "data": {
+    "size": "180×250mm"
+   },
+   "expect": {
+    "size": "内页180×250mm；包装298×193×2mm"
+   }
+  },
+  {
+   "shop": "纸间童话",
+   "name": "端午纳福",
+   "data": {
+    "size": "190×243mm"
+   },
+   "expect": {
+    "size": "场景卡190×243mm；PET贴纸190×245mm"
+   }
+  },
+  {
+   "shop": "纸间童话",
+   "name": "新春团圆",
+   "data": {
+    "size": "190×243mm"
+   },
+   "expect": {
+    "size": "场景卡190×243mm；PET贴纸190×245mm"
+   }
+  },
+  {
+   "shop": "纸间童话",
+   "name": "中元寄思",
+   "data": {
+    "size": "190×243mm"
+   },
+   "expect": {
+    "size": "场景卡190×243mm；PET贴纸190×245mm"
+   }
+  },
+  {
+   "shop": "纸间童话",
+   "name": "月满中秋",
+   "data": {
+    "size": "190×243mm"
+   },
+   "expect": {
+    "size": "场景卡190×243mm；PET贴纸190×245mm"
+   }
+  },
+  {
+   "shop": "纸间童话",
+   "name": "格林童话城堡",
+   "data": {
+    "size": "190×265mm"
+   },
+   "expect": {
+    "size": "场景卡190×265mm；PET贴纸175×255mm"
+   }
+  },
+  {
+   "shop": "纸间童话",
+   "name": "安徒生童话城堡",
+   "data": {
+    "size": "190×265mm"
+   },
+   "expect": {
+    "size": "场景卡190×265mm；PET贴纸175×255mm"
+   }
+  },
+  {
+   "shop": "纸间童话",
+   "name": "一起逛早市",
+   "data": {
+    "size": "195×235mm"
+   },
+   "expect": {
+    "size": "场景卡195×235mm；PET贴纸175×255mm"
+   }
+  },
+  {
+   "shop": "纸间童话",
+   "name": "老公园游记",
+   "data": {
+    "size": "195×235mm"
+   },
+   "expect": {
+    "size": "场景卡195×235mm；PET贴纸175×255mm"
+   }
+  },
+  {
+   "shop": "纸间童话",
+   "name": "狗狗乐园白天",
+   "data": {
+    "size": "190×250mm"
+   },
+   "expect": {
+    "size": "场景卡190×250mm；PET贴纸175×255mm"
+   }
+  },
+  {
+   "shop": "纸间童话",
+   "name": "狗狗乐园夜晚",
+   "data": {
+    "size": "190×250mm"
+   },
+   "expect": {
+    "size": "场景卡190×250mm；PET贴纸175×255mm"
+   }
+  },
+  {
+   "shop": "纸间童话",
+   "name": "温柔街区",
+   "data": {
+    "size": "190×267mm"
+   },
+   "expect": {
+    "size": "场景卡190×267mm；PET贴纸175×255mm"
+   }
+  },
+  {
+   "shop": "纸间童话",
+   "name": "城市生活",
+   "data": {
+    "size": "190×267mm"
+   },
+   "expect": {
+    "size": "场景卡190×267mm；PET贴纸175×255mm"
+   }
+  },
+  {
+   "shop": "纸间童话",
+   "name": "秋日树屋",
+   "data": {
+    "size": "254×340mm"
+   },
+   "expect": {
+    "size": "场景卡254×340mm；PET贴纸175×255mm"
+   }
+  },
+  {
+   "shop": "纸间童话",
+   "name": "海底世界",
+   "data": {
+    "size": "240×340mm"
+   },
+   "expect": {
+    "size": "场景卡240×340mm；PET贴纸200×300mm"
+   }
+  },
+  {
+   "shop": "纸间童话",
+   "name": "小红帽",
+   "data": {
+    "size": "190×267mm"
+   },
+   "expect": {
+    "size": "场景卡190×267mm；PET贴纸175×255mm"
+   }
+  },
+  {
+   "shop": "纸间童话",
+   "name": "暗黑童话屋",
+   "data": {
+    "size": "190×252mm"
+   },
+   "expect": {
+    "size": "场景卡190×252mm；PET贴纸175×255mm"
+   }
+  },
+  {
+   "shop": "纸间童话",
+   "name": "雪铃童话屋",
+   "data": {
+    "size": "190×252mm"
+   },
+   "expect": {
+    "size": "场景卡190×252mm；PET贴纸175×255mm"
+   }
+  },
+  {
+   "shop": "纸间童话",
+   "name": "老有所依",
+   "data": {
+    "size": "190×283mm"
+   },
+   "expect": {
+    "size": "场景卡190×283mm；PET贴纸175×255mm"
+   }
+  },
+  {
+   "shop": "纸间童话",
+   "name": "鼠之家海上之旅",
+   "data": {
+    "size": "244×340mm"
+   },
+   "expect": {
+    "size": "场景卡244×340mm；PET贴纸175×255mm"
+   }
+  },
+  {
+   "shop": "纸间童话",
+   "name": "雕塑美术工作室",
+   "data": {
+    "size": "190×264mm"
+   },
+   "expect": {
+    "size": "场景卡190×264mm；PET贴纸175×255mm"
+   }
+  },
+  {
+   "shop": "纸间童话",
+   "name": "星愿漫画工作室",
+   "data": {
+    "size": "190×264mm"
+   },
+   "expect": {
+    "size": "场景卡190×264mm；PET贴纸175×255mm"
+   }
+  },
+  {
+   "shop": "纸间童话",
+   "name": "某个午后",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "双面场景卡×1 + PET贴纸×3"
+   }
+  },
+  {
+   "shop": "纸间童话",
+   "name": "某个夜晚",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "双面场景卡×1 + PET贴纸×2"
+   }
+  },
+  {
+   "shop": "纸间童话",
+   "name": "海边小店",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "双面场景卡×1 + PET贴纸×2"
+   }
+  },
+  {
+   "shop": "纸间童话",
+   "name": "花之餐厅",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "双面场景卡×1 + PET贴纸×3"
+   }
+  },
+  {
+   "shop": "纸间童话",
+   "name": "晨间时光",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "场景卡×1 + PET贴纸×3"
+   }
+  },
+  {
+   "shop": "纸间童话",
+   "name": "蓝调奇境",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "场景卡×1 + PET贴纸×3"
+   }
+  },
+  {
+   "shop": "纸间童话",
+   "name": "优雅午后",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "场景卡×1 + PET贴纸×3"
+   }
+  },
+  {
+   "shop": "纸间童话",
+   "name": "人偶之家",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "场景卡×1 + PET贴纸×2"
+   }
+  },
+  {
+   "shop": "纸间童话",
+   "name": "拇指姑娘",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "场景卡×1 + PET贴纸×3"
+   }
+  },
+  {
+   "shop": "纸间童话",
+   "name": "灰姑娘",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "场景卡×1 + PET贴纸×2"
+   }
+  },
+  {
+   "shop": "纸间童话",
+   "name": "球球机",
+   "data": {
+    "size": "190×250mm"
+   },
+   "expect": {
+    "size": "场景卡190×250mm；PET贴纸185×215mm"
+   }
+  },
+  {
+   "shop": "纸间童话",
+   "name": "浪漫红酒",
+   "data": {
+    "size": "190×250mm"
+   },
+   "expect": {
+    "size": "场景卡190×250mm；PET贴纸185×215mm"
+   }
+  },
+  {
+   "shop": "纸间童话",
+   "name": "咖啡时光",
+   "data": {
+    "size": "190×250mm"
+   },
+   "expect": {
+    "size": "场景卡190×250mm；PET贴纸185×215mm"
+   }
+  },
+  {
+   "shop": "纸间童话",
+   "name": "茶语清香",
+   "data": {
+    "size": "190×250mm"
+   },
+   "expect": {
+    "size": "场景卡190×250mm；PET贴纸185×215mm"
+   }
+  },
+  {
+   "shop": "纸间童话",
+   "name": "缤纷果汁",
+   "data": {
+    "size": "190×250mm"
+   },
+   "expect": {
+    "size": "场景卡190×250mm；PET贴纸185×215mm"
+   }
+  },
+  {
+   "shop": "纸间童话",
+   "name": "下雨天",
+   "data": {
+    "size": "190×250mm"
+   },
+   "expect": {
+    "size": "场景卡190×250mm；PET贴纸175×255mm"
+   }
+  },
+  {
+   "shop": "纸间童话",
+   "name": "玫瑰花的葬礼",
+   "data": {
+    "size": "190×250mm"
+   },
+   "expect": {
+    "size": "场景卡190×250mm；PET贴纸175×255mm"
+   }
+  },
+  {
+   "shop": "纸间童话",
+   "name": "海底秘宝",
+   "data": {
+    "size": "190×250mm"
+   },
+   "expect": {
+    "size": "场景卡190×250mm；PET贴纸175×255mm"
+   }
+  },
+  {
+   "shop": "纸间童话",
+   "name": "土豆岛",
+   "data": {
+    "size": "190×265mm"
+   },
+   "expect": {
+    "size": "场景卡190×265mm；PET贴纸175×255mm"
+   }
+  },
+  {
+   "shop": "纸间童话",
+   "name": "茄子沼泽",
+   "data": {
+    "size": "190×265mm"
+   },
+   "expect": {
+    "size": "场景卡190×265mm；PET贴纸175×255mm"
+   }
+  },
+  {
+   "shop": "纸间童话",
+   "name": "萝卜梯田",
+   "data": {
+    "size": "190×265mm"
+   },
+   "expect": {
+    "size": "场景卡190×265mm；PET贴纸175×255mm"
+   }
+  },
+  {
+   "shop": "纸间童话",
+   "name": "彩椒镇",
+   "data": {
+    "size": "190×265mm"
+   },
+   "expect": {
+    "size": "场景卡190×265mm；PET贴纸175×255mm"
+   }
+  },
+  {
+   "shop": "纸间童话",
+   "name": "森林婚礼",
+   "data": {
+    "size": "190×265mm"
+   },
+   "expect": {
+    "size": "场景卡190×265mm；PET贴纸175×255mm"
+   }
+  },
+  {
+   "shop": "纸间童话",
+   "name": "日常生活",
+   "data": {
+    "size": "195×240mm"
+   },
+   "expect": {
+    "size": "场景卡195×240mm；PET贴纸175×255mm"
+   }
+  },
+  {
+   "shop": "纸间童话",
+   "name": "面包坊",
+   "data": {
+    "size": "190×265mm"
+   },
+   "expect": {
+    "size": "场景卡190×265mm；PET贴纸175×255mm"
+   }
+  },
+  {
+   "shop": "纸间童话",
+   "name": "海滨旅馆",
+   "data": {
+    "size": "190×265mm"
+   },
+   "expect": {
+    "size": "场景卡190×265mm；PET贴纸175×255mm"
+   }
+  },
+  {
+   "shop": "纸间童话",
+   "name": "冬日雪趣",
+   "data": {
+    "size": "190×252mm"
+   },
+   "expect": {
+    "size": "场景卡190×252mm；PET贴纸175×255mm"
+   }
+  },
+  {
+   "shop": "纸间童话",
+   "name": "秋日丰收",
+   "data": {
+    "size": "190×252mm"
+   },
+   "expect": {
+    "size": "场景卡190×252mm；PET贴纸175×255mm"
+   }
+  },
+  {
+   "shop": "纸间童话",
+   "name": "夏日市集",
+   "data": {
+    "size": "190×252mm"
+   },
+   "expect": {
+    "size": "场景卡190×252mm；PET贴纸175×255mm"
+   }
+  },
+  {
+   "shop": "纸间童话",
+   "name": "春日小镇",
+   "data": {
+    "size": "190×252mm"
+   },
+   "expect": {
+    "size": "场景卡190×252mm；PET贴纸175×255mm"
+   }
+  },
+  {
+   "shop": "纸泡",
+   "name": "建筑事务所",
+   "data": {
+    "sheets": "贴纸×5"
+   },
+   "expect": {
+    "sheets": "背卡×1 + 场景卡×1 + 贴纸页×5 + 辅助贴×1"
+   }
+  },
+  {
+   "shop": "纸泡",
+   "name": "重庆",
+   "data": {
+    "sheets": "贴纸×5"
+   },
+   "expect": {
+    "sheets": "背卡×1 + 场景卡×1 + 贴纸页×5 + 辅助贴×1"
+   }
+  },
+  {
+   "shop": "纸泡",
+   "name": "上学路·上",
+   "data": {
+    "sheets": "贴纸×2"
+   },
+   "expect": {
+    "sheets": "背卡×1 + 场景卡×1 + 贴纸×2 + 辅助贴×1"
+   }
+  },
+  {
+   "shop": "纸先生",
+   "name": "入梦西游",
+   "data": {
+    "sheets": "贴纸×16"
+   },
+   "expect": {
+    "sheets": "PVC贴纸×16 + 白卡×8（24张）"
+   }
+  },
+  {
+   "shop": "纸先生",
+   "name": "封神正道",
+   "data": {
+    "sheets": "贴纸×16"
+   },
+   "expect": {
+    "sheets": "PVC贴纸×16 + 白卡×8（24张）"
+   }
+  },
+  {
+   "shop": "纸先生",
+   "name": "活力园区",
+   "data": {
+    "sheets": "贴纸×16"
+   },
+   "expect": {
+    "sheets": "PVC贴纸×16 + 白卡×8（24张）"
+   }
+  },
+  {
+   "shop": "纸先生",
+   "name": "温馨小镇",
+   "data": {
+    "sheets": "贴纸×16"
+   },
+   "expect": {
+    "sheets": "PVC贴纸×16 + 白卡×8（24张）"
+   }
+  },
+  {
+   "shop": "纸先生",
+   "name": "山生万物",
+   "data": {
+    "sheets": "贴纸×3"
+   },
+   "expect": {
+    "sheets": "造景背板×1 + PVC贴纸×3"
+   }
+  },
+  {
+   "shop": "纸先生",
+   "name": "梦港新镇",
+   "data": {
+    "sheets": "贴纸×3"
+   },
+   "expect": {
+    "sheets": "造景背板×1 + PVC贴纸×3"
+   }
+  },
+  {
+   "shop": "纸先生",
+   "name": "青萝小筑",
+   "data": {
+    "sheets": "贴纸×2"
+   },
+   "expect": {
+    "sheets": "造景背板×2 + 贴纸×2 + 人物造景卡×1"
+   }
+  },
+  {
+   "shop": "纸先生",
+   "name": "蔷薇公馆",
+   "data": {
+    "sheets": "贴纸×2"
+   },
+   "expect": {
+    "sheets": "造景背板×2 + 贴纸×2 + 人物造景卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "向往未来城1.0",
+   "data": {
+    "sheets": "PET×24"
+   },
+   "expect": {
+    "sheets": "PET贴纸×24 + 背景卡×8"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "向往未来城2.0",
+   "data": {
+    "sheets": "PET×24"
+   },
+   "expect": {
+    "sheets": "PET贴纸×24 + 背景卡×8"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "梨园往事",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "PET贴纸×2 + 场景白卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "大梦一场",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "PET贴纸×2 + 场景白卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "禁忌之恋",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "PET贴纸×2 + 场景白卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "无限深渊",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "PET贴纸×2 + 场景白卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "花野绘春1.0",
+   "data": {
+    "sheets": "PET×24"
+   },
+   "expect": {
+    "sheets": "场景×12 + PET贴纸×24"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "夏日启航",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "雾面PET贴纸×2 + 造景卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "海滨派对",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "雾面PET贴纸×2 + 造景卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "山野清风",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "雾面PET贴纸×2 + 造景卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "绿野无垠",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "雾面PET贴纸×2 + 造景卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "拾光杂货铺",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "PET贴纸×2 + 场景白卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "胖达茶坞",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "PET贴纸×2 + 场景白卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "巷弄茶香",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "PET贴纸×2 + 场景白卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "菇居巷语",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "PET贴纸×2 + 场景白卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "校园街巷",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "PET贴纸×3 + 背景卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "烟火食集",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "PET贴纸×3 + 背景卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "童话幻境",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "PET贴纸×3 + 背景卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "梦想小镇",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "PET贴纸×3 + 背景卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "除夕家宴",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "PET贴纸×2 + 场景白卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "上元灯会",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "PET贴纸×2 + 场景白卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "非遗剪纸",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "PET贴纸×2 + 场景白卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "年货清单",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "PET贴纸×2 + 场景白卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "萤火秘径",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "PET贴纸×2 + 场景白卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "月下城堡",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "PET贴纸×2 + 场景白卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "休眠温泉",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "PET贴纸×2 + 场景白卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "旅途驿站",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "PET贴纸×2 + 场景白卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "雾漫山间",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "雾面PET贴纸×2 + 造景卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "半岛弥香",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "雾面PET贴纸×2 + 造景卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "满陇桂雨",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "雾面PET贴纸×2 + 造景卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "雾入香弥",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "雾面PET贴纸×2 + 造景卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "小岛春玲",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "雾面PET贴纸×2 + 造景卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "海诉浮屿",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "雾面PET贴纸×2 + 造景卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "星洒花径",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "雾面PET贴纸×2 + 造景卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "燕南寄秋",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "雾面PET贴纸×2 + 造景卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "蓝雾精灵",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "雾面PET贴纸×2 + 场景白卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "云栖甜梦",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "雾面PET贴纸×2 + 场景白卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "浅草吟风",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "雾面PET贴纸×2 + 场景白卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "魔法晨居",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "雾面PET贴纸×2 + 场景白卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "杏园风林",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "雾面PET贴纸×2 + 场景白卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "清歌恋梦",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "雾面PET贴纸×2 + 场景白卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "南枝沫夜",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "雾面PET贴纸×2 + 场景白卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "荷夏寻幽",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "雾面PET贴纸×2 + 场景白卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "月桥花院",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "雾面PET贴纸×2 + 场景白卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "绮窗含月",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "雾面PET贴纸×2 + 场景白卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "云隐山霭",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "雾面PET贴纸×2 + 场景白卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "星海远岸",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "雾面PET贴纸×2 + 场景白卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "轻聆小阁",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "雾面PET贴纸×2 + 造景卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "秋意松林",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "雾面PET贴纸×2 + 造景卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "野棠花落",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "雾面PET贴纸×2 + 造景卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "深雪南亭",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "雾面PET贴纸×2 + 造景卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "青石巷口",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "PET贴纸×3 + 场景卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "时光抽屉",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "PET贴纸×3 + 场景卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "人间烟火",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "PET贴纸×3 + 场景卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "霓虹梦境",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "PET贴纸×3 + 场景卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "时光驿站",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "PET贴纸×3 + 场景卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "旧巷茶话",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "PET贴纸×3 + 场景卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "年华韵库",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "PET贴纸×3 + 场景卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "流声剧场",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "PET贴纸×3 + 场景卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "百味小市",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "PET贴纸×3 + 背景卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "软绣闲坊",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "PET贴纸×3 + 背景卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "时光小坊",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "PET贴纸×3 + 背景卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "远峦蔬庐",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "PET贴纸×3 + 背景卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "春景熙暖",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "雾面PET贴纸×2 + 场景白卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "金秋雁归",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "雾面PET贴纸×2 + 场景白卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "停霜落雪",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "雾面PET贴纸×2 + 场景白卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "梨花雨眠",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "雾面PET贴纸×2 + 场景白卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "花野绘春2.0",
+   "data": {
+    "sheets": "PET×24"
+   },
+   "expect": {
+    "sheets": "场景×12 + PET贴纸×24"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "秋日筑梦",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "PET贴纸×2 + 场景白卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "云栖之处",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "PET贴纸×2 + 场景白卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "栖菇入梦",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "PET贴纸×2 + 场景白卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "银河锚点",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "PET贴纸×2 + 场景白卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "幻梦宇宙",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "PET贴纸×2 + 场景白卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "浮华若梦",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "PET贴纸×2 + 场景白卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "圣坛焕彩",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "PET贴纸×2 + 场景白卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "绿野森林",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "PET贴纸×2 + 场景白卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "织梦花舍",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "三折页背景卡×1 + PET贴纸×3"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "暖绒甜坊",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "三折页背景卡×1 + PET贴纸×3"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "奢雅衣橱",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "三折页背景卡×1 + PET贴纸×3"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "吐司食光",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "三折页背景卡×1 + PET贴纸×3"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "龟兔赛跑",
+   "data": {
+    "size": "232×195mm"
+   },
+   "expect": {
+    "size": "贴纸232×195mm；白卡176×229mm"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "井底之蛙",
+   "data": {
+    "size": "232×195mm"
+   },
+   "expect": {
+    "size": "贴纸232×195mm；白卡176×229mm"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "海螺姑娘",
+   "data": {
+    "size": "232×195mm"
+   },
+   "expect": {
+    "size": "贴纸232×195mm；白卡176×229mm"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "狼来了",
+   "data": {
+    "size": "232×195mm"
+   },
+   "expect": {
+    "size": "贴纸232×195mm；白卡176×229mm"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "哆咪甜品",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "PET贴纸×2 + 白卡场景×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "哆咪烘焙",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "PET贴纸×2 + 白卡场景×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "哆咪甜巧",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "PET贴纸×2 + 白卡场景×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "哆咪咖啡",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "PET贴纸×2 + 白卡场景×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "四季小镇",
+   "data": {
+    "size": "130×113mm"
+   },
+   "expect": {
+    "size": "贴纸130×113mm；背景卡584×130mm"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "四季小镇",
+   "data": {
+    "sheets": "PET×12"
+   },
+   "expect": {
+    "sheets": "PET×12 + 白卡×1 + 说明卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "世纪乐园",
+   "data": {
+    "size": "130×113mm"
+   },
+   "expect": {
+    "size": "贴纸130×113mm；背景卡584×130mm"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "世纪乐园",
+   "data": {
+    "sheets": "PET×12"
+   },
+   "expect": {
+    "sheets": "PET×12 + 白卡×1 + 说明卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "春日嬉猫",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "雾面PET贴纸×2 + 场景白卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "萌犬逐荫",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "雾面PET贴纸×2 + 场景白卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "暖爪揽叶",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "雾面PET贴纸×2 + 场景白卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "茸尾映雪",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "雾面PET贴纸×2 + 场景白卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "缤纷厨彩",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "PET贴纸×3 + 背景卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "窗沿食作",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "PET贴纸×3 + 背景卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "室有草木",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "PET贴纸×3 + 背景卡×1"
+   }
+  },
+  {
+   "shop": "悦真文创",
+   "name": "浴趣横生",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "PET贴纸×3 + 背景卡×1"
+   }
+  },
+  {
+   "shop": "纸间艺屿",
+   "name": "别关灯！这里有文物",
+   "data": {
+    "size": "184×258mm"
+   },
+   "expect": {
+    "size": "造景卡184×258mm；背景卡210×297mm"
+   }
+  },
+  {
+   "shop": "造梦管理局",
+   "name": "绿野艺居",
+   "data": {
+    "size": "212×142mm"
+   },
+   "expect": {
+    "size": "整体212×182mm；贴纸210×140mm×2 + 130×122mm×1；场景卡212×142mm"
+   }
+  },
+  {
+   "shop": "造梦管理局",
+   "name": "午后调色盘",
+   "data": {
+    "size": "244×154mm"
+   },
+   "expect": {
+    "size": "背卡244×194mm；场景卡244×154mm；贴纸240×150mm×3 + 170×150mm×1"
+   }
+  },
+  {
+   "shop": "新屿言",
+   "name": "迷你造景合集·萌宠系列",
+   "data": {
+    "sheets": "PET×16"
+   },
+   "expect": {
+    "sheets": "8款场景 + 16张PET贴纸（24PCS）"
+   }
+  },
+  {
+   "shop": "新屿言",
+   "name": "迷你造景合集·古风系列",
+   "data": {
+    "sheets": "PET×16"
+   },
+   "expect": {
+    "sheets": "8款场景 + 16张PET贴纸（24PCS）"
+   }
+  },
+  {
+   "shop": "新屿言",
+   "name": "篆刻",
+   "data": {
+    "size": "167×231mm"
+   },
+   "expect": {
+    "size": "场景卡纸167×231mm；PET贴纸180×245mm；辅助贴146×146mm"
+   }
+  },
+  {
+   "shop": "新屿言",
+   "name": "篆刻",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "场景卡纸×1 + PET贴纸×2 + 辅助贴×1"
+   }
+  },
+  {
+   "shop": "川野风物",
+   "name": "炒了老板！",
+   "data": {
+    "size": "110×154mm"
+   },
+   "expect": {
+    "size": "定位线场景卡110×154mm"
+   }
+  },
+  {
+   "shop": "川野风物",
+   "name": "市场调研",
+   "data": {
+    "size": "110×154mm"
+   },
+   "expect": {
+    "size": "定位线场景卡110×154mm"
+   }
+  },
+  {
+   "shop": "川野风物",
+   "name": "我当老板！",
+   "data": {
+    "size": "110×154mm"
+   },
+   "expect": {
+    "size": "定位线场景卡110×154mm"
+   }
+  },
+  {
+   "shop": "WEE HOURS凌晨",
+   "name": "天灾末日",
+   "data": {
+    "size": "138×144mm"
+   },
+   "expect": {
+    "size": "背卡150×180mm；场景卡138×144mm"
+   }
+  },
+  {
+   "shop": "WEE HOURS凌晨",
+   "name": "大富翁",
+   "data": {
+    "size": "227×170mm"
+   },
+   "expect": {
+    "size": "背卡240×200mm；场景卡227×170mm"
+   }
+  },
+  {
+   "shop": "WEE HOURS凌晨",
+   "name": "图书馆",
+   "data": {
+    "size": "138×144mm"
+   },
+   "expect": {
+    "size": "背卡150×180mm；场景卡138×144mm"
+   }
+  },
+  {
+   "shop": "WEE HOURS凌晨",
+   "name": "宠物咖啡厅",
+   "data": {
+    "size": "148×148mm"
+   },
+   "expect": {
+    "size": "背卡150×180mm；场景卡148×148mm"
+   }
+  },
+  {
+   "shop": "WEE HOURS凌晨",
+   "name": "街景定格",
+   "data": {
+    "size": "237×172mm"
+   },
+   "expect": {
+    "size": "背卡250×210mm；场景卡237×172mm"
+   }
+  },
+  {
+   "shop": "WEE HOURS凌晨",
+   "name": "街景定格",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "白卡×2 + PET特油贴纸×3"
+   }
+  },
+  {
+   "shop": "WEE HOURS凌晨",
+   "name": "夏日宅家歌手",
+   "data": {
+    "size": "226×176mm"
+   },
+   "expect": {
+    "size": "背卡250×210mm；场景卡226×176mm"
+   }
+  },
+  {
+   "shop": "WEE HOURS凌晨",
+   "name": "夏日宅家歌手",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "白卡×2 + PET特油贴纸×3"
+   }
+  },
+  {
+   "shop": "WEE HOURS凌晨",
+   "name": "云上小屋",
+   "data": {
+    "size": "250×176mm"
+   },
+   "expect": {
+    "size": "背卡270×210mm；场景卡250×176mm"
+   }
+  },
+  {
+   "shop": "WEE HOURS凌晨",
+   "name": "云上小屋",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "双面场景卡×1 + 示意图×1 + A5 PET贴纸×2"
+   }
+  },
+  {
+   "shop": "WEE HOURS凌晨",
+   "name": "林间小屋",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "双面场景卡×1 + 示意图×1 + A5 PET贴纸×2"
+   }
+  },
+  {
+   "shop": "WEE HOURS凌晨",
+   "name": "云图观测日记",
+   "data": {
+    "size": "310×210mm"
+   },
+   "expect": {
+    "size": "背卡320×237mm；场景卡310×210mm"
+   }
+  },
+  {
+   "shop": "WEE HOURS凌晨",
+   "name": "云图观测日记",
+   "data": {
+    "sheets": "PET×5"
+   },
+   "expect": {
+    "sheets": "双面场景卡×1 + 示意图×1 + A5 PET贴纸×5"
+   }
+  },
+  {
+   "shop": "WEE HOURS凌晨",
+   "name": "美食家壹",
+   "data": {
+    "size": "135×190mm"
+   },
+   "expect": {
+    "size": "场景卡135×190mm（A5）"
+   }
+  },
+  {
+   "shop": "WEE HOURS凌晨",
+   "name": "美食家贰",
+   "data": {
+    "size": "135×190mm"
+   },
+   "expect": {
+    "size": "场景卡135×190mm（A5）"
+   }
+  },
+  {
+   "shop": "WEE HOURS凌晨",
+   "name": "美食家叁",
+   "data": {
+    "size": "135×190mm"
+   },
+   "expect": {
+    "size": "场景卡135×190mm（A5）"
+   }
+  },
+  {
+   "shop": "WEE HOURS凌晨",
+   "name": "美食家肆",
+   "data": {
+    "size": "135×190mm"
+   },
+   "expect": {
+    "size": "场景卡135×190mm（A5）"
+   }
+  },
+  {
+   "shop": "WEE HOURS凌晨",
+   "name": "春节小镇1",
+   "data": {
+    "size": "455×180mm"
+   },
+   "expect": {
+    "size": "背卡460×173mm；场景卡455×180mm"
+   }
+  },
+  {
+   "shop": "WEE HOURS凌晨",
+   "name": "春节小镇2",
+   "data": {
+    "size": "455×180mm"
+   },
+   "expect": {
+    "size": "背卡460×173mm；场景卡455×180mm"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "叠梦小格",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "场景卡×1 + PET×2 + 效果卡×1"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "蝶翼小屋",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "场景卡×1 + PET×2 + 效果卡×1"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "咕咚厨房",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "场景卡×1 + PET×2 + 效果卡×1"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "收纳日记",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "场景卡×1 + PET×2 + 效果卡×1"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "粉晶恋曲",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "场景卡×1 + PET×2 + 效果卡×1"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "治愈蓝晶",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "场景卡×1 + PET×2 + 效果卡×1"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "黄晶宝窟",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "场景卡×1 + PET×2 + 效果卡×1"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "健康绿晶",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "场景卡×1 + PET×2 + 效果卡×1"
+   }
+  },
+  {
+   "shop": "安宠文创",
+   "name": "夏季小屋",
+   "data": {
+    "sheets": "PET×5"
+   },
+   "expect": {
+    "sheets": "PET贴纸×5 + 辅助贴×1"
+   }
+  },
+  {
+   "shop": "新屿言",
+   "name": "仕女游春图",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "场景卡×1 + PET贴纸×2（120×142.5mm）"
+   }
+  },
+  {
+   "shop": "新屿言",
+   "name": "闹钟",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "场景卡×1 + PET贴纸×2（120×142.5mm）"
+   }
+  },
+  {
+   "shop": "新屿言",
+   "name": "甜梦胶囊",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "场景卡×1 + PET贴纸×2（120×142.5mm）"
+   }
+  },
+  {
+   "shop": "新屿言",
+   "name": "旧时讯号",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "场景卡×1 + PET贴纸×2（120×142.5mm）"
+   }
+  },
+  {
+   "shop": "新屿言",
+   "name": "云上餐厅",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "场景卡×1 + PET贴纸×2（120×142.5mm）"
+   }
+  },
+  {
+   "shop": "新屿言",
+   "name": "魔法书",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "场景卡×1 + PET贴纸×2（120×142.5mm）"
+   }
+  },
+  {
+   "shop": "新屿言",
+   "name": "玩具箱",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "场景卡×1 + PET贴纸×2（120×142.5mm）"
+   }
+  },
+  {
+   "shop": "知物序",
+   "name": "早上嚎",
+   "data": {
+    "size": "190×250mm"
+   },
+   "expect": {
+    "size": "底卡190×250mm，背卡190×216mm"
+   }
+  },
+  {
+   "shop": "知物序",
+   "name": "汪尼斯",
+   "data": {
+    "size": "190×198mm"
+   },
+   "expect": {
+    "size": "底卡190×198mm，背卡190×250mm"
+   }
+  },
+  {
+   "shop": "知物序",
+   "name": "平汪夜",
+   "data": {
+    "size": "190×250mm"
+   },
+   "expect": {
+    "size": "底卡190×250mm，背卡190×210mm"
+   }
+  },
+  {
+   "shop": "知物序",
+   "name": "赶集汪",
+   "data": {
+    "size": "190×266mm"
+   },
+   "expect": {
+    "size": "底卡190×266mm，背卡190×320mm"
+   }
+  },
+  {
+   "shop": "十八印象",
+   "name": "腊月廿五 做豆腐",
+   "data": {
+    "size": "250×175mm"
+   },
+   "expect": {
+    "size": "场景卡 250×175mm，PET 220×170mm"
+   }
+  },
+  {
+   "shop": "十八印象",
+   "name": "腊月廿六 煮年肉",
+   "data": {
+    "size": "250×175mm"
+   },
+   "expect": {
+    "size": "场景卡 250×175mm，PET 220×170mm"
+   }
+  },
+  {
+   "shop": "十八印象",
+   "name": "腊月廿八 把面发",
+   "data": {
+    "size": "250×175mm"
+   },
+   "expect": {
+    "size": "场景卡 250×175mm，PET 220×170mm"
+   }
+  },
+  {
+   "shop": "十八印象",
+   "name": "腊月廿九 蒸馒头",
+   "data": {
+    "size": "250×175mm"
+   },
+   "expect": {
+    "size": "场景卡 250×175mm，PET 220×170mm"
+   }
+  },
+  {
+   "shop": "口袋山丘",
+   "name": "好多人后厨",
+   "data": {
+    "sheets": "贴纸×2"
+   },
+   "expect": {
+    "sheets": "场景卡×1 + 参考卡×1 + 贴纸×2"
+   }
+  },
+  {
+   "shop": "口袋山丘",
+   "name": "生意爆好寿司店",
+   "data": {
+    "sheets": "贴纸×2"
+   },
+   "expect": {
+    "sheets": "场景卡×1 + 参考卡×1 + 贴纸×2"
+   }
+  },
+  {
+   "shop": "口袋山丘",
+   "name": "好多人菜市",
+   "data": {
+    "sheets": "贴纸×2"
+   },
+   "expect": {
+    "sheets": "场景卡×1 + 参考卡×1 + 贴纸×2"
+   }
+  },
+  {
+   "shop": "口袋山丘",
+   "name": "好多人上市公司",
+   "data": {
+    "sheets": "贴纸×2"
+   },
+   "expect": {
+    "sheets": "场景卡×1 + 参考卡×1 + 贴纸×2"
+   }
+  },
+  {
+   "shop": "口袋山丘",
+   "name": "牛牛失踪案",
+   "data": {
+    "sheets": "贴纸×2"
+   },
+   "expect": {
+    "sheets": "场景卡×1 + 参考卡×1 + 贴纸×2"
+   }
+  },
+  {
+   "shop": "口袋山丘",
+   "name": "古都殉情案",
+   "data": {
+    "sheets": "贴纸×2"
+   },
+   "expect": {
+    "sheets": "场景卡×1 + 参考卡×1 + 贴纸×2"
+   }
+  },
+  {
+   "shop": "口袋山丘",
+   "name": "高饱和深夜食堂",
+   "data": {
+    "sheets": "贴纸×2"
+   },
+   "expect": {
+    "sheets": "每款 场景卡×1 + 参考卡×1 + 贴纸×2"
+   }
+  },
+  {
+   "shop": "雀麦",
+   "name": "年味",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "PET贴纸×3 + 底卡×1 + 背卡×1"
+   }
+  },
+  {
+   "shop": "雀麦",
+   "name": "魔法药水铺",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "PET贴纸×2 + 底卡×1 + 背卡×1"
+   }
+  },
+  {
+   "shop": "雀麦",
+   "name": "长耳私房菜",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "PET贴纸×2 + 底卡×1 + 背卡×1"
+   }
+  },
+  {
+   "shop": "雀麦",
+   "name": "麦麦的酒吧",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "PET贴纸×2 + 场景卡×1 + 底卡×1"
+   }
+  },
+  {
+   "shop": "雀麦",
+   "name": "麦麦拳击馆",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "PET贴纸×2 + 场景卡×1 + 底卡×1"
+   }
+  },
+  {
+   "shop": "雀麦",
+   "name": "麦麦寿司店",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "PET贴纸×3 + 场景卡×1 + 底卡×1"
+   }
+  },
+  {
+   "shop": "雀麦",
+   "name": "废弃学校探险",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "PET贴纸×2 + 场景卡×1 + 底卡×1"
+   }
+  },
+  {
+   "shop": "雀麦",
+   "name": "麦麦的小院",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "PET贴纸×2 + 场景卡×1 + 底卡×1"
+   }
+  },
+  {
+   "shop": "雀麦",
+   "name": "麦麦美术馆",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "PET贴纸×2 + 场景卡×1 + 底卡×1"
+   }
+  },
+  {
+   "shop": "雀麦",
+   "name": "京剧",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "PET贴纸×2 + 背景卡×1 + 场景卡×1"
+   }
+  },
+  {
+   "shop": "雀麦",
+   "name": "人鱼",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "PET贴纸×2 + 背景卡×1 + 场景卡×1"
+   }
+  },
+  {
+   "shop": "雀麦",
+   "name": "清宫",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "PET贴纸×2 + 背景卡×1 + 场景卡×1"
+   }
+  },
+  {
+   "shop": "雀麦",
+   "name": "脸谱",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "PET贴纸×2 + 背景卡×1 + 场景卡×1"
+   }
+  },
+  {
+   "shop": "雀麦",
+   "name": "魔法森林",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "PET贴纸×2 + 背景卡×1 + 场景卡×1"
+   }
+  },
+  {
+   "shop": "雀麦",
+   "name": "密林魔法",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "PET贴纸×2 + 背景卡×1 + 场景卡×1"
+   }
+  },
+  {
+   "shop": "雀麦",
+   "name": "换装play",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "PET贴纸×3 + 背景卡×1 + 场景卡×1"
+   }
+  },
+  {
+   "shop": "雀麦",
+   "name": "精灵旅社",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "PET贴纸×3 + 背景卡×1 + 场景卡×1"
+   }
+  },
+  {
+   "shop": "菠萝碎碎念",
+   "name": "塔罗大阿卡纳之岛",
+   "data": {
+    "size": "144×186mm"
+   },
+   "expect": {
+    "size": "背卡148×262mm；场景卡144×186mm"
+   }
+  },
+  {
+   "shop": "菠萝碎碎念",
+   "name": "秋日街机镇",
+   "data": {
+    "size": "189×268mm"
+   },
+   "expect": {
+    "size": "背卡268×234mm；场景卡189×268mm"
+   }
+  },
+  {
+   "shop": "菠萝碎碎念",
+   "name": "掉落厨房",
+   "data": {
+    "size": "189×268mm"
+   },
+   "expect": {
+    "size": "背卡268×234mm；场景卡189×268mm"
+   }
+  },
+  {
+   "shop": "菠萝碎碎念",
+   "name": "菠萝玩具店",
+   "data": {
+    "size": "189×268mm"
+   },
+   "expect": {
+    "size": "背卡268×234mm；场景卡189×268mm"
+   }
+  },
+  {
+   "shop": "菠萝碎碎念",
+   "name": "菠萝便利店",
+   "data": {
+    "size": "189×268mm"
+   },
+   "expect": {
+    "size": "背卡268×234mm；场景卡189×268mm"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "樱花派对",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "1 张场景卡 + 3 张 PET"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "草莓派对",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "1 张场景卡 + 3 张 PET"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "毛绒梦境",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "1 张场景卡 + 2 张 PET"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "蘑谷之径",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "1 张场景卡 + 2 张 PET"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "香软出炉",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "1 张场景卡 + 2 张 PET"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "星海之湾",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "1 张场景卡 + 2 张 PET"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "烘焙厨房",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "1 张场景卡 + 2 张 PET"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "鸢尾箴言",
+   "data": {
+    "sheets": "PET×1"
+   },
+   "expect": {
+    "sheets": "1 张场景卡 + 1 张 PET"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "紫阳花房",
+   "data": {
+    "size": "143×204mm"
+   },
+   "expect": {
+    "size": "造景卡 143mm×204mm，效果小卡 105mm×148mm，包装 213mm×142mm"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "紫阳花房",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "1 张造景卡 + 2 张 PET + 1 张效果小卡"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "天使乐团",
+   "data": {
+    "size": "133×190mm"
+   },
+   "expect": {
+    "size": "造景卡 133mm×190mm，效果小卡 105mm×148mm，包装 213mm×142mm"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "天使乐团",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "1 张造景卡 + 2 张 PET + 1 张效果小卡"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "海滨度假",
+   "data": {
+    "size": "143×204mm"
+   },
+   "expect": {
+    "size": "造景卡 143mm×204mm，效果小卡 105mm×148mm，包装 213mm×142mm"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "海滨度假",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "1 张造景卡 + 2 张 PET + 1 张效果小卡"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "契茶屋",
+   "data": {
+    "size": "143×204mm"
+   },
+   "expect": {
+    "size": "造景卡 143mm×204mm，效果小卡 105mm×148mm，包装 213mm×142mm"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "契茶屋",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "1 张造景卡 + 2 张 PET + 1 张效果小卡"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "骨骸遗迹",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "1 张场景卡 + 2 张 PET + 1 张效果卡"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "沙时传说",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "1 张场景卡 + 2 张 PET + 1 张效果卡"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "血町谜阁",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "1 张场景卡 + 2 张 PET + 1 张效果卡"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "海滨假日",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "1 张场景卡 + 2 张 PET + 1 张效果卡"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "雪地避难所",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "1 张场景卡 + 2 张 PET，赠效果小卡"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "森林避难所",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "1 张场景卡 + 2 张 PET，赠效果小卡"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "深海避难所",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "1 张场景卡 + 2 张 PET，赠效果小卡"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "荒漠避难所",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "1 张场景卡 + 2 张 PET，赠效果小卡"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "气象之羽",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "1 张场景卡 + 2 张 PET"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "假日海边",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "1 张场景卡 + 2 张 PET"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "奶香村落",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "1 张场景卡 + 2 张 PET"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "奶香乡镇",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "1 张场景卡 + 2 张 PET"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "昆虫学者",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "1 张场景卡 + 2 张 PET，赠效果小卡"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "森海密林",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "1 张场景卡 + 2 张 PET，赠效果小卡"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "兽偶标本",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "1 张场景卡 + 2 张 PET，赠效果小卡"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "神经脉络",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "1 张场景卡 + 2 张 PET，赠效果小卡"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "车水码头",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "2 张 PET + 1 张造景卡 + 1 张效果图"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "田野乡镇",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "2 张 PET + 1 张造景卡 + 1 张效果图"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "冬日颂歌",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "2 张 PET + 1 张造景卡 + 1 张效果图"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "琳琅街坊",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "2 张 PET + 1 张造景卡 + 1 张效果图"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "幽梦爱丽丝",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "1 张场景卡 + 1 张参考卡 + 2 张 PET"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "漫步小镇",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "1 张场景卡 + 1 张参考卡 + 2 张 PET"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "海边度假",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "1 张场景卡 + 1 张参考卡 + 2 张 PET"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "温情时光",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "1 张场景卡 + 1 张参考卡 + 2 张 PET"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "桔梗纪木",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "1 张场景卡 + 2 张 PET"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "柠柚青山",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "1 张场景卡 + 2 张 PET"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "松巧葵铃",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "1 张场景卡 + 2 张 PET"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "清闻茶诗",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "1 张场景卡 + 2 张 PET"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "奶香农场",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "1 张场景卡 + 2 张 PET"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "奶香牧场",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "1 张场景卡 + 2 张 PET"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "黄金屋大劫案",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "1 张场景卡 + 2 张 PET"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "奶香图书馆",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "1 张场景卡 + 2 张 PET"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "夏沫游池",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "1 张场景卡 + 2 张 PET"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "樱予花香",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "1 张场景卡 + 2 张 PET"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "枫染秋霜",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "1 张场景卡 + 2 张 PET"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "冬聆映月",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "1 张场景卡 + 2 张 PET"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "血色实验室",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "1 张场景卡 + 2 张 PET"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "和风小屋",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "1 张场景卡 + 2 张 PET"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "哥特祭礼",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "1 张场景卡 + 2 张 PET"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "赛博朋克",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "1 张场景卡 + 2 张 PET"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "喵喵农场",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "1 张场景卡 + 2 张 PET"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "喵喵海滩",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "1 张场景卡 + 2 张 PET"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "喵喵西部小镇",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "1 张场景卡 + 2 张 PET"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "喵喵早餐街",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "1 张场景卡 + 2 张 PET"
+   }
+  },
+  {
+   "shop": "灵感捕梦阁",
+   "name": "枕边童话屋",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "1 张场景卡 + 3 张 PET"
+   }
+  },
+  {
+   "shop": "灵感捕梦阁",
+   "name": "银河杂物社",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "1 张场景卡 + 3 张 PET"
+   }
+  },
+  {
+   "shop": "灵感捕梦阁",
+   "name": "星河裁缝铺",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "1 张场景卡 + 3 张 PET"
+   }
+  },
+  {
+   "shop": "灵感捕梦阁",
+   "name": "梦色甜品屋",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "1 张场景卡 + 3 张 PET"
+   }
+  },
+  {
+   "shop": "拾光集",
+   "name": "圣诞狂欢谷",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "场景卡 + 3 张 PET + 1 张小补充"
+   }
+  },
+  {
+   "shop": "拾光集",
+   "name": "怪诞奇遇巷",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "场景卡 + 3 张 PET + 1 张小补充"
+   }
+  },
+  {
+   "shop": "拾光集",
+   "name": "枫丹居",
+   "data": {
+    "size": "190×230mm"
+   },
+   "expect": {
+    "size": "背卡 190×270mm，场景卡 190×230mm，PET 170×170mm"
+   }
+  },
+  {
+   "shop": "拾光集",
+   "name": "枫丹居",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "背卡 ×1 + 场景卡 ×1 + PET 贴纸 ×2"
+   }
+  },
+  {
+   "shop": "拾光集",
+   "name": "秋夕舍",
+   "data": {
+    "size": "190×230mm"
+   },
+   "expect": {
+    "size": "背卡 190×270mm，场景卡 190×230mm，PET 170×210mm"
+   }
+  },
+  {
+   "shop": "拾光集",
+   "name": "秋夕舍",
+   "data": {
+    "sheets": "PET×2"
+   },
+   "expect": {
+    "sheets": "背卡 ×1 + 场景卡 ×1 + PET 贴纸 ×2"
+   }
+  },
+  {
+   "shop": "米糯米",
+   "name": "心动小镇",
+   "data": {
+    "size": "295×194mm"
+   },
+   "expect": {
+    "size": "示意图 295×194mm，场景背卡 269×194mm"
+   }
+  },
+  {
+   "shop": "米糯米",
+   "name": "心动小镇",
+   "data": {
+    "sheets": "贴纸×3"
+   },
+   "expect": {
+    "sheets": "示意图 ×1 + 场景背卡 ×1 + 特油亮膜贴纸 ×3 + 辅助贴 ×1"
+   }
+  },
+  {
+   "shop": "米糯米",
+   "name": "冬夜小镇",
+   "data": {
+    "size": "295×194mm"
+   },
+   "expect": {
+    "size": "示意图 295×194mm，场景背卡 269×194mm"
+   }
+  },
+  {
+   "shop": "米糯米",
+   "name": "冬夜小镇",
+   "data": {
+    "sheets": "贴纸×3"
+   },
+   "expect": {
+    "sheets": "示意图 ×1 + 场景背卡 ×1 + 特油亮膜贴纸 ×3 + 辅助贴 ×1"
+   }
+  },
+  {
+   "shop": "宝星文化",
+   "name": "星星的派对",
+   "data": {
+    "size": "20×23cm"
+   },
+   "expect": {
+    "size": "场景卡 20×23cm，包装 21×29.7cm"
+   }
+  },
+  {
+   "shop": "宝星文化",
+   "name": "星星的派对",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "3 张 PET（19×20.4cm）"
+   }
+  },
+  {
+   "shop": "宝星文化",
+   "name": "星星的客厅",
+   "data": {
+    "size": "20×23cm"
+   },
+   "expect": {
+    "size": "场景卡 20×23cm，包装 21×29.7cm"
+   }
+  },
+  {
+   "shop": "宝星文化",
+   "name": "星星的客厅",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "3 张 PET（19×20.4cm）"
+   }
+  },
+  {
+   "shop": "宝星文化",
+   "name": "星星魔法屋",
+   "data": {
+    "size": "20×23cm"
+   },
+   "expect": {
+    "size": "场景卡 20×23cm，包装 21×29.7cm"
+   }
+  },
+  {
+   "shop": "宝星文化",
+   "name": "星星魔法屋",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "3 张 PET（19×20.4cm）"
+   }
+  },
+  {
+   "shop": "宝星文化",
+   "name": "星星电玩城",
+   "data": {
+    "size": "20×23cm"
+   },
+   "expect": {
+    "size": "场景卡 20×23cm，包装 21×29.7cm"
+   }
+  },
+  {
+   "shop": "宝星文化",
+   "name": "星星电玩城",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "3 张 PET（19×20.4cm）"
+   }
+  },
+  {
+   "shop": "宝星文化",
+   "name": "古风小镇",
+   "data": {
+    "size": "23.4×29.3"
+   },
+   "expect": {
+    "size": "场景卡 23.4×29.3，参考图 24×32"
+   }
+  },
+  {
+   "shop": "宝星文化",
+   "name": "旧时街道",
+   "data": {
+    "size": "29.5×32.4"
+   },
+   "expect": {
+    "size": "场景卡 29.5×32.4，参考图 29.5×32.4"
+   }
+  },
+  {
+   "shop": "宝星文化",
+   "name": "甜蜜卧室",
+   "data": {
+    "size": "24×26cm"
+   },
+   "expect": {
+    "size": "场景卡 24×26cm，包装 24.5×32cm"
+   }
+  },
+  {
+   "shop": "宝星文化",
+   "name": "甜蜜卧室",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "3 张 PET（19×20.4cm）"
+   }
+  },
+  {
+   "shop": "宝星文化",
+   "name": "甜蜜客厅",
+   "data": {
+    "size": "24×26cm"
+   },
+   "expect": {
+    "size": "场景卡 24×26cm，包装 24.5×32cm"
+   }
+  },
+  {
+   "shop": "宝星文化",
+   "name": "甜蜜客厅",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "3 张 PET（19×20.4cm）"
+   }
+  },
+  {
+   "shop": "宝星文化",
+   "name": "冰箱里的小世界",
+   "data": {
+    "size": "21×30cm"
+   },
+   "expect": {
+    "size": "场景卡 21×30cm，包装 22×34cm"
+   }
+  },
+  {
+   "shop": "宝星文化",
+   "name": "冰箱里的小世界",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "3 张 PET（19×20.4cm）"
+   }
+  },
+  {
+   "shop": "宝星文化",
+   "name": "魔法蘑菇屋",
+   "data": {
+    "size": "24×26cm"
+   },
+   "expect": {
+    "size": "场景卡 24×26cm，包装 26.5×34cm"
+   }
+  },
+  {
+   "shop": "宝星文化",
+   "name": "魔法蘑菇屋",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "3 张 PET（19×20.4cm）"
+   }
+  },
+  {
+   "shop": "宝星文化",
+   "name": "周末广场",
+   "data": {
+    "size": "22×28cm"
+   },
+   "expect": {
+    "size": "场景卡 22×28cm，包装 24×32cm"
+   }
+  },
+  {
+   "shop": "宝星文化",
+   "name": "周末广场",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "3 张 PET（19.5×22.8cm）"
+   }
+  },
+  {
+   "shop": "小景浮生",
+   "name": "鲸落杂货铺",
+   "data": {
+    "sheets": "PET×4"
+   },
+   "expect": {
+    "sheets": "场景卡×1 + PET贴纸×4 + 背卡×1 + 步骤图×1"
    }
   }
  ],
