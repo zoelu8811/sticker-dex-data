@@ -1,7 +1,7 @@
 {
- "builtAt": 1796057405140,
- "name": "pnl",
- "title": "pnl · 词条更新：最近加了 织纸间 星坠镇-休息日、织纸间 星坠镇-庆典日、织纸间 苹果小镇-100周年 等",
+ "builtAt": 1796057463489,
+ "name": "pnm",
+ "title": "pnm · 词条更新：最近加了 织纸间 星坠镇-休息日、织纸间 星坠镇-庆典日、织纸间 苹果小镇-100周年 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1188,7 +1188,7 @@
    "_id": "xhs-bc60d3722a",
    "name": "魔法学院案",
    "shop": "织纸间",
-   "series": "大侦探1.0",
+   "series": "4.0",
    "films": "",
    "desc": "",
    "official": false,
@@ -1208,7 +1208,7 @@
    "_id": "xhs-15165ab7ac",
    "name": "古堡惊奇案",
    "shop": "织纸间",
-   "series": "大侦探1.0",
+   "series": "4.0",
    "films": "",
    "desc": "",
    "official": false,
@@ -16527,6 +16527,26 @@
    },
    "expect": {
     "desc": ""
+   }
+  },
+  {
+   "shop": "织纸间",
+   "name": "古堡惊奇案",
+   "data": {
+    "series": "4.0"
+   },
+   "expect": {
+    "series": "大侦探1.0"
+   }
+  },
+  {
+   "shop": "织纸间",
+   "name": "魔法学院案",
+   "data": {
+    "series": "4.0"
+   },
+   "expect": {
+    "series": "大侦探1.0"
    }
   }
  ],
