@@ -1,7 +1,7 @@
 {
- "builtAt": 1796042358827,
- "name": "pmq",
- "title": "pmq · 词条更新：最近加了 小景浮生 鲸落杂货铺、小景浮生 苔藓汤屋、小景浮生 云起·山间茶寮 等",
+ "builtAt": 1796042733458,
+ "name": "pmr",
+ "title": "pmr · 词条更新：最近加了 十七迹 紫色渐变直镊、十七迹 深蓝渐变直镊、十七迹 浅蓝渐变直镊 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1105,6 +1105,66 @@
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
   },
   {
+   "_id": "xhs-f29413c258",
+   "name": "紫色渐变直镊",
+   "shop": "十七迹",
+   "series": "天使系列",
+   "films": "",
+   "desc": "天使翅膀图案，直镊",
+   "official": false,
+   "type": "工具",
+   "set": "",
+   "theme": "",
+   "price": "18.8",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 十七迹文创 商品页截图（用户 11-30 发）"
+  },
+  {
+   "_id": "xhs-38ac0a9b68",
+   "name": "深蓝渐变直镊",
+   "shop": "十七迹",
+   "series": "天使系列",
+   "films": "",
+   "desc": "天使翅膀图案，直镊",
+   "official": false,
+   "type": "工具",
+   "set": "",
+   "theme": "",
+   "price": "18.8",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 十七迹文创 商品页截图（用户 11-30 发）"
+  },
+  {
+   "_id": "xhs-49e82f6229",
+   "name": "浅蓝渐变直镊",
+   "shop": "十七迹",
+   "series": "天使系列",
+   "films": "",
+   "desc": "天使翅膀图案，直镊",
+   "official": false,
+   "type": "工具",
+   "set": "",
+   "theme": "",
+   "price": "18.8",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 十七迹文创 商品页截图（用户 11-30 发）"
+  },
+  {
    "_id": "xhs-2a89980458",
    "name": "鲸落杂货铺",
    "shop": "小景浮生",
@@ -1263,26 +1323,6 @@
    "pieces": "",
    "artist": "",
    "src": "抖音 小景浮生 商品页截图（用户 11-30 发）"
-  },
-  {
-   "_id": "xhs-9105472c65",
-   "name": "天使系列",
-   "shop": "十七迹",
-   "series": "",
-   "films": "",
-   "desc": "紫粉渐变，天使翅膀图案",
-   "official": false,
-   "type": "工具",
-   "set": "",
-   "theme": "",
-   "price": "",
-   "size": "",
-   "sheets": "",
-   "fit": "",
-   "craft": "",
-   "pieces": "",
-   "artist": "",
-   "src": "用户 11-30 发的镊子汇总"
   },
   {
    "_id": "xhs-250ecd33fe",
@@ -8562,7 +8602,8 @@
   "xhs-cd99178319",
   "xhs-11784ab7ae",
   "xhs-6088c8442e",
-  "xhs-8e88dd9a7b"
+  "xhs-8e88dd9a7b",
+  "xhs-9105472c65"
  ],
  "fill": [
   {
@@ -9174,6 +9215,46 @@
    },
    "expect": {
     "desc": "图透时说预计 12 月底上线"
+   }
+  },
+  {
+   "shop": "星河屋",
+   "name": "星梦织造铺",
+   "data": {
+    "size": "135×186mm"
+   },
+   "expect": {
+    "size": "背纸卡板137×220mm；场景卡135×186mm；PET 100×150mm×2 + 133×100mm"
+   }
+  },
+  {
+   "shop": "星河屋",
+   "name": "星梦织造铺",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "背纸卡板×1 + 场景卡×1（哑膜）+ PET贴纸×3（数码特油亮膜）"
+   }
+  },
+  {
+   "shop": "星河屋",
+   "name": "光匠童话铺",
+   "data": {
+    "size": "135×186mm"
+   },
+   "expect": {
+    "size": "背纸卡板137×220mm；场景卡135×186mm；PET 120×170mm、121×140mm、120×98mm"
+   }
+  },
+  {
+   "shop": "星河屋",
+   "name": "光匠童话铺",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "背纸卡板×1 + 场景卡×1（哑膜）+ PET贴纸×3（数码特油亮膜）"
    }
   }
  ],
