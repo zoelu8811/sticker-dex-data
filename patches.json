@@ -1,7 +1,7 @@
 {
- "builtAt": 1796014419965,
- "name": "pml",
- "title": "pml · 词条更新：最近加了 嘉嘉简简 满汉全席、嘉嘉简简 佛萝蒂、嘉嘉简简 银行大劫案 等",
+ "builtAt": 1796040317651,
+ "name": "pmm",
+ "title": "pmm · 词条更新：最近加了 十七迹 天使系列、星河屋 诸事顺遂、星河屋 好柿发生 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,126 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-9105472c65",
+   "name": "天使系列",
+   "shop": "十七迹",
+   "series": "",
+   "films": "",
+   "desc": "紫粉渐变，天使翅膀图案",
+   "official": false,
+   "type": "工具",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "用户 11-30 发的镊子汇总"
+  },
+  {
+   "_id": "xhs-250ecd33fe",
+   "name": "诸事顺遂",
+   "shop": "星河屋",
+   "series": "",
+   "films": "",
+   "desc": "金羽；白底彩色图案，尖度 0.08mm",
+   "official": false,
+   "type": "工具",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "用户 11-30 发的镊子汇总"
+  },
+  {
+   "_id": "xhs-33a1a9270c",
+   "name": "好柿发生",
+   "shop": "星河屋",
+   "series": "",
+   "films": "",
+   "desc": "金羽；白底彩色图案，尖度 0.08mm",
+   "official": false,
+   "type": "工具",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "用户 11-30 发的镊子汇总"
+  },
+  {
+   "_id": "xhs-3843df674b",
+   "name": "森屿精灵",
+   "shop": "星河屋",
+   "series": "",
+   "films": "",
+   "desc": "海豚；白底彩色图案，尖度 0.08mm",
+   "official": false,
+   "type": "工具",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "用户 11-30 发的镊子汇总"
+  },
+  {
+   "_id": "xhs-e86cc7e230",
+   "name": "萌宠系列",
+   "shop": "dokyou",
+   "series": "",
+   "films": "",
+   "desc": "一套：金羽夹 + 流萤粉兔直镊；圆弧夹尖",
+   "official": false,
+   "type": "工具",
+   "set": "",
+   "theme": "",
+   "price": "16.9",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "用户 11-30 发的镊子汇总"
+  },
+  {
+   "_id": "xhs-42daf21013",
+   "name": "绒绒兔",
+   "shop": "云绒文创",
+   "series": "1.0",
+   "films": "",
+   "desc": "粉蓝配色，小兔子图案；UV 闪粉、超精密、热处理",
+   "official": false,
+   "type": "工具",
+   "set": "",
+   "theme": "",
+   "price": "29.9",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "用户 11-30 发的镊子汇总"
   },
   {
    "_id": "xhs-d18620c516",
@@ -8300,6 +8420,39 @@
     "films": "高透亮膜",
     "price": "13.8"
    }
+  },
+  {
+   "shop": "云星星文创",
+   "name": "苹果彩带",
+   "data": {
+    "price": "19.8",
+    "desc": "甜芋小猫系列，金羽；光油立体浮雕 + 细闪"
+   }
+  },
+  {
+   "shop": "云星星文创",
+   "name": "糖果面包",
+   "data": {
+    "price": "19.8",
+    "desc": "甜芋小猫系列，海豚；光油立体浮雕 + 细闪"
+   }
+  },
+  {
+   "shop": "云星星文创",
+   "name": "四叶草猫",
+   "data": {
+    "price": "19.8",
+    "desc": "甜芋小猫系列，直镊；光油立体浮雕 + 细闪"
+   }
+  },
+  {
+   "shop": "夹疯啦",
+   "name": "玄猫",
+   "data": {
+    "series": "1.0",
+    "price": "18.8",
+    "desc": "单支 18.8，套装 36.8；两支并排能拼成一只黑猫，黑底闪粉、粉紫色调"
+   }
   }
  ],
  "shopRename": {
@@ -8866,76 +9019,6 @@
  ],
  "drops": [
   {
-   "key": "d376a1b12d9d38ef9",
-   "shop": "知意",
-   "name": "柯桥古镇 水上婚礼",
-   "start": 1795953600000,
-   "end": null,
-   "platform": "",
-   "price": "",
-   "note": "3.0 补货"
-  },
-  {
-   "key": "dbfe46138889b7a7b",
-   "shop": "知意",
-   "name": "八字桥的清晨",
-   "start": 1795953600000,
-   "end": null,
-   "platform": "",
-   "price": "",
-   "note": "3.0 补货"
-  },
-  {
-   "key": "d0b7403d84bf3ad21",
-   "shop": "知意",
-   "name": "安昌古镇",
-   "start": 1795953600000,
-   "end": null,
-   "platform": "",
-   "price": "",
-   "note": "3.0 补货"
-  },
-  {
-   "key": "d15c4dea96f2ffee2",
-   "shop": "知意",
-   "name": "府山早市",
-   "start": 1795953600000,
-   "end": null,
-   "platform": "",
-   "price": "",
-   "note": "3.0 补货"
-  },
-  {
-   "key": "da98c343b94f9d898",
-   "shop": "卷毛羊",
-   "name": "逮捕 占道经营",
-   "start": 1795950900000,
-   "end": null,
-   "platform": "抖音",
-   "price": "11.8",
-   "note": "3.0 闭不上嘴系列 上架"
-  },
-  {
-   "key": "d79053722cdcffddd",
-   "shop": "卷毛羊",
-   "name": "电玩夜市 炸锅",
-   "start": 1795950900000,
-   "end": null,
-   "platform": "抖音",
-   "price": "11.8",
-   "note": "3.0 闭不上嘴系列 上架"
-  },
-  {
-   "key": "df1d4e136921a36d6",
-   "shop": "卷毛羊",
-   "name": "深山 快递翻车",
-   "start": 1795950900000,
-   "end": null,
-   "platform": "抖音",
-   "price": "11.8",
-   "note": "3.0 闭不上嘴系列 上架"
-  },
-  {
    "key": "d6d5dd0f681a0f19b",
    "shop": "菠萝碎碎念",
    "name": "神灯旅店",
@@ -9034,76 +9117,6 @@
    "platform": "",
    "price": "",
    "note": "3.0 上新"
-  },
-  {
-   "key": "d189da69a05c14b11",
-   "shop": "十一玖",
-   "name": "梨园惊梦",
-   "start": 1795950000000,
-   "end": null,
-   "platform": "抖音",
-   "price": "",
-   "note": "6.0 补货"
-  },
-  {
-   "key": "de424a570dc9e2c94",
-   "shop": "天空岛文创",
-   "name": "8D山城",
-   "start": 1795953600000,
-   "end": null,
-   "platform": "抖音",
-   "price": "",
-   "note": "17.0"
-  },
-  {
-   "key": "d79fd008214fd545b",
-   "shop": "天空岛文创",
-   "name": "绿町小镇",
-   "start": 1795953600000,
-   "end": null,
-   "platform": "抖音",
-   "price": "",
-   "note": "17.0"
-  },
-  {
-   "key": "d0a5b98906a5e93f5",
-   "shop": "天空岛文创",
-   "name": "猫狗双全",
-   "start": 1795953600000,
-   "end": null,
-   "platform": "抖音",
-   "price": "",
-   "note": "17.0"
-  },
-  {
-   "key": "d34ca6b1844fa79b2",
-   "shop": "可可露丽",
-   "name": "宠物机猫咪小镇",
-   "start": 1795953600000,
-   "end": null,
-   "platform": "抖音",
-   "price": "",
-   "note": "6.0"
-  },
-  {
-   "key": "d265910e5f80fafab",
-   "shop": "可可露丽",
-   "name": "国王码头",
-   "start": 1795953600000,
-   "end": null,
-   "platform": "抖音",
-   "price": "",
-   "note": "6.0"
-  },
-  {
-   "key": "d30b1c0feb5eec026",
-   "shop": "可可露丽",
-   "name": "海底童话镇",
-   "start": 1795953600000,
-   "end": null,
-   "platform": "抖音",
-   "price": "",
-   "note": "6.0"
   },
   {
    "key": "df98de6a88616b68a",
@@ -9306,16 +9319,6 @@
    "note": "3.0 爆品补货"
   },
   {
-   "key": "dd34f3d721d9a84d9",
-   "shop": "十一玖",
-   "name": "血河志怪",
-   "start": 1795950000000,
-   "end": null,
-   "platform": "抖音",
-   "price": "",
-   "note": "7.0 上架"
-  },
-  {
    "key": "df1a30704a111728c",
    "shop": "艺蓝",
    "name": "小镇烟花集",
@@ -9498,28 +9501,6 @@
   },
   {
    "tool": false,
-   "key": "s8c590868f2c54900",
-   "shop": "可可露丽",
-   "series": "3.0",
-   "start": 1795953600000,
-   "end": null,
-   "platform": "抖音",
-   "price": "",
-   "note": "补货（3.0 文创店）"
-  },
-  {
-   "tool": false,
-   "key": "s2a65eb42b431b1c4",
-   "shop": "可可露丽",
-   "series": "4.0",
-   "start": 1795953600000,
-   "end": null,
-   "platform": "抖音",
-   "price": "",
-   "note": "补货（4.0 猫猫小巷）"
-  },
-  {
-   "tool": false,
    "key": "s896375f738e7a697",
    "shop": "米糯米",
    "series": "3.0",
@@ -9528,72 +9509,6 @@
    "platform": "抖音",
    "price": "",
    "note": "补货（下雪天的氛围感）"
-  },
-  {
-   "tool": false,
-   "key": "s3b4d95f04cb5885b",
-   "shop": "子亦文创",
-   "series": "11.0",
-   "start": 1795946400000,
-   "end": null,
-   "platform": "抖音",
-   "price": "",
-   "note": "11.0 合集本上架"
-  },
-  {
-   "tool": false,
-   "key": "s9794b7af3bf6c7da",
-   "shop": "十一玖",
-   "series": "6.0",
-   "start": 1795950000000,
-   "end": null,
-   "platform": "抖音",
-   "price": "",
-   "note": "6.0 上架"
-  },
-  {
-   "tool": false,
-   "key": "s8b1af1bc04cd3fd7",
-   "shop": "十一玖",
-   "series": "7.0",
-   "start": 1795950000000,
-   "end": null,
-   "platform": "抖音",
-   "price": "",
-   "note": "7.0 上架"
-  },
-  {
-   "tool": false,
-   "key": "sbbef5d4994c49010",
-   "shop": "纸次方",
-   "series": "39.0",
-   "start": 1795950900000,
-   "end": null,
-   "platform": "抖音",
-   "price": "",
-   "note": "补货"
-  },
-  {
-   "tool": false,
-   "key": "s69b98467dfa112cb",
-   "shop": "纸次方",
-   "series": "40.0",
-   "start": 1795950900000,
-   "end": null,
-   "platform": "抖音",
-   "price": "",
-   "note": "补货"
-  },
-  {
-   "tool": false,
-   "key": "s10c8f7eb0f1130bc",
-   "shop": "纸次方",
-   "series": "41.0",
-   "start": 1795950900000,
-   "end": null,
-   "platform": "抖音",
-   "price": "",
-   "note": "补货"
   },
   {
    "tool": false,
