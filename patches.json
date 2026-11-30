@@ -1,7 +1,7 @@
 {
- "builtAt": 1796044456505,
- "name": "pmx",
- "title": "pmx · 词条更新：最近加了 艾兜 市井话团圆、艾兜 圣诞欢乐小镇、艾兜 雪里光年 等",
+ "builtAt": 1796044529774,
+ "name": "pmy",
+ "title": "pmy · 词条更新：最近加了 艾兜 市井话团圆、艾兜 圣诞欢乐小镇、艾兜 雪里光年 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1150,7 +1150,7 @@
    "shop": "艾兜",
    "series": "2.0",
    "films": "满油亮膜",
-   "desc": "加大号",
+   "desc": "",
    "official": false,
    "type": "",
    "set": "",
@@ -1170,7 +1170,7 @@
    "shop": "艾兜",
    "series": "2.0",
    "films": "满油亮膜",
-   "desc": "加大号",
+   "desc": "",
    "official": false,
    "type": "",
    "set": "",
@@ -13706,6 +13706,26 @@
    },
    "expect": {
     "artist": "花荷子lsl"
+   }
+  },
+  {
+   "shop": "艾兜",
+   "name": "长街夜年",
+   "data": {
+    "desc": ""
+   },
+   "expect": {
+    "desc": "加大号"
+   }
+  },
+  {
+   "shop": "艾兜",
+   "name": "雪里光年",
+   "data": {
+    "desc": ""
+   },
+   "expect": {
+    "desc": "加大号"
    }
   }
  ],
