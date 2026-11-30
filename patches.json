@@ -1,7 +1,7 @@
 {
- "builtAt": 1796042329871,
- "name": "pmp",
- "title": "pmp · 词条更新：最近加了 小景浮生 鲸落杂货铺、小景浮生 苔藓汤屋、小景浮生 云起·山间茶寮 等",
+ "builtAt": 1796042358827,
+ "name": "pmq",
+ "title": "pmq · 词条更新：最近加了 小景浮生 鲸落杂货铺、小景浮生 苔藓汤屋、小景浮生 云起·山间茶寮 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1288,7 +1288,7 @@
    "_id": "xhs-250ecd33fe",
    "name": "诸事顺遂",
    "shop": "星河屋",
-   "series": "",
+   "series": "Milky Way",
    "films": "",
    "desc": "金羽；白底彩色图案，尖度 0.08mm",
    "official": false,
@@ -1308,7 +1308,7 @@
    "_id": "xhs-33a1a9270c",
    "name": "好柿发生",
    "shop": "星河屋",
-   "series": "",
+   "series": "Milky Way",
    "films": "",
    "desc": "金羽；白底彩色图案，尖度 0.08mm",
    "official": false,
@@ -1328,7 +1328,7 @@
    "_id": "xhs-3843df674b",
    "name": "森屿精灵",
    "shop": "星河屋",
-   "series": "",
+   "series": "Milky Way",
    "films": "",
    "desc": "海豚；白底彩色图案，尖度 0.08mm",
    "official": false,
