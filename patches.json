@@ -1,7 +1,7 @@
 {
- "builtAt": 1796043522827,
- "name": "pmt",
- "title": "pmt · 词条更新：最近加了 dokyou 敢敢小熊、dokyou 松塔小咪、dokyou 流萤粉兔 等",
+ "builtAt": 1796043616140,
+ "name": "pmu",
+ "title": "pmu · 词条更新：最近加了 利胜 误入妖怪食街、利胜 零食超市、dokyou 敢敢小熊 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,46 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-d3364ee3e3",
+   "name": "误入妖怪食街",
+   "shop": "利胜",
+   "series": "15.0",
+   "films": "",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "11.8",
+   "size": "21×29.5cm",
+   "sheets": "PET×4",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 利胜文创 商品页截图（用户 12-01 发）"
+  },
+  {
+   "_id": "xhs-6485be3e34",
+   "name": "零食超市",
+   "shop": "利胜",
+   "series": "15.0",
+   "films": "",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "11.8",
+   "size": "21×29.5cm",
+   "sheets": "PET×4",
+   "fit": "",
+   "craft": "刀模模切",
+   "pieces": "245+",
+   "artist": "花荷子lsl",
+   "src": "抖音 利胜文创 商品页截图（用户 12-01 发）"
   },
   {
    "_id": "xhs-28f9436499",
@@ -8714,6 +8754,26 @@
     "series": "1.0",
     "price": "18.8",
     "desc": "单支 18.8，套装 36.8；两支并排能拼成一只黑猫，黑底闪粉、粉紫色调"
+   }
+  },
+  {
+   "shop": "利胜",
+   "name": "菜食场",
+   "data": {
+    "series": "15.0",
+    "price": "11.8",
+    "size": "21×29.5cm",
+    "sheets": "PET×4"
+   }
+  },
+  {
+   "shop": "利胜",
+   "name": "雅物书房",
+   "data": {
+    "series": "15.0",
+    "price": "11.8",
+    "size": "21×29.5cm",
+    "sheets": "PET×4"
    }
   }
  ],
