@@ -1,7 +1,7 @@
 {
- "builtAt": 1796149281608,
- "name": "pow",
- "title": "pow · 词条更新：最近加了 大麦洛洛 栖心四序·隅、大麦洛洛 栖心四序·映、大麦洛洛 栖心四序·光 等",
+ "builtAt": 1796151003038,
+ "name": "pox",
+ "title": "pox · 词条更新：最近加了 大麦洛洛 指尖魔法工坊、大麦洛洛 栖心四序·隅、大麦洛洛 栖心四序·映 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,26 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-b164a21ceb",
+   "name": "指尖魔法工坊",
+   "shop": "大麦洛洛",
+   "series": "22.0",
+   "films": "亮膜",
+   "desc": "线条定位，贴纸分区",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "180×145mm",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 大麦洛洛 22.0 商品页截图（用户 12-02 发）"
   },
   {
    "_id": "xhs-4067801beb",
