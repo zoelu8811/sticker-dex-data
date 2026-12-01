@@ -1,7 +1,7 @@
 {
- "builtAt": 1796145949608,
- "name": "pof",
- "title": "pof · 词条更新：最近加了 柿子 美食街臭豆腐店、柿子 缤纷万象游乐汇、柿子 烘焙厨房 等",
+ "builtAt": 1796146007860,
+ "name": "pog",
+ "title": "pog · 词条更新：最近加了 柿子 高精密镊子、柿子 美食街臭豆腐店、柿子 缤纷万象游乐汇 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,26 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-891f99b550",
+   "name": "高精密镊子",
+   "shop": "柿子",
+   "series": "",
+   "films": "",
+   "desc": "长金羽 / 海豚，白底小熊印花",
+   "official": false,
+   "type": "工具",
+   "set": "",
+   "theme": "",
+   "price": "17.8",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 柿子文创 商品页（用户 12-02 发，已下架）"
   },
   {
    "_id": "xhs-9707d8c36f",
