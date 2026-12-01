@@ -1,7 +1,7 @@
 {
- "builtAt": 1796146007860,
- "name": "pog",
- "title": "pog · 词条更新：最近加了 柿子 高精密镊子、柿子 美食街臭豆腐店、柿子 缤纷万象游乐汇 等",
+ "builtAt": 1796146036984,
+ "name": "poh",
+ "title": "poh · 词条更新：最近加了 柿子 高精密镊子、柿子 美食街臭豆腐店、柿子 缤纷万象游乐汇 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1137,7 +1137,7 @@
    "theme": "",
    "price": "10.8",
    "size": "185×245mm",
-   "sheets": "PET×4+白墨增补",
+   "sheets": "PET×4",
    "fit": "",
    "craft": "",
    "pieces": "",
@@ -1157,7 +1157,7 @@
    "theme": "",
    "price": "10.8",
    "size": "185×245mm",
-   "sheets": "PET×3+白墨增补",
+   "sheets": "PET×3",
    "fit": "",
    "craft": "",
    "pieces": "",
@@ -1177,7 +1177,7 @@
    "theme": "",
    "price": "10.8",
    "size": "150×200mm",
-   "sheets": "PET×3+白墨增补",
+   "sheets": "PET×3",
    "fit": "",
    "craft": "",
    "pieces": "",
@@ -1197,7 +1197,7 @@
    "theme": "",
    "price": "10.8",
    "size": "150×200mm",
-   "sheets": "PET×3+白墨增补",
+   "sheets": "PET×3",
    "fit": "",
    "craft": "",
    "pieces": "",
@@ -19048,6 +19048,46 @@
    },
    "expect": {
     "films": "柔闪贝壳光、爆闪贝壳光"
+   }
+  },
+  {
+   "shop": "柿子",
+   "name": "春日午后の房间",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "PET×3+白墨增补"
+   }
+  },
+  {
+   "shop": "柿子",
+   "name": "烘焙厨房",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "PET×3+白墨增补"
+   }
+  },
+  {
+   "shop": "柿子",
+   "name": "缤纷万象游乐汇",
+   "data": {
+    "sheets": "PET×3"
+   },
+   "expect": {
+    "sheets": "PET×3+白墨增补"
+   }
+  },
+  {
+   "shop": "柿子",
+   "name": "美食街臭豆腐店",
+   "data": {
+    "sheets": "PET×4"
+   },
+   "expect": {
+    "sheets": "PET×4+白墨增补"
    }
   }
  ],
