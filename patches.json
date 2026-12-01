@@ -1,7 +1,7 @@
 {
- "builtAt": 1796151003038,
- "name": "pox",
- "title": "pox · 词条更新：最近加了 大麦洛洛 指尖魔法工坊、大麦洛洛 栖心四序·隅、大麦洛洛 栖心四序·映 等",
+ "builtAt": 1796151081054,
+ "name": "poy",
+ "title": "poy · 词条更新：最近加了 大麦洛洛 通往愿望城、大麦洛洛 坠入镜界、大麦洛洛 指尖魔法工坊 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,46 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-1ccd73ce54",
+   "name": "通往愿望城",
+   "shop": "大麦洛洛",
+   "series": "16.0",
+   "films": "特油",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 大麦洛洛 商品页截图（用户 12-02 发，已下架）"
+  },
+  {
+   "_id": "xhs-d6684b3850",
+   "name": "坠入镜界",
+   "shop": "大麦洛洛",
+   "series": "16.0",
+   "films": "特油",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "10.9",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 大麦洛洛 商品页截图（用户 12-02 发，已下架）"
   },
   {
    "_id": "xhs-b164a21ceb",
