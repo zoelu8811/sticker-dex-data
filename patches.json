@@ -1,7 +1,7 @@
 {
- "builtAt": 1796102223393,
- "name": "pnq",
- "title": "pnq · 词条更新：最近加了 织纸间 猫咪在海边开了一家店铺、织纸间 猫咪化妆店、织纸间 新年快乐 等",
+ "builtAt": 1796102281412,
+ "name": "pnr",
+ "title": "pnr · 词条更新：最近加了 织纸间 猫咪在海边开了一家店铺、织纸间 猫咪化妆店、织纸间 新年快乐 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -9801,7 +9801,7 @@
    "name": "春日闺阁",
    "data": {
     "size": "290×205mm",
-    "sheets": "PET×4"
+    "sheets": "PET×3大+1小"
    }
   },
   {
@@ -9809,7 +9809,7 @@
    "name": "春日閨閣",
    "data": {
     "size": "290×205mm",
-    "sheets": "PET×4"
+    "sheets": "PET×3大+1小"
    }
   },
   {
@@ -9817,7 +9817,7 @@
    "name": "雅韵膳房",
    "data": {
     "size": "290×205mm",
-    "sheets": "PET×4"
+    "sheets": "PET×3大+1小"
    }
   },
   {
@@ -9825,7 +9825,7 @@
    "name": "雅韻膳房",
    "data": {
     "size": "290×205mm",
-    "sheets": "PET×4"
+    "sheets": "PET×3大+1小"
    }
   }
  ],
@@ -16778,6 +16778,46 @@
    },
    "expect": {
     "series": "大侦探2.0"
+   }
+  },
+  {
+   "shop": "叠梦",
+   "name": "春日闺阁",
+   "data": {
+    "sheets": "PET×3大+1小"
+   },
+   "expect": {
+    "sheets": "PET×4"
+   }
+  },
+  {
+   "shop": "叠梦",
+   "name": "春日閨閣",
+   "data": {
+    "sheets": "PET×3大+1小"
+   },
+   "expect": {
+    "sheets": "PET×4"
+   }
+  },
+  {
+   "shop": "叠梦",
+   "name": "雅韵膳房",
+   "data": {
+    "sheets": "PET×3大+1小"
+   },
+   "expect": {
+    "sheets": "PET×4"
+   }
+  },
+  {
+   "shop": "叠梦",
+   "name": "雅韻膳房",
+   "data": {
+    "sheets": "PET×3大+1小"
+   },
+   "expect": {
+    "sheets": "PET×4"
    }
   }
  ],
