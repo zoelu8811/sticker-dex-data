@@ -1,7 +1,7 @@
 {
- "builtAt": 1796146111067,
- "name": "poi",
- "title": "poi · 词条更新：最近加了 柿子 繁花集序、柿子 街角花信、柿子 浪漫封装站 等",
+ "builtAt": 1796146143746,
+ "name": "poj",
+ "title": "poj · 词条更新：最近加了 柿子 宇宙画师、柿子 繁花集序、柿子 街角花信 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,26 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-3b82bef308",
+   "name": "宇宙画师",
+   "shop": "柿子",
+   "series": "12.0",
+   "films": "特油、覆亮膜",
+   "desc": "刀模切割",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "150×230mm",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "辛一",
+   "src": "小红书 柿子文创 12.0 画画篇预告（用户 12-02 发）"
   },
   {
    "_id": "xhs-777b7a29a6",
