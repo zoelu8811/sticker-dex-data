@@ -1,7 +1,7 @@
 {
- "builtAt": 1796148628835,
- "name": "pos",
- "title": "pos · 词条更新：最近加了 大麦洛洛 萌趣玩具满屋、大麦洛洛 暖光甜梦聚夜、大麦洛洛 偷藏一块甜饼 等",
+ "builtAt": 1796148659022,
+ "name": "pot",
+ "title": "pot · 词条更新：最近加了 大麦洛洛 桥洞之下、大麦洛洛 萌趣玩具满屋、大麦洛洛 暖光甜梦聚夜 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,26 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-af0f6d0622",
+   "name": "桥洞之下",
+   "shop": "大麦洛洛",
+   "series": "10.0",
+   "films": "特油",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "13.8",
+   "size": "188×250mm",
+   "sheets": "PET×2",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "nafis",
+   "src": "抖音 大麦洛洛 商品页截图（用户 12-02 发）"
   },
   {
    "_id": "xhs-d9981cb23b",
