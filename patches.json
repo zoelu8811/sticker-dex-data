@@ -1,7 +1,7 @@
 {
- "builtAt": 1796102963363,
- "name": "pnw",
- "title": "pnw · 词条更新：最近加了 晓花园 干净女卫生、晓花园 东北大澡堂、晓花园 扁猫早市 等",
+ "builtAt": 1796103015783,
+ "name": "pnx",
+ "title": "pnx · 词条更新：最近加了 晓花园 干净女卫生、晓花园 东北大澡堂、晓花园 扁猫早市 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1165,26 +1165,6 @@
    "src": "抖音 文创春天（用户 12-01 表）"
   },
   {
-   "_id": "xhs-da8d4395d3",
-   "name": "春天的花",
-   "shop": "星落之地",
-   "series": "17.0",
-   "films": "",
-   "desc": "",
-   "official": false,
-   "type": "",
-   "set": "",
-   "theme": "",
-   "price": "10（SWBT上文比特）",
-   "size": "",
-   "sheets": "",
-   "fit": "",
-   "craft": "",
-   "pieces": "",
-   "artist": "",
-   "src": "抖音 SWBT上文比特（用户 12-01 表）"
-  },
-  {
    "_id": "xhs-5c3e0b35ed",
    "name": "洛可可茶歇",
    "shop": "星星糖",
@@ -1405,26 +1385,6 @@
    "src": "抖音 安思文具专营店（用户 12-01 表）"
   },
   {
-   "_id": "xhs-043e48a101",
-   "name": "鲸喜海鲜自助",
-   "shop": "才芈",
-   "series": "5.0",
-   "films": "",
-   "desc": "",
-   "official": false,
-   "type": "",
-   "set": "",
-   "theme": "",
-   "price": "13.28（安思文具专营店）",
-   "size": "",
-   "sheets": "",
-   "fit": "",
-   "craft": "",
-   "pieces": "",
-   "artist": "",
-   "src": "抖音 安思文具专营店（用户 12-01 表）"
-  },
-  {
    "_id": "xhs-fcc268f245",
    "name": "废墟里的乌托邦",
    "shop": "才芈",
@@ -1443,26 +1403,6 @@
    "pieces": "",
    "artist": "",
    "src": "抖音 才芈文创（用户 12-01 表）"
-  },
-  {
-   "_id": "xhs-a90f186905",
-   "name": "赛博畅享未来",
-   "shop": "才芈",
-   "series": "2.0",
-   "films": "",
-   "desc": "",
-   "official": false,
-   "type": "",
-   "set": "",
-   "theme": "",
-   "price": "",
-   "size": "",
-   "sheets": "",
-   "fit": "",
-   "craft": "",
-   "pieces": "",
-   "artist": "",
-   "src": "抖音 SWBT上文比特（用户 12-01 表）"
   },
   {
    "_id": "xhs-96b04cb075",
@@ -10424,7 +10364,10 @@
   "xhs-6088c8442e",
   "xhs-8e88dd9a7b",
   "xhs-9105472c65",
-  "xhs-e86cc7e230"
+  "xhs-e86cc7e230",
+  "xhs-a90f186905",
+  "xhs-043e48a101",
+  "xhs-da8d4395d3"
  ],
  "fill": [
   {
@@ -10519,6 +10462,20 @@
    "data": {
     "size": "290×205mm",
     "sheets": "PET×3大+1小"
+   }
+  },
+  {
+   "shop": "才芈",
+   "name": "鲸喜海鲜",
+   "data": {
+    "price": "13.28（安思文具专营店）"
+   }
+  },
+  {
+   "shop": "星落之地",
+   "name": "筑家·春天的花",
+   "data": {
+    "price": "10（SWBT上文比特）"
    }
   }
  ],
