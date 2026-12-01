@@ -1,7 +1,7 @@
 {
- "builtAt": 1796102757381,
- "name": "pnu",
- "title": "pnu · 词条更新：最近加了 两个眼儿 雾蓝午后、两个眼儿 陕北风情、两个眼儿 泼水节 等",
+ "builtAt": 1796102808456,
+ "name": "pnv",
+ "title": "pnv · 词条更新：最近加了 两个眼儿 雾蓝午后、两个眼儿 陕北风情、两个眼儿 泼水节 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1116,7 +1116,7 @@
    "set": "",
    "theme": "",
    "price": "18.8",
-   "size": "A4",
+   "size": "297×210mm",
    "sheets": "PET×3",
    "fit": "",
    "craft": "",
@@ -1136,7 +1136,7 @@
    "set": "",
    "theme": "",
    "price": "15.8",
-   "size": "A4",
+   "size": "297×210mm",
    "sheets": "PET×2",
    "fit": "",
    "craft": "",
@@ -1156,7 +1156,7 @@
    "set": "",
    "theme": "",
    "price": "15.8",
-   "size": "A4",
+   "size": "297×210mm",
    "sheets": "PET×3",
    "fit": "",
    "craft": "",
@@ -16958,6 +16958,36 @@
    },
    "expect": {
     "sheets": "PET×4"
+   }
+  },
+  {
+   "shop": "两个眼儿",
+   "name": "泼水节",
+   "data": {
+    "size": "297×210mm"
+   },
+   "expect": {
+    "size": "A4"
+   }
+  },
+  {
+   "shop": "两个眼儿",
+   "name": "陕北风情",
+   "data": {
+    "size": "297×210mm"
+   },
+   "expect": {
+    "size": "A4"
+   }
+  },
+  {
+   "shop": "两个眼儿",
+   "name": "雾蓝午后",
+   "data": {
+    "size": "297×210mm"
+   },
+   "expect": {
+    "size": "A4"
    }
   }
  ],
