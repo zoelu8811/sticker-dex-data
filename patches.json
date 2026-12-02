@@ -1,7 +1,7 @@
 {
- "builtAt": 1796187102269,
- "name": "pph",
- "title": "pph · 词条更新：最近加了 玩纸 游过一群蛙、玩纸 森林魔法屋、朝釉 南意慢巷 等",
+ "builtAt": 1796187706622,
+ "name": "ppi",
+ "title": "ppi · 词条更新：最近加了 纸间鹿 一股小花香、纸间鹿 一缕小清风、玩纸 游过一群蛙 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,46 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-c8afeefdee",
+   "name": "一股小花香",
+   "shop": "纸间鹿",
+   "series": "3.0",
+   "films": "特油亮膜",
+   "desc": "激光模切，全定位，数字分区排序",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "260×186mm",
+   "sheets": "PET×2",
+   "fit": "",
+   "craft": "",
+   "pieces": "200",
+   "artist": "",
+   "src": "小红书 纸间鹿文创 3.0 图透（用户 12-02 发）"
+  },
+  {
+   "_id": "xhs-b909b7d998",
+   "name": "一缕小清风",
+   "shop": "纸间鹿",
+   "series": "3.0",
+   "films": "特油亮膜",
+   "desc": "激光模切，全定位，数字分区排序",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "260×186mm",
+   "sheets": "PET×2",
+   "fit": "",
+   "craft": "",
+   "pieces": "201",
+   "artist": "",
+   "src": "小红书 纸间鹿文创 3.0 图透（用户 12-02 发）"
   },
   {
    "_id": "xhs-889ff86206",
