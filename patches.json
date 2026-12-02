@@ -1,7 +1,7 @@
 {
- "builtAt": 1796204931901,
- "name": "pqd",
- "title": "pqd · 词条更新：最近加了 大知屋 雪绒小镇、大知屋 樱径漫行、大知屋 雪松奇遇 等",
+ "builtAt": 1796204974539,
+ "name": "pqe",
+ "title": "pqe · 词条更新：最近加了 大知屋 雪绒小镇、大知屋 樱径漫行、大知屋 雪松奇遇 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -6529,7 +6529,7 @@
    "name": "市井话团圆",
    "shop": "艾兜",
    "series": "2.0",
-   "films": "满油亮膜",
+   "films": "特油亮膜",
    "desc": "",
    "official": false,
    "type": "",
@@ -6549,7 +6549,7 @@
    "name": "圣诞欢乐小镇",
    "shop": "艾兜",
    "series": "2.0",
-   "films": "满油亮膜",
+   "films": "特油亮膜",
    "desc": "",
    "official": false,
    "type": "",
@@ -6569,7 +6569,7 @@
    "name": "雪里光年",
    "shop": "艾兜",
    "series": "2.0",
-   "films": "满油亮膜",
+   "films": "特油亮膜",
    "desc": "",
    "official": false,
    "type": "",
@@ -6589,7 +6589,7 @@
    "name": "长街夜年",
    "shop": "艾兜",
    "series": "2.0",
-   "films": "满油亮膜",
+   "films": "特油亮膜",
    "desc": "",
    "official": false,
    "type": "",
@@ -21911,6 +21911,46 @@
    },
    "expect": {
     "films": "数码高清软糯哑膜"
+   }
+  },
+  {
+   "shop": "艾兜",
+   "name": "长街夜年",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "满油亮膜"
+   }
+  },
+  {
+   "shop": "艾兜",
+   "name": "雪里光年",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "满油亮膜"
+   }
+  },
+  {
+   "shop": "艾兜",
+   "name": "圣诞欢乐小镇",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "满油亮膜"
+   }
+  },
+  {
+   "shop": "艾兜",
+   "name": "市井话团圆",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "满油亮膜"
    }
   }
  ],
