@@ -1,7 +1,7 @@
 {
- "builtAt": 1796188626588,
- "name": "ppl",
- "title": "ppl · 词条更新：最近加了 口袋山丘 小镇状元、口袋山丘 游乐园、口袋山丘 布达佩斯市场 等",
+ "builtAt": 1796189594764,
+ "name": "ppm",
+ "title": "ppm · 词条更新：最近加了 艺蓝 林中休闲屋、艺蓝 城中办公楼、口袋山丘 小镇状元 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,46 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-58fd06d63b",
+   "name": "林中休闲屋",
+   "shop": "艺蓝",
+   "series": "213.0",
+   "films": "高透亮膜",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "8.6",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 艺蓝 商品页截图（用户 12-02 发）"
+  },
+  {
+   "_id": "xhs-a29a16c1cb",
+   "name": "城中办公楼",
+   "shop": "艺蓝",
+   "series": "213.0",
+   "films": "高透亮膜",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "8.6",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 艺蓝 商品页截图（用户 12-02 发）"
   },
   {
    "_id": "xhs-7ee4e6306f",
@@ -21341,6 +21381,17 @@
    "platform": "抖音",
    "price": "",
    "note": "25.0 上新（预计，具体时间未定）"
+  },
+  {
+   "tool": false,
+   "key": "se14dbba689333c27",
+   "shop": "艺蓝",
+   "series": "213.0",
+   "start": 1796270400000,
+   "end": null,
+   "platform": "抖音",
+   "price": "8.6",
+   "note": "213.0 开售"
   }
  ],
  "shopStrip": "文创",
