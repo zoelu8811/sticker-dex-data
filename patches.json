@@ -1,7 +1,7 @@
 {
- "builtAt": 1796205289753,
- "name": "pqg",
- "title": "pqg · 词条更新：最近加了 大知屋 雪绒小镇、大知屋 樱径漫行、大知屋 雪松奇遇 等",
+ "builtAt": 1796205319218,
+ "name": "pqh",
+ "title": "pqh · 词条更新：最近加了 大知屋 雪绒小镇、大知屋 樱径漫行、大知屋 雪松奇遇 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -14871,6 +14871,30 @@
  ],
  "fill": [
   {
+   "shop": "纸泡",
+   "name": "下班吧事务所",
+   "data": {
+    "price": "32.9",
+    "films": "特油亮膜",
+    "sheets": "背卡×1 + 场景卡×1 + 贴纸页×4 + 辅助贴×1"
+   }
+  },
+  {
+   "shop": "纸泡",
+   "name": "一点三十五",
+   "data": {
+    "films": "特油亮膜"
+   }
+  },
+  {
+   "shop": "纸泡",
+   "name": "暴走平安夜",
+   "data": {
+    "films": "特油亮膜",
+    "sheets": "背卡×1 + 场景卡×1 + 贴纸页×2 + 辅助贴×1"
+   }
+  },
+  {
    "shop": "朝釉",
    "name": "凤凰雨季",
    "data": {
@@ -22435,176 +22459,6 @@
   },
   {
    "shop": "纸泡",
-   "name": "魔法工坊",
-   "data": {
-    "films": "特油、亮膜"
-   },
-   "expect": {
-    "films": "电油、亮膜"
-   }
-  },
-  {
-   "shop": "纸泡",
-   "name": "骑士商店",
-   "data": {
-    "films": "特油、亮膜"
-   },
-   "expect": {
-    "films": "电油、亮膜"
-   }
-  },
-  {
-   "shop": "纸泡",
-   "name": "满月酒吧",
-   "data": {
-    "films": "特油、亮膜"
-   },
-   "expect": {
-    "films": "电油、亮膜"
-   }
-  },
-  {
-   "shop": "纸泡",
-   "name": "森林家具店",
-   "data": {
-    "films": "特油、亮膜"
-   },
-   "expect": {
-    "films": "电油、亮膜"
-   }
-  },
-  {
-   "shop": "纸泡",
-   "name": "亚特兰蒂斯",
-   "data": {
-    "films": "特油、亮膜"
-   },
-   "expect": {
-    "films": "电油、亮膜"
-   }
-  },
-  {
-   "shop": "纸泡",
-   "name": "矮人矿业",
-   "data": {
-    "films": "特油、亮膜"
-   },
-   "expect": {
-    "films": "电油、亮膜"
-   }
-  },
-  {
-   "shop": "纸泡",
-   "name": "暗夜古堡",
-   "data": {
-    "films": "特油、亮膜"
-   },
-   "expect": {
-    "films": "电油、亮膜"
-   }
-  },
-  {
-   "shop": "纸泡",
-   "name": "秘境",
-   "data": {
-    "films": "特油、亮膜"
-   },
-   "expect": {
-    "films": "电油、亮膜"
-   }
-  },
-  {
-   "shop": "纸泡",
-   "name": "小吃街",
-   "data": {
-    "films": "特油、亮膜"
-   },
-   "expect": {
-    "films": "电油、亮膜"
-   }
-  },
-  {
-   "shop": "纸泡",
-   "name": "马戏团",
-   "data": {
-    "films": "特油、亮膜"
-   },
-   "expect": {
-    "films": "电油、亮膜"
-   }
-  },
-  {
-   "shop": "纸泡",
-   "name": "滑雪场",
-   "data": {
-    "films": "特油、亮膜"
-   },
-   "expect": {
-    "films": "电油、亮膜"
-   }
-  },
-  {
-   "shop": "纸泡",
-   "name": "厨房",
-   "data": {
-    "films": "特油、亮膜"
-   },
-   "expect": {
-    "films": "电油、亮膜"
-   }
-  },
-  {
-   "shop": "纸泡",
-   "name": "电竞房",
-   "data": {
-    "films": "特油、亮膜"
-   },
-   "expect": {
-    "films": "电油、亮膜"
-   }
-  },
-  {
-   "shop": "纸泡",
-   "name": "卧室",
-   "data": {
-    "films": "特油、亮膜"
-   },
-   "expect": {
-    "films": "电油、亮膜"
-   }
-  },
-  {
-   "shop": "纸泡",
-   "name": "北京",
-   "data": {
-    "films": "特油、亮膜"
-   },
-   "expect": {
-    "films": "电油、亮膜"
-   }
-  },
-  {
-   "shop": "纸泡",
-   "name": "上学路·上",
-   "data": {
-    "films": "特油、亮膜"
-   },
-   "expect": {
-    "films": "电油、亮膜"
-   }
-  },
-  {
-   "shop": "纸泡",
-   "name": "上学路·下",
-   "data": {
-    "films": "特油、亮膜"
-   },
-   "expect": {
-    "films": "电油、亮膜"
-   }
-  },
-  {
-   "shop": "纸泡",
    "name": "下班吧事务所",
    "data": {
     "films": "特油亮膜"
@@ -22696,6 +22550,346 @@
   {
    "shop": "纸泡",
    "name": "画皮",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "特油、亮膜"
+   }
+  },
+  {
+   "shop": "纸泡",
+   "name": "魔法工坊",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "电油、亮膜"
+   }
+  },
+  {
+   "shop": "纸泡",
+   "name": "魔法工坊",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "特油、亮膜"
+   }
+  },
+  {
+   "shop": "纸泡",
+   "name": "骑士商店",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "电油、亮膜"
+   }
+  },
+  {
+   "shop": "纸泡",
+   "name": "骑士商店",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "特油、亮膜"
+   }
+  },
+  {
+   "shop": "纸泡",
+   "name": "满月酒吧",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "电油、亮膜"
+   }
+  },
+  {
+   "shop": "纸泡",
+   "name": "满月酒吧",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "特油、亮膜"
+   }
+  },
+  {
+   "shop": "纸泡",
+   "name": "森林家具店",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "电油、亮膜"
+   }
+  },
+  {
+   "shop": "纸泡",
+   "name": "森林家具店",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "特油、亮膜"
+   }
+  },
+  {
+   "shop": "纸泡",
+   "name": "亚特兰蒂斯",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "电油、亮膜"
+   }
+  },
+  {
+   "shop": "纸泡",
+   "name": "亚特兰蒂斯",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "特油、亮膜"
+   }
+  },
+  {
+   "shop": "纸泡",
+   "name": "矮人矿业",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "电油、亮膜"
+   }
+  },
+  {
+   "shop": "纸泡",
+   "name": "矮人矿业",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "特油、亮膜"
+   }
+  },
+  {
+   "shop": "纸泡",
+   "name": "暗夜古堡",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "电油、亮膜"
+   }
+  },
+  {
+   "shop": "纸泡",
+   "name": "暗夜古堡",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "特油、亮膜"
+   }
+  },
+  {
+   "shop": "纸泡",
+   "name": "秘境",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "电油、亮膜"
+   }
+  },
+  {
+   "shop": "纸泡",
+   "name": "秘境",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "特油、亮膜"
+   }
+  },
+  {
+   "shop": "纸泡",
+   "name": "小吃街",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "电油、亮膜"
+   }
+  },
+  {
+   "shop": "纸泡",
+   "name": "小吃街",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "特油、亮膜"
+   }
+  },
+  {
+   "shop": "纸泡",
+   "name": "马戏团",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "电油、亮膜"
+   }
+  },
+  {
+   "shop": "纸泡",
+   "name": "马戏团",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "特油、亮膜"
+   }
+  },
+  {
+   "shop": "纸泡",
+   "name": "滑雪场",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "电油、亮膜"
+   }
+  },
+  {
+   "shop": "纸泡",
+   "name": "滑雪场",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "特油、亮膜"
+   }
+  },
+  {
+   "shop": "纸泡",
+   "name": "厨房",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "电油、亮膜"
+   }
+  },
+  {
+   "shop": "纸泡",
+   "name": "厨房",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "特油、亮膜"
+   }
+  },
+  {
+   "shop": "纸泡",
+   "name": "电竞房",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "电油、亮膜"
+   }
+  },
+  {
+   "shop": "纸泡",
+   "name": "电竞房",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "特油、亮膜"
+   }
+  },
+  {
+   "shop": "纸泡",
+   "name": "卧室",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "电油、亮膜"
+   }
+  },
+  {
+   "shop": "纸泡",
+   "name": "卧室",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "特油、亮膜"
+   }
+  },
+  {
+   "shop": "纸泡",
+   "name": "北京",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "电油、亮膜"
+   }
+  },
+  {
+   "shop": "纸泡",
+   "name": "北京",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "特油、亮膜"
+   }
+  },
+  {
+   "shop": "纸泡",
+   "name": "上学路·上",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "电油、亮膜"
+   }
+  },
+  {
+   "shop": "纸泡",
+   "name": "上学路·上",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "特油、亮膜"
+   }
+  },
+  {
+   "shop": "纸泡",
+   "name": "上学路·下",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "电油、亮膜"
+   }
+  },
+  {
+   "shop": "纸泡",
+   "name": "上学路·下",
    "data": {
     "films": "特油亮膜"
    },
