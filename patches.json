@@ -1,7 +1,7 @@
 {
- "builtAt": 1796205424108,
- "name": "pqi",
- "title": "pqi · 词条更新：最近加了 大知屋 雪绒小镇、大知屋 樱径漫行、大知屋 雪松奇遇 等",
+ "builtAt": 1796237836644,
+ "name": "pqj",
+ "title": "pqj · 词条更新：最近加了 大知屋 雪绒小镇、大知屋 樱径漫行、大知屋 雪松奇遇 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -20073,7 +20073,6 @@
   "花海文创": "花海",
   "蒸屿文创": "蒸屿",
   "薄荷小财文创": "薄荷小财",
-  "鑫悦文创": "鑫悦",
   "乔米文创馆": "乔米",
   "猫脆面文创 MeowCrisp": "猫脆面 MeowCrisp",
   "晴空里 Aether": "晴空里",
@@ -27912,36 +27911,6 @@
    "note": "10.0 开售"
   },
   {
-   "key": "d49c42654bf7b1f89",
-   "shop": "馒力社",
-   "name": "馒馒吃吃街",
-   "start": 1796126400000,
-   "end": null,
-   "platform": "抖音",
-   "price": "",
-   "note": "7.0 上架"
-  },
-  {
-   "key": "df3399a810b9559b7",
-   "shop": "馒力社",
-   "name": "馒馒播播楼",
-   "start": 1796126400000,
-   "end": null,
-   "platform": "抖音",
-   "price": "",
-   "note": "7.0 上架"
-  },
-  {
-   "key": "d9e82f90db154be9f",
-   "shop": "沐瑶",
-   "name": "绯红晚宴",
-   "start": 1796123880000,
-   "end": null,
-   "platform": "抖音",
-   "price": "",
-   "note": "上架（喜樂粘粘×李富贵×沐瑶联名）"
-  },
-  {
    "key": "d2b4ab6f9fba578b7",
    "shop": "纸野",
    "name": "血河志怪",
@@ -28125,28 +28094,6 @@
  "dropsBySeries": [
   {
    "tool": false,
-   "key": "sb2a0bdfa2e780df0",
-   "shop": "鑫悦",
-   "series": "1.0",
-   "start": 1796123880000,
-   "end": null,
-   "platform": "抖音",
-   "price": "",
-   "note": "1.0 上架"
-  },
-  {
-   "tool": false,
-   "key": "s50b498c6ee115c21",
-   "shop": "馒力社",
-   "series": "7.0",
-   "start": 1796126400000,
-   "end": null,
-   "platform": "抖音",
-   "price": "",
-   "note": "7.0 上架"
-  },
-  {
-   "tool": false,
    "key": "s2e1c09b1d9dfc952",
    "shop": "挽风阁",
    "series": "4.0",
@@ -28191,28 +28138,6 @@
   },
   {
    "tool": false,
-   "key": "sfba85b2673041ae0",
-   "shop": "星眠",
-   "series": "6.0",
-   "start": 1796126400000,
-   "end": null,
-   "platform": "抖音",
-   "price": "",
-   "note": "6.0 上架"
-  },
-  {
-   "tool": false,
-   "key": "sdc2ec18c45f7f0cc",
-   "shop": "满满知",
-   "series": "2.0",
-   "start": 1796122800000,
-   "end": null,
-   "platform": "抖音",
-   "price": "",
-   "note": "2.0 开售"
-  },
-  {
-   "tool": false,
    "key": "s5493f4471700df6c",
    "shop": "沐瑶",
    "series": "31.0",
@@ -28221,17 +28146,6 @@
    "platform": "抖音",
    "price": "",
    "note": "31.0 开售"
-  },
-  {
-   "tool": false,
-   "key": "s36938917792f739e",
-   "shop": "舒里舒外工作室",
-   "series": "6.0",
-   "start": 1796124600000,
-   "end": null,
-   "platform": "抖音",
-   "price": "",
-   "note": "6.0 上架"
   },
   {
    "tool": false,
