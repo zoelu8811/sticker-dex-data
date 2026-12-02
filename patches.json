@@ -1,7 +1,7 @@
 {
- "builtAt": 1796188250400,
- "name": "ppj",
- "title": "ppj · 词条更新：最近加了 口袋山丘 小镇状元、口袋山丘 游乐园、口袋山丘 布达佩斯市场 等",
+ "builtAt": 1796188452210,
+ "name": "ppk",
+ "title": "ppk · 词条更新：最近加了 口袋山丘 小镇状元、口袋山丘 游乐园、口袋山丘 布达佩斯市场 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1109,7 +1109,7 @@
    "name": "小镇状元",
    "shop": "口袋山丘",
    "series": "25.0",
-   "films": "软糯高透亮膜",
+   "films": "高透亮膜",
    "desc": "刀模",
    "official": false,
    "type": "",
@@ -1129,7 +1129,7 @@
    "name": "游乐园",
    "shop": "口袋山丘",
    "series": "26.0",
-   "films": "软糯高透亮膜",
+   "films": "高透亮膜",
    "desc": "刀模",
    "official": false,
    "type": "",
@@ -1149,7 +1149,7 @@
    "name": "布达佩斯市场",
    "shop": "口袋山丘",
    "series": "26.0",
-   "films": "软糯高透亮膜",
+   "films": "高透亮膜",
    "desc": "刀模",
    "official": false,
    "type": "",
@@ -1169,7 +1169,7 @@
    "name": "斯德哥尔摩街景",
    "shop": "口袋山丘",
    "series": "26.0",
-   "films": "软糯高透亮膜",
+   "films": "高透亮膜",
    "desc": "刀模",
    "official": false,
    "type": "",
@@ -1189,7 +1189,7 @@
    "name": "越南河内",
    "shop": "口袋山丘",
    "series": "26.0",
-   "films": "软糯高透亮膜",
+   "films": "高透亮膜",
    "desc": "刀模",
    "official": false,
    "type": "",
@@ -20795,6 +20795,56 @@
    },
    "expect": {
     "sheets": "PET×4+白墨增补"
+   }
+  },
+  {
+   "shop": "口袋山丘",
+   "name": "越南河内",
+   "data": {
+    "films": "高透亮膜"
+   },
+   "expect": {
+    "films": "软糯高透亮膜"
+   }
+  },
+  {
+   "shop": "口袋山丘",
+   "name": "斯德哥尔摩街景",
+   "data": {
+    "films": "高透亮膜"
+   },
+   "expect": {
+    "films": "软糯高透亮膜"
+   }
+  },
+  {
+   "shop": "口袋山丘",
+   "name": "布达佩斯市场",
+   "data": {
+    "films": "高透亮膜"
+   },
+   "expect": {
+    "films": "软糯高透亮膜"
+   }
+  },
+  {
+   "shop": "口袋山丘",
+   "name": "游乐园",
+   "data": {
+    "films": "高透亮膜"
+   },
+   "expect": {
+    "films": "软糯高透亮膜"
+   }
+  },
+  {
+   "shop": "口袋山丘",
+   "name": "小镇状元",
+   "data": {
+    "films": "高透亮膜"
+   },
+   "expect": {
+    "films": "软糯高透亮膜"
    }
   }
  ],
