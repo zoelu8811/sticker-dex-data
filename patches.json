@@ -1,7 +1,7 @@
 {
- "builtAt": 1796204798933,
- "name": "pqc",
- "title": "pqc · 词条更新：最近加了 大知屋 雪绒小镇、大知屋 樱径漫行、大知屋 雪松奇遇 等",
+ "builtAt": 1796204931901,
+ "name": "pqd",
+ "title": "pqd · 词条更新：最近加了 大知屋 雪绒小镇、大知屋 樱径漫行、大知屋 雪松奇遇 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -8369,7 +8369,7 @@
    "name": "慧驷国",
    "shop": "够用商店",
    "series": "2.0",
-   "films": "数码高清软糯哑膜",
+   "films": "高透哑膜",
    "desc": "格列佛游记",
    "official": false,
    "type": "",
@@ -8389,7 +8389,7 @@
    "name": "飞岛国",
    "shop": "够用商店",
    "series": "2.0",
-   "films": "数码高清软糯哑膜",
+   "films": "高透哑膜",
    "desc": "格列佛游记",
    "official": false,
    "type": "",
@@ -8409,7 +8409,7 @@
    "name": "大人国",
    "shop": "够用商店",
    "series": "2.0",
-   "films": "数码高清软糯哑膜",
+   "films": "高透哑膜",
    "desc": "格列佛游记",
    "official": false,
    "type": "",
@@ -8429,7 +8429,7 @@
    "name": "小人国",
    "shop": "够用商店",
    "series": "2.0",
-   "films": "数码高清软糯哑膜",
+   "films": "高透哑膜",
    "desc": "格列佛游记",
    "official": false,
    "type": "",
@@ -8449,7 +8449,7 @@
    "name": "瓦伦西亚",
    "shop": "够用商店",
    "series": "1.0",
-   "films": "数码高清软糯亮膜",
+   "films": "高透亮膜",
    "desc": "阿薇的旅行日记",
    "official": false,
    "type": "",
@@ -8469,7 +8469,7 @@
    "name": "清迈",
    "shop": "够用商店",
    "series": "1.0",
-   "films": "数码高清软糯亮膜",
+   "films": "高透亮膜",
    "desc": "阿薇的旅行日记",
    "official": false,
    "type": "",
@@ -8489,7 +8489,7 @@
    "name": "乌普萨拉",
    "shop": "够用商店",
    "series": "1.0",
-   "films": "数码高清软糯亮膜",
+   "films": "高透亮膜",
    "desc": "阿薇的旅行日记",
    "official": false,
    "type": "",
@@ -8509,7 +8509,7 @@
    "name": "河内",
    "shop": "够用商店",
    "series": "1.0",
-   "films": "数码高清软糯亮膜",
+   "films": "高透亮膜",
    "desc": "阿薇的旅行日记",
    "official": false,
    "type": "",
@@ -21831,6 +21831,86 @@
    },
    "expect": {
     "films": "高清无味特油亮膜"
+   }
+  },
+  {
+   "shop": "够用商店",
+   "name": "河内",
+   "data": {
+    "films": "高透亮膜"
+   },
+   "expect": {
+    "films": "数码高清软糯亮膜"
+   }
+  },
+  {
+   "shop": "够用商店",
+   "name": "乌普萨拉",
+   "data": {
+    "films": "高透亮膜"
+   },
+   "expect": {
+    "films": "数码高清软糯亮膜"
+   }
+  },
+  {
+   "shop": "够用商店",
+   "name": "清迈",
+   "data": {
+    "films": "高透亮膜"
+   },
+   "expect": {
+    "films": "数码高清软糯亮膜"
+   }
+  },
+  {
+   "shop": "够用商店",
+   "name": "瓦伦西亚",
+   "data": {
+    "films": "高透亮膜"
+   },
+   "expect": {
+    "films": "数码高清软糯亮膜"
+   }
+  },
+  {
+   "shop": "够用商店",
+   "name": "小人国",
+   "data": {
+    "films": "高透哑膜"
+   },
+   "expect": {
+    "films": "数码高清软糯哑膜"
+   }
+  },
+  {
+   "shop": "够用商店",
+   "name": "大人国",
+   "data": {
+    "films": "高透哑膜"
+   },
+   "expect": {
+    "films": "数码高清软糯哑膜"
+   }
+  },
+  {
+   "shop": "够用商店",
+   "name": "飞岛国",
+   "data": {
+    "films": "高透哑膜"
+   },
+   "expect": {
+    "films": "数码高清软糯哑膜"
+   }
+  },
+  {
+   "shop": "够用商店",
+   "name": "慧驷国",
+   "data": {
+    "films": "高透哑膜"
+   },
+   "expect": {
+    "films": "数码高清软糯哑膜"
    }
   }
  ],
