@@ -1,7 +1,7 @@
 {
- "builtAt": 1796186433331,
- "name": "ppe",
- "title": "ppe · 词条更新：最近加了 朝釉 南意慢巷、朝釉 春街小趣、笔笔鸭 冬日恋歌 等",
+ "builtAt": 1796186475936,
+ "name": "ppf",
+ "title": "ppf · 词条更新：最近加了 朝釉 南意慢巷、朝釉 春街小趣、笔笔鸭 冬日恋歌 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -20758,6 +20758,36 @@
    "platform": "抖音",
    "price": "12.9",
    "note": "开售"
+  },
+  {
+   "key": "ddb75276d92186fb9",
+   "shop": "朝釉",
+   "name": "春街小趣",
+   "start": 1796209200000,
+   "end": null,
+   "platform": "抖音",
+   "price": "",
+   "note": "特油 9.0 / 12.0 补货"
+  },
+  {
+   "key": "d2fd39444d9ce7a1b",
+   "shop": "朝釉",
+   "name": "南意慢巷",
+   "start": 1796209200000,
+   "end": null,
+   "platform": "抖音",
+   "price": "",
+   "note": "特油 9.0 / 12.0 补货"
+  },
+  {
+   "key": "d4a5234631510e6c8",
+   "shop": "朝釉",
+   "name": "纽约慢街区",
+   "start": 1796209200000,
+   "end": null,
+   "platform": "抖音",
+   "price": "",
+   "note": "特油 9.0 / 12.0 补货"
   }
  ],
  "dropsBySeries": [
