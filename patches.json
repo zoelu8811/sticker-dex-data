@@ -1,7 +1,7 @@
 {
- "builtAt": 1796186217336,
- "name": "ppa",
- "title": "ppa · 词条更新：最近加了 晴空里 天堂事务所、晴空里 天堂交响乐、晴空里 天堂游花园 等",
+ "builtAt": 1796186257867,
+ "name": "ppb",
+ "title": "ppb · 词条更新：最近加了 晴空里 天堂事务所、晴空里 天堂交响乐、晴空里 天堂游花园 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -20649,6 +20649,83 @@
    "platform": "抖音",
    "price": "",
    "note": "13.0 开售"
+  },
+  {
+   "tool": false,
+   "key": "sc6179afcc88b4ce1",
+   "shop": "视造屋",
+   "series": "5.0",
+   "start": 1796212800000,
+   "end": null,
+   "platform": "抖音",
+   "price": "",
+   "note": "5.0 上新"
+  },
+  {
+   "tool": false,
+   "key": "s2a80812e6ee5bc7e",
+   "shop": "朝釉",
+   "series": "9.0",
+   "start": 1796209200000,
+   "end": null,
+   "platform": "抖音",
+   "price": "",
+   "note": "特油 9.0 补货"
+  },
+  {
+   "tool": false,
+   "key": "sd83e8b46ab669102",
+   "shop": "朝釉",
+   "series": "12.0",
+   "start": 1796209200000,
+   "end": null,
+   "platform": "抖音",
+   "price": "",
+   "note": "特油 12.0 补货"
+  },
+  {
+   "tool": false,
+   "key": "s639d7686f03ce504",
+   "shop": "米饼",
+   "series": "8.0",
+   "start": 1796211000000,
+   "end": null,
+   "platform": "抖音",
+   "price": "",
+   "note": "8.0 补货"
+  },
+  {
+   "tool": false,
+   "key": "s65dc8c1e5ee28028",
+   "shop": "叠梦",
+   "series": "10.0",
+   "start": 1796346000000,
+   "end": null,
+   "platform": "抖音",
+   "price": "",
+   "note": "叠梦 & 巷语联名 10.0 上新（具体时间未定，先登当天）"
+  },
+  {
+   "tool": false,
+   "key": "s3baef351459e32b3",
+   "shop": "笔笔鸭",
+   "series": "6.0",
+   "start": 1796346000000,
+   "end": null,
+   "platform": "抖音",
+   "price": "",
+   "note": "6.0 冬日恋歌补货（具体时间未定）"
+  },
+  {
+   "tool": false,
+   "key": "s46fdd4127535510f",
+   "shop": "朝釉",
+   "series": "14.0",
+   "start": 1796432400000,
+   "end": null,
+   "platform": "抖音",
+   "price": "",
+   "note": "特油 14.0 补货（具体时间未定）"
   }
  ],
  "shopStrip": "文创",
