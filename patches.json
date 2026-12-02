@@ -1,7 +1,7 @@
 {
- "builtAt": 1796189712888,
- "name": "ppn",
- "title": "ppn · 词条更新：最近加了 椰汁 烟火小食光、椰汁 暖冬猫屋的圣诞夜、艺蓝 林中休闲屋 等",
+ "builtAt": 1796189738269,
+ "name": "ppo",
+ "title": "ppo · 词条更新：最近加了 艺蓝 圣诞派对、艺蓝 粉色圣诞树、椰汁 烟火小食光 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,46 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-b455712875",
+   "name": "圣诞派对",
+   "shop": "艺蓝",
+   "series": "212.0",
+   "films": "高透亮膜",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 艺蓝 商品页截图（用户 12-02 发）"
+  },
+  {
+   "_id": "xhs-41b7a9eab5",
+   "name": "粉色圣诞树",
+   "shop": "艺蓝",
+   "series": "212.0",
+   "films": "高透亮膜",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 艺蓝 商品页截图（用户 12-02 发）"
   },
   {
    "_id": "xhs-855f1426c8",
