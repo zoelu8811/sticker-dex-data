@@ -1,7 +1,7 @@
 {
- "builtAt": 1796205226513,
- "name": "pqf",
- "title": "pqf · 词条更新：最近加了 大知屋 雪绒小镇、大知屋 樱径漫行、大知屋 雪松奇遇 等",
+ "builtAt": 1796205289753,
+ "name": "pqg",
+ "title": "pqg · 词条更新：最近加了 大知屋 雪绒小镇、大知屋 樱径漫行、大知屋 雪松奇遇 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -14369,7 +14369,7 @@
    "name": "上学路·下",
    "shop": "纸泡",
    "series": "上学路系列",
-   "films": "特油、亮膜",
+   "films": "特油亮膜",
    "desc": "",
    "official": false,
    "type": "",
@@ -14389,7 +14389,7 @@
    "name": "上学路·上",
    "shop": "纸泡",
    "series": "上学路系列",
-   "films": "特油、亮膜",
+   "films": "特油亮膜",
    "desc": "",
    "official": false,
    "type": "",
@@ -14409,7 +14409,7 @@
    "name": "北京",
    "shop": "纸泡",
    "series": "大世界系列",
-   "films": "特油、亮膜",
+   "films": "特油亮膜",
    "desc": "",
    "official": false,
    "type": "",
@@ -14429,7 +14429,7 @@
    "name": "卧室",
    "shop": "纸泡",
    "series": "生活派对",
-   "films": "特油、亮膜",
+   "films": "特油亮膜",
    "desc": "",
    "official": false,
    "type": "",
@@ -14449,7 +14449,7 @@
    "name": "电竞房",
    "shop": "纸泡",
    "series": "生活派对",
-   "films": "特油、亮膜",
+   "films": "特油亮膜",
    "desc": "",
    "official": false,
    "type": "",
@@ -14469,7 +14469,7 @@
    "name": "厨房",
    "shop": "纸泡",
    "series": "生活派对",
-   "films": "特油、亮膜",
+   "films": "特油亮膜",
    "desc": "",
    "official": false,
    "type": "",
@@ -14489,7 +14489,7 @@
    "name": "滑雪场",
    "shop": "纸泡",
    "series": "嘉年华",
-   "films": "特油、亮膜",
+   "films": "特油亮膜",
    "desc": "",
    "official": false,
    "type": "",
@@ -14509,7 +14509,7 @@
    "name": "马戏团",
    "shop": "纸泡",
    "series": "嘉年华",
-   "films": "特油、亮膜",
+   "films": "特油亮膜",
    "desc": "",
    "official": false,
    "type": "",
@@ -14529,7 +14529,7 @@
    "name": "小吃街",
    "shop": "纸泡",
    "series": "嘉年华",
-   "films": "特油、亮膜",
+   "films": "特油亮膜",
    "desc": "",
    "official": false,
    "type": "",
@@ -14549,7 +14549,7 @@
    "name": "秘境",
    "shop": "纸泡",
    "series": "奇想国 第二弹",
-   "films": "特油、亮膜",
+   "films": "特油亮膜",
    "desc": "",
    "official": false,
    "type": "",
@@ -14569,7 +14569,7 @@
    "name": "暗夜古堡",
    "shop": "纸泡",
    "series": "奇想国 第二弹",
-   "films": "特油、亮膜",
+   "films": "特油亮膜",
    "desc": "",
    "official": false,
    "type": "",
@@ -14589,7 +14589,7 @@
    "name": "矮人矿业",
    "shop": "纸泡",
    "series": "奇想国 第二弹",
-   "films": "特油、亮膜",
+   "films": "特油亮膜",
    "desc": "",
    "official": false,
    "type": "",
@@ -14609,7 +14609,7 @@
    "name": "亚特兰蒂斯",
    "shop": "纸泡",
    "series": "奇想国 第二弹",
-   "films": "特油、亮膜",
+   "films": "特油亮膜",
    "desc": "",
    "official": false,
    "type": "",
@@ -14629,7 +14629,7 @@
    "name": "森林家具店",
    "shop": "纸泡",
    "series": "奇想国 第一弹",
-   "films": "特油、亮膜",
+   "films": "特油亮膜",
    "desc": "",
    "official": false,
    "type": "",
@@ -14649,7 +14649,7 @@
    "name": "满月酒吧",
    "shop": "纸泡",
    "series": "奇想国 第一弹",
-   "films": "特油、亮膜",
+   "films": "特油亮膜",
    "desc": "",
    "official": false,
    "type": "",
@@ -14669,7 +14669,7 @@
    "name": "骑士商店",
    "shop": "纸泡",
    "series": "奇想国 第一弹",
-   "films": "特油、亮膜",
+   "films": "特油亮膜",
    "desc": "",
    "official": false,
    "type": "",
@@ -14689,13 +14689,153 @@
    "name": "魔法工坊",
    "shop": "纸泡",
    "series": "奇想国 第一弹",
-   "films": "特油、亮膜",
+   "films": "特油亮膜",
    "desc": "",
    "official": false,
    "type": "",
    "set": "",
    "theme": "",
    "price": "",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "商家页截图（用户提供）"
+  },
+  {
+   "_id": "xhs-682bee3f2e",
+   "name": "画皮",
+   "shop": "纸泡",
+   "series": "妖谭 第二弹",
+   "films": "特油亮膜",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "14.9",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "商家页截图（用户提供）"
+  },
+  {
+   "_id": "xhs-883cb56452",
+   "name": "天狗",
+   "shop": "纸泡",
+   "series": "妖谭 第二弹",
+   "films": "特油亮膜",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "12.9",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "商家页截图（用户提供）"
+  },
+  {
+   "_id": "xhs-cab499c4b6",
+   "name": "异相",
+   "shop": "纸泡",
+   "series": "妖谭 第二弹",
+   "films": "特油亮膜",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "5.9",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "商家页截图（用户提供）"
+  },
+  {
+   "_id": "xhs-79c1fd7f93",
+   "name": "蛇郎君",
+   "shop": "纸泡",
+   "series": "妖谭 第一弹",
+   "films": "特油亮膜",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "12.9",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "商家页截图（用户提供）"
+  },
+  {
+   "_id": "xhs-8186e6d21d",
+   "name": "狐霓",
+   "shop": "纸泡",
+   "series": "妖谭 第一弹",
+   "films": "特油亮膜",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "12.9",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "商家页截图（用户提供）"
+  },
+  {
+   "_id": "xhs-6bbe2db75f",
+   "name": "两点半",
+   "shop": "纸泡",
+   "series": "2005系列",
+   "films": "特油亮膜",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "19.9",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "商家页截图（用户提供）"
+  },
+  {
+   "_id": "xhs-04a9e2108a",
+   "name": "建筑事务所",
+   "shop": "纸泡",
+   "series": "建筑事务所系列",
+   "films": "特油亮膜",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "32.9",
    "size": "",
    "sheets": "",
    "fit": "",
@@ -22461,6 +22601,106 @@
    },
    "expect": {
     "films": "电油、亮膜"
+   }
+  },
+  {
+   "shop": "纸泡",
+   "name": "下班吧事务所",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "特油、亮膜"
+   }
+  },
+  {
+   "shop": "纸泡",
+   "name": "一点三十五",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "特油、亮膜"
+   }
+  },
+  {
+   "shop": "纸泡",
+   "name": "暴走平安夜",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "特油、亮膜"
+   }
+  },
+  {
+   "shop": "纸泡",
+   "name": "建筑事务所",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "特油、亮膜"
+   }
+  },
+  {
+   "shop": "纸泡",
+   "name": "两点半",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "特油、亮膜"
+   }
+  },
+  {
+   "shop": "纸泡",
+   "name": "狐霓",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "特油、亮膜"
+   }
+  },
+  {
+   "shop": "纸泡",
+   "name": "蛇郎君",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "特油、亮膜"
+   }
+  },
+  {
+   "shop": "纸泡",
+   "name": "异相",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "特油、亮膜"
+   }
+  },
+  {
+   "shop": "纸泡",
+   "name": "天狗",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "特油、亮膜"
+   }
+  },
+  {
+   "shop": "纸泡",
+   "name": "画皮",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "特油、亮膜"
    }
   }
  ],
