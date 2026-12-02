@@ -1,7 +1,7 @@
 {
- "builtAt": 1796189958111,
- "name": "ppq",
- "title": "ppq · 词条更新：最近加了 朝釉 天候寓所、朝釉 水果公寓、朝釉 心居角落 等",
+ "builtAt": 1796190163290,
+ "name": "ppr",
+ "title": "ppr · 词条更新：最近加了 朝釉 小楼里的圣诞、朝釉 小屋里的圣诞、朝釉 天候寓所 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,46 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-982255d622",
+   "name": "小楼里的圣诞",
+   "shop": "朝釉",
+   "series": "18.0",
+   "films": "",
+   "desc": "折叠场景卡",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "17.3×43.4cm",
+   "sheets": "PET×5",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 朝釉 18.0 图片（用户 12-02 发）"
+  },
+  {
+   "_id": "xhs-911f1f866c",
+   "name": "小屋里的圣诞",
+   "shop": "朝釉",
+   "series": "18.0",
+   "films": "",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "29×19cm",
+   "sheets": "PET×3",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 朝釉 18.0 图片（用户 12-02 发）"
   },
   {
    "_id": "xhs-33a8d1f8c6",
