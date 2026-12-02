@@ -1,7 +1,7 @@
 {
- "builtAt": 1796190331110,
- "name": "ppt",
- "title": "ppt · 词条更新：最近加了 朝釉 捕鱼小镇、朝釉 街头巨人、朝釉 小城喜事 等",
+ "builtAt": 1796190427605,
+ "name": "ppu",
+ "title": "ppu · 词条更新：最近加了 朝釉 一室一厨一卫、朝釉 捕鱼小镇、朝釉 街头巨人 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,26 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-2127aa3774",
+   "name": "一室一厨一卫",
+   "shop": "朝釉",
+   "series": "3.0",
+   "films": "哑膜",
+   "desc": "三折叠场景卡",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "13.8",
+   "size": "11×14.5cm",
+   "sheets": "PET×6",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 朝釉文创手工 商品页截图（用户 12-02 发，已下架）"
   },
   {
    "_id": "xhs-53d2d736cb",
