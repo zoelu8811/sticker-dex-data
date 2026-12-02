@@ -1,7 +1,7 @@
 {
- "builtAt": 1796189594764,
- "name": "ppm",
- "title": "ppm · 词条更新：最近加了 艺蓝 林中休闲屋、艺蓝 城中办公楼、口袋山丘 小镇状元 等",
+ "builtAt": 1796189712888,
+ "name": "ppn",
+ "title": "ppn · 词条更新：最近加了 椰汁 烟火小食光、椰汁 暖冬猫屋的圣诞夜、艺蓝 林中休闲屋 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,46 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-855f1426c8",
+   "name": "烟火小食光",
+   "shop": "椰汁",
+   "series": "1.0",
+   "films": "",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "插画师~米团团",
+   "src": "小红书 椰汁文创 1.0 图透（用户 12-02 发）"
+  },
+  {
+   "_id": "xhs-deb2e3a80c",
+   "name": "暖冬猫屋的圣诞夜",
+   "shop": "椰汁",
+   "series": "1.0",
+   "films": "",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "潘潘哆啦",
+   "src": "小红书 椰汁文创 1.0 图透（用户 12-02 发）"
   },
   {
    "_id": "xhs-58fd06d63b",
