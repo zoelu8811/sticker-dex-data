@@ -1,7 +1,7 @@
 {
- "builtAt": 1796200437169,
- "name": "pqb",
- "title": "pqb · 词条更新：最近加了 大知屋 雪绒小镇、大知屋 樱径漫行、大知屋 雪松奇遇 等",
+ "builtAt": 1796204798933,
+ "name": "pqc",
+ "title": "pqc · 词条更新：最近加了 大知屋 雪绒小镇、大知屋 樱径漫行、大知屋 雪松奇遇 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -2389,7 +2389,7 @@
    "name": "天堂事务所",
    "shop": "晴空里",
    "series": "1.0",
-   "films": "高清无味特油亮膜",
+   "films": "特油亮膜",
    "desc": "数字排序（排废可去除），精刀模切，全定位线",
    "official": false,
    "type": "",
@@ -2409,7 +2409,7 @@
    "name": "天堂交响乐",
    "shop": "晴空里",
    "series": "1.0",
-   "films": "高清无味特油亮膜",
+   "films": "特油亮膜",
    "desc": "数字排序（排废可去除），精刀模切，全定位线",
    "official": false,
    "type": "",
@@ -2429,7 +2429,7 @@
    "name": "天堂游花园",
    "shop": "晴空里",
    "series": "1.0",
-   "films": "高清无味特油亮膜",
+   "films": "特油亮膜",
    "desc": "数字排序（排废可去除），精刀模切，全定位线",
    "official": false,
    "type": "",
@@ -8249,7 +8249,7 @@
    "name": "晚安巴黎",
    "shop": "够用商店",
    "series": "4.0",
-   "films": "高清无味特油亮膜",
+   "films": "特油亮膜",
    "desc": "",
    "official": false,
    "type": "",
@@ -8269,7 +8269,7 @@
    "name": "早安塞纳河",
    "shop": "够用商店",
    "series": "4.0",
-   "films": "高清无味特油亮膜",
+   "films": "特油亮膜",
    "desc": "",
    "official": false,
    "type": "",
@@ -8289,7 +8289,7 @@
    "name": "泼水节",
    "shop": "够用商店",
    "series": "3.0",
-   "films": "高清无味特油亮膜",
+   "films": "特油亮膜",
    "desc": "民族节日系列；只有 4 款套组价 14.9",
    "official": false,
    "type": "",
@@ -8309,7 +8309,7 @@
    "name": "火把节",
    "shop": "够用商店",
    "series": "3.0",
-   "films": "高清无味特油亮膜",
+   "films": "特油亮膜",
    "desc": "民族节日系列；只有 4 款套组价 14.9",
    "official": false,
    "type": "",
@@ -8329,7 +8329,7 @@
    "name": "那达慕",
    "shop": "够用商店",
    "series": "3.0",
-   "films": "高清无味特油亮膜",
+   "films": "特油亮膜",
    "desc": "民族节日系列；只有 4 款套组价 14.9",
    "official": false,
    "type": "",
@@ -8349,7 +8349,7 @@
    "name": "藏历年",
    "shop": "够用商店",
    "series": "3.0",
-   "films": "高清无味特油亮膜",
+   "films": "特油亮膜",
    "desc": "民族节日系列；只有 4 款套组价 14.9",
    "official": false,
    "type": "",
@@ -11929,7 +11929,7 @@
    "name": "鸢尾箴言",
    "shop": "晓花园",
    "series": "29.0",
-   "films": "数码特油亮膜",
+   "films": "特油亮膜",
    "desc": "",
    "official": false,
    "type": "",
@@ -11949,7 +11949,7 @@
    "name": "烘焙厨房",
    "shop": "晓花园",
    "series": "29.0",
-   "films": "数码特油亮膜",
+   "films": "特油亮膜",
    "desc": "",
    "official": false,
    "type": "",
@@ -11969,7 +11969,7 @@
    "name": "星海之湾",
    "shop": "晓花园",
    "series": "29.0",
-   "films": "数码特油亮膜",
+   "films": "特油亮膜",
    "desc": "",
    "official": false,
    "type": "",
@@ -11989,7 +11989,7 @@
    "name": "香软出炉",
    "shop": "晓花园",
    "series": "29.0",
-   "films": "数码特油亮膜",
+   "films": "特油亮膜",
    "desc": "",
    "official": false,
    "type": "",
@@ -12009,7 +12009,7 @@
    "name": "蘑谷之径",
    "shop": "晓花园",
    "series": "29.0",
-   "films": "数码特油亮膜",
+   "films": "特油亮膜",
    "desc": "",
    "official": false,
    "type": "",
@@ -12029,7 +12029,7 @@
    "name": "毛绒梦境",
    "shop": "晓花园",
    "series": "29.0",
-   "films": "数码特油亮膜",
+   "films": "特油亮膜",
    "desc": "",
    "official": false,
    "type": "",
@@ -21681,6 +21681,156 @@
    },
    "expect": {
     "desc": "金羽夹 / 海豚夹"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "毛绒梦境",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "数码特油亮膜"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "蘑谷之径",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "数码特油亮膜"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "香软出炉",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "数码特油亮膜"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "星海之湾",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "数码特油亮膜"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "烘焙厨房",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "数码特油亮膜"
+   }
+  },
+  {
+   "shop": "晓花园",
+   "name": "鸢尾箴言",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "数码特油亮膜"
+   }
+  },
+  {
+   "shop": "够用商店",
+   "name": "藏历年",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "高清无味特油亮膜"
+   }
+  },
+  {
+   "shop": "够用商店",
+   "name": "那达慕",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "高清无味特油亮膜"
+   }
+  },
+  {
+   "shop": "够用商店",
+   "name": "火把节",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "高清无味特油亮膜"
+   }
+  },
+  {
+   "shop": "够用商店",
+   "name": "泼水节",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "高清无味特油亮膜"
+   }
+  },
+  {
+   "shop": "够用商店",
+   "name": "早安塞纳河",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "高清无味特油亮膜"
+   }
+  },
+  {
+   "shop": "够用商店",
+   "name": "晚安巴黎",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "高清无味特油亮膜"
+   }
+  },
+  {
+   "shop": "晴空里",
+   "name": "天堂游花园",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "高清无味特油亮膜"
+   }
+  },
+  {
+   "shop": "晴空里",
+   "name": "天堂交响乐",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "高清无味特油亮膜"
+   }
+  },
+  {
+   "shop": "晴空里",
+   "name": "天堂事务所",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "高清无味特油亮膜"
    }
   }
  ],
