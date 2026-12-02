@@ -1,7 +1,7 @@
 {
- "builtAt": 1796186516928,
- "name": "ppg",
- "title": "ppg · 词条更新：最近加了 朝釉 南意慢巷、朝釉 春街小趣、笔笔鸭 冬日恋歌 等",
+ "builtAt": 1796187102269,
+ "name": "pph",
+ "title": "pph · 词条更新：最近加了 玩纸 游过一群蛙、玩纸 森林魔法屋、朝釉 南意慢巷 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,46 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-889ff86206",
+   "name": "游过一群蛙",
+   "shop": "玩纸",
+   "series": "7.0",
+   "films": "覆亮膜",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "11.8",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 玩纸 商品页截图（用户 12-02 发）"
+  },
+  {
+   "_id": "xhs-4045c6cb76",
+   "name": "森林魔法屋",
+   "shop": "玩纸",
+   "series": "7.0",
+   "films": "覆亮膜",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "11.8",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 玩纸 商品页截图（用户 12-02 发）"
   },
   {
    "_id": "xhs-36b36c8784",
@@ -13503,6 +13543,46 @@
    "name": "夏日露营地",
    "data": {
     "pieces": "630+"
+   }
+  },
+  {
+   "shop": "玩纸",
+   "name": "公主早安",
+   "data": {
+    "price": "8.8",
+    "films": "覆亮膜"
+   }
+  },
+  {
+   "shop": "玩纸",
+   "name": "啵啵布灵",
+   "data": {
+    "price": "7.8",
+    "films": "覆亮膜"
+   }
+  },
+  {
+   "shop": "玩纸",
+   "name": "楼梯口见",
+   "data": {
+    "price": "7.8",
+    "films": "覆亮膜"
+   }
+  },
+  {
+   "shop": "玩纸",
+   "name": "嘿！浮云鸭",
+   "data": {
+    "price": "11.8",
+    "films": "覆亮膜"
+   }
+  },
+  {
+   "shop": "玩纸",
+   "name": "哎一菇",
+   "data": {
+    "price": "11.8",
+    "films": "覆亮膜"
    }
   }
  ],
