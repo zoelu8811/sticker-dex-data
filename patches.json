@@ -1,7 +1,7 @@
 {
- "builtAt": 1796283031996,
- "name": "pqn",
- "title": "pqn · 词条更新：最近加了 栖痕 像素哈密瓜、星眠 影视基地、大知屋 雪绒小镇 等",
+ "builtAt": 1796283634170,
+ "name": "pqo",
+ "title": "pqo · 词条更新：最近加了 森游 马戏团奇妙夜、森游 睦邻小镇假日、栖痕 像素哈密瓜 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,46 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-e2d1ca7b64",
+   "name": "马戏团奇妙夜",
+   "shop": "森游",
+   "series": "大版53.0",
+   "films": "",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "开团预告（用户 12-03 发）"
+  },
+  {
+   "_id": "xhs-e78f6f9b37",
+   "name": "睦邻小镇假日",
+   "shop": "森游",
+   "series": "大版52.0",
+   "films": "",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "开团预告（用户 12-03 发）"
   },
   {
    "_id": "xhs-5152766cef",
@@ -28249,6 +28289,26 @@
    "platform": "抖音",
    "price": "",
    "note": "补货"
+  },
+  {
+   "key": "d0989cc6533b7c802",
+   "shop": "森游",
+   "name": "睦邻小镇假日",
+   "start": 1796954400000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "大版52.0 开售"
+  },
+  {
+   "key": "d6802cc340ec14ccb",
+   "shop": "森游",
+   "name": "马戏团奇妙夜",
+   "start": 1796954400000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "大版53.0 上新"
   }
  ],
  "dropsBySeries": [
