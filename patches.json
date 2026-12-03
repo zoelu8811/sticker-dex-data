@@ -1,7 +1,7 @@
 {
- "builtAt": 1796237836644,
- "name": "pqj",
- "title": "pqj · 词条更新：最近加了 大知屋 雪绒小镇、大知屋 樱径漫行、大知屋 雪松奇遇 等",
+ "builtAt": 1796275509615,
+ "name": "pqk",
+ "title": "pqk · 词条更新：最近加了 星眠 影视基地、子亦 岁时赴新禧合集本、大知屋 雪绒小镇 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,46 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-90fc87e923",
+   "name": "影视基地",
+   "shop": "星眠",
+   "series": "",
+   "films": "特油亮膜",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "开团汇总（用户 12-03 发）"
+  },
+  {
+   "_id": "xhs-8c5cd1a6cc",
+   "name": "岁时赴新禧合集本",
+   "shop": "子亦",
+   "series": "12.0",
+   "films": "亮膜",
+   "desc": "刀模，全定位；含 年味满巷、繁华闹春、龙舞长街、新春庭院",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "18.88",
+   "size": "297×210mm",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "开团汇总（用户 12-03 发）"
   },
   {
    "_id": "xhs-aa795fec6d",
@@ -20047,6 +20087,43 @@
     "price": "11.8",
     "films": "覆亮膜"
    }
+  },
+  {
+   "shop": "次元逆旅",
+   "name": "少女时代夏夜",
+   "data": {
+    "films": "亮膜、冷烫碎玻璃",
+    "desc": "CNC 精刀，数字全定位"
+   }
+  },
+  {
+   "shop": "次元逆旅",
+   "name": "少女时代紫罗兰调香室",
+   "data": {
+    "films": "亮膜、冷烫碎玻璃",
+    "desc": "CNC 精刀，数字全定位"
+   }
+  },
+  {
+   "shop": "次元逆旅",
+   "name": "长卷绘易安",
+   "data": {
+    "desc": "CNC 精刀，数字全定位"
+   }
+  },
+  {
+   "shop": "星眠",
+   "name": "疯人院",
+   "data": {
+    "films": "特油亮膜"
+   }
+  },
+  {
+   "shop": "星眠",
+   "name": "乐意效劳",
+   "data": {
+    "films": "特油亮膜"
+   }
   }
  ],
  "shopRename": {
@@ -27991,46 +28068,6 @@
    "note": "开售"
   },
   {
-   "key": "d5d5c6142a1d0d637",
-   "shop": "语闲",
-   "name": "半亩闲居小农家",
-   "start": 1796175000000,
-   "end": null,
-   "platform": "抖音",
-   "price": "",
-   "note": "方寸秘境32.0 上架"
-  },
-  {
-   "key": "d112bbbd29da021cf",
-   "shop": "语闲",
-   "name": "西西莉亚庄园",
-   "start": 1796175000000,
-   "end": null,
-   "platform": "抖音",
-   "price": "",
-   "note": "方寸秘境33.0 上架"
-  },
-  {
-   "key": "d44cbda0447c0d539",
-   "shop": "语闲",
-   "name": "咖啡店",
-   "start": 1796175000000,
-   "end": null,
-   "platform": "抖音",
-   "price": "",
-   "note": "妙想空间7.0 上架"
-  },
-  {
-   "key": "dd57941a3234be0a3",
-   "shop": "语闲",
-   "name": "暗夜古堡",
-   "start": 1796175000000,
-   "end": null,
-   "platform": "抖音",
-   "price": "",
-   "note": "妙想空间8.0 上架"
-  },
-  {
    "key": "df806e45108de97f7",
    "shop": "小景浮生",
    "name": "苔藓汤屋",
@@ -28089,6 +28126,26 @@
    "platform": "小红书",
    "price": "",
    "note": "漫画款 直镊 / 海豚夹 补货（数量少）"
+  },
+  {
+   "key": "ddd067a58847a3bce",
+   "shop": "子亦",
+   "name": "岁时赴新禧合集本",
+   "start": 1796263200000,
+   "end": null,
+   "platform": "抖音",
+   "price": "18.88",
+   "note": "12.0 新年合集本上新"
+  },
+  {
+   "key": "d1ef54b44355ea50f",
+   "shop": "星眠",
+   "name": "影视基地",
+   "start": 1796295600000,
+   "end": null,
+   "platform": "抖音",
+   "price": "",
+   "note": "补货"
   }
  ],
  "dropsBySeries": [
@@ -28322,6 +28379,28 @@
    "platform": "抖音",
    "price": "8.6",
    "note": "213.0 开售"
+  },
+  {
+   "tool": false,
+   "key": "s6f9bc1f0788e442d",
+   "shop": "星眠",
+   "series": "9.0",
+   "start": 1796295600000,
+   "end": null,
+   "platform": "抖音",
+   "price": "",
+   "note": "9.0 补货"
+  },
+  {
+   "tool": false,
+   "key": "s04e58b42857465b5",
+   "shop": "星眠",
+   "series": "11.0",
+   "start": 1796295600000,
+   "end": null,
+   "platform": "抖音",
+   "price": "",
+   "note": "11.0 补货"
   }
  ],
  "shopStrip": "文创",
