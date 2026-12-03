@@ -1,7 +1,7 @@
 {
- "builtAt": 1796282486265,
- "name": "pqm",
- "title": "pqm · 词条更新：最近加了 星眠 影视基地、大知屋 雪绒小镇、大知屋 樱径漫行 等",
+ "builtAt": 1796283031996,
+ "name": "pqn",
+ "title": "pqn · 词条更新：最近加了 栖痕 像素哈密瓜、星眠 影视基地、大知屋 雪绒小镇 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,26 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-5152766cef",
+   "name": "像素哈密瓜",
+   "shop": "栖痕",
+   "series": "",
+   "films": "",
+   "desc": "金羽、海豚",
+   "official": false,
+   "type": "工具",
+   "set": "",
+   "theme": "",
+   "price": "16",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "栖痕造景 商品页（用户 12-03 发）"
   },
   {
    "_id": "xhs-90fc87e923",
@@ -20129,6 +20149,64 @@
    "data": {
     "films": "特油亮膜"
    }
+  },
+  {
+   "shop": "栖痕",
+   "name": "中式民宿•栖云迹",
+   "data": {
+    "films": "亮膜"
+   }
+  },
+  {
+   "shop": "栖痕",
+   "name": "温泉假日酒店",
+   "data": {
+    "films": "亮膜"
+   }
+  },
+  {
+   "shop": "栖痕",
+   "name": "东北洗浴中心",
+   "data": {
+    "films": "亮膜"
+   }
+  },
+  {
+   "shop": "栖痕",
+   "name": "我家楼下",
+   "data": {
+    "films": "亮膜",
+    "desc": "升级版狼耀刀模"
+   }
+  },
+  {
+   "shop": "栖痕",
+   "name": "栖地花园街",
+   "data": {
+    "films": "亮膜",
+    "desc": "升级版狼耀刀模"
+   }
+  },
+  {
+   "shop": "栖痕",
+   "name": "青青庄园",
+   "data": {
+    "films": "特油亮膜"
+   }
+  },
+  {
+   "shop": "栖痕",
+   "name": "金穗庄园",
+   "data": {
+    "films": "特油亮膜"
+   }
+  },
+  {
+   "shop": "栖痕",
+   "name": "云栖花园",
+   "data": {
+    "films": "特油亮膜"
+   }
   }
  ],
  "shopRename": {
@@ -27978,6 +28056,16 @@
    },
    "expect": {
     "films": "特油、亮膜"
+   }
+  },
+  {
+   "shop": "栖痕",
+   "name": "我家楼下",
+   "data": {
+    "price": "13.9"
+   },
+   "expect": {
+    "price": "12.9"
    }
   }
  ],
