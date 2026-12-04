@@ -1,7 +1,7 @@
 {
- "builtAt": 1796392378806,
- "name": "prd",
- "title": "prd · 词条更新：最近加了 挽风阁 兰闺乐事、大麦洛洛 一千零一页、大麦洛洛 贝克街来信 等",
+ "builtAt": 1796392454621,
+ "name": "pre",
+ "title": "pre · 词条更新：最近加了 鑫悦 圣诞拾光集、艺蓝 码货的快乐、挽风阁 兰闺乐事 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,46 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-281cb03d4c",
+   "name": "圣诞拾光集",
+   "shop": "鑫悦",
+   "series": "",
+   "films": "",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "近期上新预告（用户 12-04 发）"
+  },
+  {
+   "_id": "xhs-729a690124",
+   "name": "码货的快乐",
+   "shop": "艺蓝",
+   "series": "214.0",
+   "films": "",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "近期上新预告（用户 12-04 发）"
   },
   {
    "_id": "xhs-813383cb4c",
@@ -29301,6 +29341,26 @@
    "platform": "",
    "price": "19.8",
    "note": "镊子开售"
+  },
+  {
+   "key": "d32c901afe6894286",
+   "shop": "艺蓝",
+   "name": "码货的快乐",
+   "start": 1796641200000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "214.0 上新"
+  },
+  {
+   "key": "dfe8b1c58b73d34be",
+   "shop": "鑫悦",
+   "name": "圣诞拾光集",
+   "start": 1796986800000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "圣诞拾光集 上新"
   }
  ],
  "dropsBySeries": [
@@ -29468,6 +29528,50 @@
    "platform": "抖音",
    "price": "",
    "note": "5.0 上新"
+  },
+  {
+   "tool": false,
+   "key": "sce205b8afa6470aa",
+   "shop": "叁分间",
+   "series": "20.0",
+   "start": 1796468400000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "20.0 上新"
+  },
+  {
+   "tool": false,
+   "key": "sbaefdd67a987fc66",
+   "shop": "舒里舒外工作室",
+   "series": "6.0",
+   "start": 1796468400000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "6.0 上新（冷烫碎玻璃+贝壳闪）"
+  },
+  {
+   "tool": false,
+   "key": "s61a74e5bf4b32741",
+   "shop": "嘟酱",
+   "series": "16.0",
+   "start": 1796814000000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "16.0 上新"
+  },
+  {
+   "tool": false,
+   "key": "s46ed45455419e47f",
+   "shop": "沐瑶",
+   "series": "31.0",
+   "start": 1796814000000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "31.0 上新"
   }
  ],
  "shopStrip": "文创",
