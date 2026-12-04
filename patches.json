@@ -1,7 +1,7 @@
 {
- "builtAt": 1796392541547,
- "name": "prh",
- "title": "prh · 词条更新：最近加了 柿子 欧洲庄园、柿子 i人公寓、柿子 时光胶囊 等",
+ "builtAt": 1796392709634,
+ "name": "pri",
+ "title": "pri · 词条更新：最近加了 艺蓝 欧洲长街手札、艺蓝 中东巷陌手札、柿子 欧洲庄园 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,46 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-ef0161df4c",
+   "name": "欧洲长街手札",
+   "shop": "艺蓝",
+   "series": "",
+   "films": "高透亮膜",
+   "desc": "四层白墨；双面场景卡（一面有定位线，一面无）",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "28×20.4cm",
+   "sheets": "PET×2",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "艺蓝官方旗舰店 商品图（用户 12-04 发）"
+  },
+  {
+   "_id": "xhs-234af5a253",
+   "name": "中东巷陌手札",
+   "shop": "艺蓝",
+   "series": "",
+   "films": "高透亮膜",
+   "desc": "四层白墨；双面场景卡（一面有定位线，一面无）",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "28×20.4cm",
+   "sheets": "PET×2",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "艺蓝官方旗舰店 商品图（用户 12-04 发）"
   },
   {
    "_id": "xhs-1fa1dbb873",
