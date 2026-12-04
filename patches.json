@@ -1,7 +1,7 @@
 {
- "builtAt": 1796289399121,
- "name": "pqs",
- "title": "pqs · 词条更新：最近加了 拾柒 奶芙兔、叠梦 白皇后、叠梦 红皇后 等",
+ "builtAt": 1796391354306,
+ "name": "pqt",
+ "title": "pqt · 词条更新：最近加了 十七迹 霜蝶、十七迹 蜜蝶、十七迹 风蝶 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,126 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-d4f30fc218",
+   "name": "霜蝶",
+   "shop": "十七迹",
+   "series": "3.0",
+   "films": "",
+   "desc": "海豚；蓝渐闪底",
+   "official": false,
+   "type": "工具",
+   "set": "",
+   "theme": "",
+   "price": "22.8",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 十七迹 商品页截图（用户 12-04 发）"
+  },
+  {
+   "_id": "xhs-644aa18924",
+   "name": "蜜蝶",
+   "shop": "十七迹",
+   "series": "3.0",
+   "films": "",
+   "desc": "海豚；粉黄闪底",
+   "official": false,
+   "type": "工具",
+   "set": "",
+   "theme": "",
+   "price": "22.8",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 十七迹 商品页截图（用户 12-04 发）"
+  },
+  {
+   "_id": "xhs-9ab2304756",
+   "name": "风蝶",
+   "shop": "十七迹",
+   "series": "3.0",
+   "films": "",
+   "desc": "直镊；白蓝闪底",
+   "official": false,
+   "type": "工具",
+   "set": "",
+   "theme": "",
+   "price": "22.8",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 十七迹 商品页截图（用户 12-04 发）"
+  },
+  {
+   "_id": "xhs-a6ad652485",
+   "name": "紫蝶",
+   "shop": "十七迹",
+   "series": "3.0",
+   "films": "",
+   "desc": "直镊；粉紫闪底",
+   "official": false,
+   "type": "工具",
+   "set": "",
+   "theme": "",
+   "price": "22.8",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 十七迹 商品页截图（用户 12-04 发）"
+  },
+  {
+   "_id": "xhs-6e42cf6370",
+   "name": "云蝶",
+   "shop": "十七迹",
+   "series": "3.0",
+   "films": "",
+   "desc": "金羽；黄蓝闪底",
+   "official": false,
+   "type": "工具",
+   "set": "",
+   "theme": "",
+   "price": "22.8",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 十七迹 商品页截图（用户 12-04 发）"
+  },
+  {
+   "_id": "xhs-1445a29ccc",
+   "name": "绯蝶",
+   "shop": "十七迹",
+   "series": "3.0",
+   "films": "",
+   "desc": "金羽；粉棕闪底",
+   "official": false,
+   "type": "工具",
+   "set": "",
+   "theme": "",
+   "price": "22.8",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 十七迹 商品页截图（用户 12-04 发）"
   },
   {
    "_id": "xhs-7784e94141",
@@ -20354,7 +20474,6 @@
   "睡不着文创": "睡不着",
   "纸老虎文创": "纸老虎",
   "花海文创": "花海",
-  "蒸屿文创": "蒸屿",
   "薄荷小财文创": "薄荷小财",
   "乔米文创馆": "乔米",
   "猫脆面文创 MeowCrisp": "猫脆面 MeowCrisp",
@@ -28224,16 +28343,6 @@
    "note": "10.0 开售"
   },
   {
-   "key": "d2b4ab6f9fba578b7",
-   "shop": "纸野",
-   "name": "血河志怪",
-   "start": 1796205600000,
-   "end": null,
-   "platform": "抖音",
-   "price": "",
-   "note": "补货"
-  },
-  {
    "key": "de05573120fcb32c4",
    "shop": "拾星屋",
    "name": "莓香漫午后",
@@ -28324,76 +28433,6 @@
    "note": "开售"
   },
   {
-   "key": "ddb75276d92186fb9",
-   "shop": "朝釉",
-   "name": "春街小趣",
-   "start": 1796209200000,
-   "end": null,
-   "platform": "抖音",
-   "price": "",
-   "note": "特油 9.0 / 12.0 补货"
-  },
-  {
-   "key": "d2fd39444d9ce7a1b",
-   "shop": "朝釉",
-   "name": "南意慢巷",
-   "start": 1796209200000,
-   "end": null,
-   "platform": "抖音",
-   "price": "",
-   "note": "特油 9.0 / 12.0 补货"
-  },
-  {
-   "key": "d4a5234631510e6c8",
-   "shop": "朝釉",
-   "name": "纽约慢街区",
-   "start": 1796209200000,
-   "end": null,
-   "platform": "抖音",
-   "price": "",
-   "note": "特油 9.0 / 12.0 补货"
-  },
-  {
-   "key": "ded71c6eee6737ac7",
-   "shop": "妮丽雅",
-   "name": "漫画款",
-   "start": 1796205600000,
-   "end": null,
-   "platform": "小红书",
-   "price": "",
-   "note": "漫画款 直镊 / 海豚夹 补货（数量少）"
-  },
-  {
-   "key": "d3c48678a8454502d",
-   "shop": "子亦",
-   "name": "岁时赴新禧合集本",
-   "start": 1796263200000,
-   "end": null,
-   "platform": "抖音",
-   "price": "18.88",
-   "note": "12.0 新年合集本上新"
-  },
-  {
-   "key": "de25c33aebb140870",
-   "shop": "子亦",
-   "name": "岁时赴新禧",
-   "start": 1796263200000,
-   "end": null,
-   "platform": "抖音",
-   "price": "18.88",
-   "note": "12.0 新年合集本上新"
-  },
-  {
-   "key": "d1ef54b44355ea50f",
-   "shop": "星眠",
-   "name": "影视基地",
-   "start": 1796295600000,
-   "end": null,
-   "platform": "抖音",
-   "price": "",
-   "note": "补货"
-  },
-  {
    "key": "d0989cc6533b7c802",
    "shop": "森游",
    "name": "睦邻小镇假日",
@@ -28447,17 +28486,6 @@
  "dropsBySeries": [
   {
    "tool": false,
-   "key": "s2e1c09b1d9dfc952",
-   "shop": "挽风阁",
-   "series": "4.0",
-   "start": 1796209980000,
-   "end": null,
-   "platform": "抖音",
-   "price": "",
-   "note": "补货"
-  },
-  {
-   "tool": false,
    "key": "s890fbf63590cf998",
    "shop": "玩纸",
    "series": "7.0",
@@ -28466,17 +28494,6 @@
    "platform": "抖音",
    "price": "",
    "note": "7.0 上新（具体时间未定）"
-  },
-  {
-   "tool": false,
-   "key": "sfaa58a470a47d4e7",
-   "shop": "次元逆旅",
-   "series": "4.0",
-   "start": 1796299200000,
-   "end": null,
-   "platform": "抖音",
-   "price": "",
-   "note": "上架"
   },
   {
    "tool": false,
@@ -28499,28 +28516,6 @@
    "platform": "抖音",
    "price": "",
    "note": "31.0 开售"
-  },
-  {
-   "tool": false,
-   "key": "sd1293c36fbcfc0b9",
-   "shop": "纸野",
-   "series": "3.0",
-   "start": 1796205600000,
-   "end": null,
-   "platform": "抖音",
-   "price": "",
-   "note": "3.0 补货"
-  },
-  {
-   "tool": false,
-   "key": "s997b387c9a3a07a4",
-   "shop": "蒸屿",
-   "series": "1.0",
-   "start": 1796214600000,
-   "end": null,
-   "platform": "抖音",
-   "price": "",
-   "note": "1.0 上架"
   },
   {
    "tool": false,
@@ -28565,50 +28560,6 @@
    "platform": "抖音",
    "price": "",
    "note": "13.0 开售"
-  },
-  {
-   "tool": false,
-   "key": "sc6179afcc88b4ce1",
-   "shop": "视造屋",
-   "series": "5.0",
-   "start": 1796212800000,
-   "end": null,
-   "platform": "抖音",
-   "price": "",
-   "note": "5.0 上新"
-  },
-  {
-   "tool": false,
-   "key": "s2a80812e6ee5bc7e",
-   "shop": "朝釉",
-   "series": "9.0",
-   "start": 1796209200000,
-   "end": null,
-   "platform": "抖音",
-   "price": "",
-   "note": "特油 9.0 补货"
-  },
-  {
-   "tool": false,
-   "key": "sd83e8b46ab669102",
-   "shop": "朝釉",
-   "series": "12.0",
-   "start": 1796209200000,
-   "end": null,
-   "platform": "抖音",
-   "price": "",
-   "note": "特油 12.0 补货"
-  },
-  {
-   "tool": false,
-   "key": "s639d7686f03ce504",
-   "shop": "米饼",
-   "series": "8.0",
-   "start": 1796211000000,
-   "end": null,
-   "platform": "抖音",
-   "price": "",
-   "note": "8.0 补货"
   },
   {
    "tool": false,
@@ -28664,39 +28615,6 @@
    "platform": "抖音",
    "price": "",
    "note": "25.0 上新（预计，具体时间未定）"
-  },
-  {
-   "tool": false,
-   "key": "se14dbba689333c27",
-   "shop": "艺蓝",
-   "series": "213.0",
-   "start": 1796270400000,
-   "end": null,
-   "platform": "抖音",
-   "price": "8.6",
-   "note": "213.0 开售"
-  },
-  {
-   "tool": false,
-   "key": "s6f9bc1f0788e442d",
-   "shop": "星眠",
-   "series": "9.0",
-   "start": 1796295600000,
-   "end": null,
-   "platform": "抖音",
-   "price": "",
-   "note": "9.0 补货"
-  },
-  {
-   "tool": false,
-   "key": "s04e58b42857465b5",
-   "shop": "星眠",
-   "series": "11.0",
-   "start": 1796295600000,
-   "end": null,
-   "platform": "抖音",
-   "price": "",
-   "note": "11.0 补货"
   }
  ],
  "shopStrip": "文创",
