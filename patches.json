@@ -1,7 +1,7 @@
 {
- "builtAt": 1796392474657,
- "name": "prf",
- "title": "prf · 词条更新：最近加了 鑫悦 圣诞拾光集、艺蓝 码货的快乐、挽风阁 兰闺乐事 等",
+ "builtAt": 1796392508778,
+ "name": "prg",
+ "title": "prg · 词条更新：最近加了 洛可造景 雨中小院、鑫悦 圣诞拾光集、艺蓝 码货的快乐 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,26 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-5a3dca855a",
+   "name": "雨中小院",
+   "shop": "洛可造景",
+   "series": "3.0",
+   "films": "",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "近期上新预告（用户 12-04 发）"
   },
   {
    "_id": "xhs-281cb03d4c",
@@ -29343,14 +29363,14 @@
    "note": "镊子开售"
   },
   {
-   "key": "d32c901afe6894286",
+   "key": "ddccf63eb12b48d26",
    "shop": "艺蓝",
    "name": "码货的快乐",
-   "start": 1796641200000,
+   "start": 1796616000000,
    "end": null,
    "platform": "",
    "price": "",
-   "note": "214.0 上新"
+   "note": "214.0 上新（12-04 第二份预告：12:00）"
   },
   {
    "key": "dfe8b1c58b73d34be",
@@ -29361,6 +29381,16 @@
    "platform": "",
    "price": "",
    "note": "圣诞拾光集 上新"
+  },
+  {
+   "key": "db614cff9d771ff1c",
+   "shop": "洛可造景",
+   "name": "雨中小院",
+   "start": 1796732220000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "3.0 上新"
   }
  ],
  "dropsBySeries": [
@@ -29553,14 +29583,91 @@
   },
   {
    "tool": false,
-   "key": "s61a74e5bf4b32741",
+   "key": "s8d997fa63839da83",
    "shop": "嘟酱",
    "series": "16.0",
-   "start": 1796814000000,
+   "start": 1796817600000,
    "end": null,
    "platform": "",
    "price": "",
-   "note": "16.0 上新"
+   "note": "16.0 上新（12-04 第二份预告：20:00）"
+  },
+  {
+   "tool": false,
+   "key": "se0beb2e829923381",
+   "shop": "咔咔呜",
+   "series": "34.0",
+   "start": 1796469300000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "34.0 补货"
+  },
+  {
+   "tool": false,
+   "key": "se96e4d98a37f45ef",
+   "shop": "咔咔呜",
+   "series": "40.0",
+   "start": 1796469300000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "40.0 补货"
+  },
+  {
+   "tool": false,
+   "key": "s167bcdb421677c53",
+   "shop": "巫巫巫",
+   "series": "1.0",
+   "start": 1796554800000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "1.0 补货"
+  },
+  {
+   "tool": false,
+   "key": "s47147927e2ae1ad6",
+   "shop": "巫巫巫",
+   "series": "2.0",
+   "start": 1796554800000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "2.0 补货"
+  },
+  {
+   "tool": false,
+   "key": "s68e3ea506ce9b474",
+   "shop": "糊涂龙",
+   "series": "21.0",
+   "start": 1796554800000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "21.0 补货"
+  },
+  {
+   "tool": false,
+   "key": "s58059b83049991eb",
+   "shop": "三下五除二",
+   "series": "2.0",
+   "start": 1796638680000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "2.0 上新"
+  },
+  {
+   "tool": false,
+   "key": "s9119ff0cf522feb1",
+   "shop": "碎纸片",
+   "series": "1.0",
+   "start": 1797159600000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "1.0 上新"
   }
  ],
  "shopStrip": "文创",
