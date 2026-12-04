@@ -1,7 +1,7 @@
 {
- "builtAt": 1796392709634,
- "name": "pri",
- "title": "pri · 词条更新：最近加了 艺蓝 欧洲长街手札、艺蓝 中东巷陌手札、柿子 欧洲庄园 等",
+ "builtAt": 1796392755510,
+ "name": "prj",
+ "title": "prj · 词条更新：最近加了 艺蓝 菜市场码货、艺蓝 商场码货、艺蓝 欧洲长街手札 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1105,6 +1105,46 @@
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
   },
   {
+   "_id": "xhs-623de60885",
+   "name": "菜市场码货",
+   "shop": "艺蓝",
+   "series": "214.0",
+   "films": "高透亮膜",
+   "desc": "四层白墨；双面场景卡（一面有定位线，一面无）",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "25×18.5cm",
+   "sheets": "PET×3",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "艺蓝官方旗舰店 新品预告图（用户 12-04 发）"
+  },
+  {
+   "_id": "xhs-67e133074c",
+   "name": "商场码货",
+   "shop": "艺蓝",
+   "series": "214.0",
+   "films": "高透亮膜",
+   "desc": "四层白墨；双面场景卡（一面有定位线，一面无）",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "25×18.5cm",
+   "sheets": "PET×3",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "艺蓝官方旗舰店 新品预告图（用户 12-04 发）"
+  },
+  {
    "_id": "xhs-ef0161df4c",
    "name": "欧洲长街手札",
    "shop": "艺蓝",
@@ -1229,26 +1269,6 @@
    "name": "圣诞拾光集",
    "shop": "鑫悦",
    "series": "",
-   "films": "",
-   "desc": "",
-   "official": false,
-   "type": "",
-   "set": "",
-   "theme": "",
-   "price": "",
-   "size": "",
-   "sheets": "",
-   "fit": "",
-   "craft": "",
-   "pieces": "",
-   "artist": "",
-   "src": "近期上新预告（用户 12-04 发）"
-  },
-  {
-   "_id": "xhs-729a690124",
-   "name": "码货的快乐",
-   "shop": "艺蓝",
-   "series": "214.0",
    "films": "",
    "desc": "",
    "official": false,
@@ -20611,7 +20631,8 @@
   "xhs-8c5cd1a6cc",
   "xhs-46692b86ae",
   "xhs-42c95ed791",
-  "xhs-5a2b96ceed"
+  "xhs-5a2b96ceed",
+  "xhs-729a690124"
  ],
  "fill": [
   {
@@ -29463,16 +29484,6 @@
    "note": "镊子开售"
   },
   {
-   "key": "ddccf63eb12b48d26",
-   "shop": "艺蓝",
-   "name": "码货的快乐",
-   "start": 1796616000000,
-   "end": null,
-   "platform": "",
-   "price": "",
-   "note": "214.0 上新（12-04 第二份预告：12:00）"
-  },
-  {
    "key": "dfe8b1c58b73d34be",
    "shop": "鑫悦",
    "name": "圣诞拾光集",
@@ -29680,6 +29691,17 @@
    "platform": "",
    "price": "",
    "note": "6.0 上新（冷烫碎玻璃+贝壳闪）"
+  },
+  {
+   "tool": false,
+   "key": "s58fc85847ee9b1a4",
+   "shop": "艺蓝",
+   "series": "214.0",
+   "start": 1796616000000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "214.0「码货的快乐」上新（商场码货、菜市场码货）"
   },
   {
    "tool": false,
