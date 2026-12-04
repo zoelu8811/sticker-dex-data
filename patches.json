@@ -1,7 +1,7 @@
 {
- "builtAt": 1796391572909,
- "name": "pqx",
- "title": "pqx · 词条更新：最近加了 茶包包 阴绵绵、茶包包 雪飘飘、茶包包 雨濛濛 等",
+ "builtAt": 1796391606566,
+ "name": "pqy",
+ "title": "pqy · 词条更新：最近加了 茶包包 阴绵绵、茶包包 雪飘飘、茶包包 雨濛濛 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1190,7 +1190,7 @@
    "shop": "十七迹",
    "series": "天使系列",
    "films": "",
-   "desc": "金羽；滴胶版",
+   "desc": "金羽",
    "official": false,
    "type": "工具",
    "set": "",
@@ -1210,7 +1210,7 @@
    "shop": "十七迹",
    "series": "天使系列",
    "films": "",
-   "desc": "金羽；滴胶版",
+   "desc": "金羽",
    "official": false,
    "type": "工具",
    "set": "",
@@ -1230,7 +1230,7 @@
    "shop": "十七迹",
    "series": "天使系列",
    "films": "",
-   "desc": "海豚；滴胶版",
+   "desc": "海豚",
    "official": false,
    "type": "工具",
    "set": "",
@@ -1250,7 +1250,7 @@
    "shop": "十七迹",
    "series": "天使系列",
    "films": "",
-   "desc": "海豚；滴胶版",
+   "desc": "海豚",
    "official": false,
    "type": "工具",
    "set": "",
@@ -28688,6 +28688,46 @@
    },
    "expect": {
     "artist": "沙漠姥姥"
+   }
+  },
+  {
+   "shop": "十七迹",
+   "name": "绮梦",
+   "data": {
+    "desc": "海豚"
+   },
+   "expect": {
+    "desc": "海豚；滴胶版"
+   }
+  },
+  {
+   "shop": "十七迹",
+   "name": "花信",
+   "data": {
+    "desc": "海豚"
+   },
+   "expect": {
+    "desc": "海豚；滴胶版"
+   }
+  },
+  {
+   "shop": "十七迹",
+   "name": "向阳",
+   "data": {
+    "desc": "金羽"
+   },
+   "expect": {
+    "desc": "金羽；滴胶版"
+   }
+  },
+  {
+   "shop": "十七迹",
+   "name": "初绽",
+   "data": {
+    "desc": "金羽"
+   },
+   "expect": {
+    "desc": "金羽；滴胶版"
    }
   }
  ],
