@@ -1,7 +1,7 @@
 {
- "builtAt": 1796393032727,
- "name": "prm",
- "title": "prm · 词条更新：最近加了 粒粒星球 蓝系列、粒粒星球 粉系列、粒粒星球 梦中的生日 等",
+ "builtAt": 1796401785140,
+ "name": "prn",
+ "title": "prn · 词条更新：最近加了 椿遇林间 云间仙阙、青藤 乌托邦之春、粒粒星球 蓝系列 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,46 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-74b13ac840",
+   "name": "云间仙阙",
+   "shop": "椿遇林间",
+   "series": "1.0",
+   "films": "",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "小红书 椿遇林间 1.0 图透（用户 12-04 发）"
+  },
+  {
+   "_id": "xhs-9d6ea626b1",
+   "name": "乌托邦之春",
+   "shop": "青藤",
+   "series": "1.0",
+   "films": "",
+   "desc": "精刀切膜",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "",
+   "sheets": "贴纸×6",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "小红书 青藤有梦文化科技 1.0 图透（用户 12-04 发）"
   },
   {
    "_id": "xhs-12f8175b5a",
