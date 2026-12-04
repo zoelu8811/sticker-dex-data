@@ -1,7 +1,7 @@
 {
- "builtAt": 1796392755510,
- "name": "prj",
- "title": "prj · 词条更新：最近加了 艺蓝 菜市场码货、艺蓝 商场码货、艺蓝 欧洲长街手札 等",
+ "builtAt": 1796392811395,
+ "name": "prk",
+ "title": "prk · 词条更新：最近加了 洛可造景 瑞雪迎春、艺蓝 菜市场码货、艺蓝 商场码货 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1105,6 +1105,26 @@
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
   },
   {
+   "_id": "xhs-531a055394",
+   "name": "瑞雪迎春",
+   "shop": "洛可造景",
+   "series": "",
+   "films": "",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "15.8",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 洛可 商品页（用户 12-04 发）"
+  },
+  {
    "_id": "xhs-623de60885",
    "name": "菜市场码货",
    "shop": "艺蓝",
@@ -1255,7 +1275,7 @@
    "type": "",
    "set": "",
    "theme": "",
-   "price": "",
+   "price": "18.8",
    "size": "",
    "sheets": "",
    "fit": "",
@@ -21371,6 +21391,13 @@
    "data": {
     "films": "特油亮膜"
    }
+  },
+  {
+   "shop": "洛可造景",
+   "name": "可爱暖屋",
+   "data": {
+    "price": "12.3"
+   }
   }
  ],
  "shopRename": {
@@ -29494,14 +29521,34 @@
    "note": "圣诞拾光集 上新"
   },
   {
-   "key": "db614cff9d771ff1c",
+   "key": "d3e2772b04d322ecc",
    "shop": "洛可造景",
    "name": "雨中小院",
-   "start": 1796732220000,
+   "start": 1796991420000,
    "end": null,
-   "platform": "",
-   "price": "",
-   "note": "3.0 上新"
+   "platform": "抖音",
+   "price": "18.8",
+   "note": "3.0 上新（商品页写 12.11 20:17，预告写的 12/8 不对）"
+  },
+  {
+   "key": "df256aff9e37bc4fb",
+   "shop": "洛可造景",
+   "name": "瑞雪迎春",
+   "start": 1796991420000,
+   "end": null,
+   "platform": "抖音",
+   "price": "15.8",
+   "note": "同页开售"
+  },
+  {
+   "key": "db382681fda0aac51",
+   "shop": "洛可造景",
+   "name": "可爱暖屋",
+   "start": 1796991420000,
+   "end": null,
+   "platform": "抖音",
+   "price": "12.3",
+   "note": "同页开售"
   }
  ],
  "dropsBySeries": [
