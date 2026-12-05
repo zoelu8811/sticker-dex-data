@@ -1,7 +1,7 @@
 {
- "builtAt": 1796488948751,
- "name": "psf",
- "title": "psf · 词条更新：最近加了 屋卡卡 Wkaka 紫色渐变、屋卡卡 Wkaka 绿色渐变、屋卡卡 Wkaka 蓝色渐变 等",
+ "builtAt": 1796489757159,
+ "name": "psg",
+ "title": "psg · 词条更新：最近加了 黑包 魔法学院·夜晚、黑包 魔法学院·白天、屋卡卡 Wkaka 紫色渐变 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,46 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-506084c31e",
+   "name": "魔法学院·夜晚",
+   "shop": "黑包",
+   "series": "18.0",
+   "films": "",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "三甜有点咸",
+   "src": "小红书 黑包 18.0 新品图透"
+  },
+  {
+   "_id": "xhs-9a1dc246f7",
+   "name": "魔法学院·白天",
+   "shop": "黑包",
+   "series": "18.0",
+   "films": "",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "三甜有点咸",
+   "src": "小红书 黑包 18.0 新品图透"
   },
   {
    "_id": "xhs-8fa135d97d",
