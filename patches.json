@@ -1,7 +1,7 @@
 {
- "builtAt": 1796455177023,
- "name": "pro",
- "title": "pro · 词条更新：最近加了 豆创工坊 花花公主、椿遇林间 云间仙阙、青藤 乌托邦之春 等",
+ "builtAt": 1796455457039,
+ "name": "prp",
+ "title": "prp · 词条更新：最近加了 舒里舒外工作室 桂殿欢嬉、豆创工坊 花花公主、椿遇林间 云间仙阙 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,26 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-654d2be0ab",
+   "name": "桂殿欢嬉",
+   "shop": "舒里舒外工作室",
+   "series": "6.0",
+   "films": "烫金",
+   "desc": "95%定位，数字编号",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "12-05 上新补货汇总（用户 12-05 发）"
   },
   {
    "_id": "xhs-52f0c9f02f",
@@ -3470,13 +3490,13 @@
    "shop": "玩纸",
    "series": "7.0",
    "films": "覆亮膜",
-   "desc": "",
+   "desc": "刀模精切，全定位",
    "official": false,
    "type": "",
    "set": "",
    "theme": "",
    "price": "11.8",
-   "size": "",
+   "size": "A4",
    "sheets": "",
    "fit": "",
    "craft": "",
@@ -3490,13 +3510,13 @@
    "shop": "玩纸",
    "series": "7.0",
    "films": "覆亮膜",
-   "desc": "",
+   "desc": "刀模精切，全定位",
    "official": false,
    "type": "",
    "set": "",
    "theme": "",
    "price": "11.8",
-   "size": "",
+   "size": "A4",
    "sheets": "",
    "fit": "",
    "craft": "",
@@ -15129,8 +15149,8 @@
    "name": "苗蛊少年",
    "shop": "舒里舒外工作室",
    "series": "6.0",
-   "films": "",
-   "desc": "",
+   "films": "冷烫碎玻璃",
+   "desc": "95%定位，数字编号",
    "official": false,
    "type": "",
    "set": "",
@@ -15149,8 +15169,8 @@
    "name": "海裔时序",
    "shop": "舒里舒外工作室",
    "series": "6.0",
-   "films": "",
-   "desc": "",
+   "films": "冷烫碎玻璃",
+   "desc": "95%定位，数字编号",
    "official": false,
    "type": "",
    "set": "",
@@ -21577,6 +21597,76 @@
    "name": "可爱暖屋",
    "data": {
     "price": "12.3"
+   }
+  },
+  {
+   "shop": "舒里舒外工作室",
+   "name": "蓝瑰天鹅阙",
+   "data": {
+    "films": "冷烫碎玻璃",
+    "desc": "95%定位，数字编号"
+   }
+  },
+  {
+   "shop": "舒里舒外工作室",
+   "name": "魔女实验室",
+   "data": {
+    "films": "冷烫碎玻璃",
+    "desc": "95%定位，数字编号"
+   }
+  },
+  {
+   "shop": "朝釉",
+   "name": "金屋闲趣",
+   "data": {
+    "films": "特油亮膜",
+    "desc": "刀模切膜"
+   }
+  },
+  {
+   "shop": "朝釉",
+   "name": "方寸食光",
+   "data": {
+    "films": "特油亮膜",
+    "desc": "刀模切膜"
+   }
+  },
+  {
+   "shop": "朝釉",
+   "name": "琥珀时光",
+   "data": {
+    "films": "特油亮膜",
+    "desc": "刀模切膜"
+   }
+  },
+  {
+   "shop": "朝釉",
+   "name": "铲屎官的逛gai图鉴",
+   "data": {
+    "films": "特油亮膜",
+    "desc": "刀模切膜"
+   }
+  },
+  {
+   "shop": "朝釉",
+   "name": "故土流年",
+   "data": {
+    "films": "特油亮膜",
+    "desc": "刀模切膜"
+   }
+  },
+  {
+   "shop": "咔咔呜",
+   "name": "拾光甜坊",
+   "data": {
+    "films": "特油亮膜"
+   }
+  },
+  {
+   "shop": "咔咔呜",
+   "name": "花隅甜茶屋",
+   "data": {
+    "films": "特油亮膜"
    }
   }
  ],
@@ -29910,14 +30000,14 @@
   },
   {
    "tool": false,
-   "key": "sbaefdd67a987fc66",
+   "key": "sad45dae4e255bbed",
    "shop": "舒里舒外工作室",
    "series": "6.0",
-   "start": 1796468400000,
+   "start": 1796470200000,
    "end": null,
    "platform": "",
    "price": "",
-   "note": "6.0 上新（冷烫碎玻璃+贝壳闪）"
+   "note": "6.0 上新（12-05 汇总：19:30）"
   },
   {
    "tool": false,
@@ -30039,6 +30129,39 @@
    "platform": "抖音",
    "price": "",
    "note": "3.0 梦中贺卡系列 上新"
+  },
+  {
+   "tool": false,
+   "key": "sed7ecd05dc0c5c72",
+   "shop": "茶包包",
+   "series": "26.0",
+   "start": 1796471100000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "26.0 补货"
+  },
+  {
+   "tool": false,
+   "key": "sa63ed333e84590a7",
+   "shop": "茶包包",
+   "series": "27.0",
+   "start": 1796471100000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "27.0 补货"
+  },
+  {
+   "tool": false,
+   "key": "sa1bee2664e6fabe2",
+   "shop": "满月",
+   "series": "6.0",
+   "start": 1796472000000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "6.0 余量补货"
   }
  ],
  "shopStrip": "文创",
