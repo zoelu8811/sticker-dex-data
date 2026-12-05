@@ -1,7 +1,7 @@
 {
- "builtAt": 1796484822617,
- "name": "prv",
- "title": "prv · 词条更新：最近加了 安宠 紫香漫弦、安宠 奶雾浅秋咖、InfeelMe英菲 梦境合唱团 等",
+ "builtAt": 1796485015543,
+ "name": "prw",
+ "title": "prw · 词条更新：最近加了 啊怪 宅家日记·卧室篇、啊怪 宅家日记·书房篇、安宠 紫香漫弦 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,46 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-48ca887d40",
+   "name": "宅家日记·卧室篇",
+   "shop": "啊怪",
+   "series": "3.0",
+   "films": "",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "10.8",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "商家页截图（用户提供）"
+  },
+  {
+   "_id": "xhs-d9f9dd29ef",
+   "name": "宅家日记·书房篇",
+   "shop": "啊怪",
+   "series": "3.0",
+   "films": "",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "11.8",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "商家页截图（用户提供）"
   },
   {
    "_id": "xhs-7c00865480",
