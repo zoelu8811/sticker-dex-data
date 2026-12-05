@@ -1,7 +1,7 @@
 {
- "builtAt": 1796485197795,
- "name": "prz",
- "title": "prz · 词条更新：最近加了 啊怪 生活小确幸·新年篇、啊怪 宅家日记·卧室篇、啊怪 宅家日记·书房篇 等",
+ "builtAt": 1796485231382,
+ "name": "psa",
+ "title": "psa · 词条更新：最近加了 啊怪 生活小确幸、新年篇、啊怪 宅家日记·卧室篇、啊怪 宅家日记·书房篇 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1105,8 +1105,8 @@
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
   },
   {
-   "_id": "xhs-bcda222efd",
-   "name": "生活小确幸·新年篇",
+   "_id": "xhs-d7d56a0bb9",
+   "name": "生活小确幸、新年篇",
    "shop": "啊怪",
    "series": "7.0",
    "films": "普通亮膜",
@@ -21166,6 +21166,7 @@
   }
  ],
  "remove": [
+  "xhs-bcda222efd",
   "xhs-92da2d6034",
   "xhs-afbc59b699",
   "xhs-6b68a5d2d8",
