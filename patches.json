@@ -1,7 +1,7 @@
 {
- "builtAt": 1796484351389,
- "name": "pru",
- "title": "pru · 词条更新：最近加了 InfeelMe英菲 梦境合唱团、InfeelMe英菲 小食街、InfeelMe英菲 五金店 等",
+ "builtAt": 1796484822617,
+ "name": "prv",
+ "title": "prv · 词条更新：最近加了 安宠 紫香漫弦、安宠 奶雾浅秋咖、InfeelMe英菲 梦境合唱团 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,46 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-7c00865480",
+   "name": "紫香漫弦",
+   "shop": "安宠",
+   "series": "10.0",
+   "films": "特油肤感膜",
+   "desc": "刀版",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "11.9",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "商家页截图（用户提供）"
+  },
+  {
+   "_id": "xhs-93a34452d6",
+   "name": "奶雾浅秋咖",
+   "shop": "安宠",
+   "series": "10.0",
+   "films": "特油亮膜",
+   "desc": "刀版",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "12.9",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "商家页截图（用户提供）"
   },
   {
    "_id": "xhs-08e8ce2eb5",
@@ -30270,6 +30310,26 @@
    "platform": "",
    "price": "",
    "note": "今日营业中74.0"
+  },
+  {
+   "key": "d04fd9260db286fa9",
+   "shop": "安宠",
+   "name": "奶雾浅秋咖",
+   "start": 1797766200000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "10.0"
+  },
+  {
+   "key": "d283c111c3d341568",
+   "shop": "安宠",
+   "name": "紫香漫弦",
+   "start": 1797766200000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "10.0"
   }
  ],
  "dropsBySeries": [
