@@ -1,7 +1,7 @@
 {
- "builtAt": 1796485102107,
- "name": "prx",
- "title": "prx · 词条更新：最近加了 啊怪 宅家日记·卧室篇、啊怪 宅家日记·书房篇、安宠 紫香漫弦 等",
+ "builtAt": 1796485155097,
+ "name": "pry",
+ "title": "pry · 词条更新：最近加了 啊怪 生活小确幸·新年篇、啊怪 宅家日记·卧室篇、啊怪 宅家日记·书房篇 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,26 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-bcda222efd",
+   "name": "生活小确幸·新年篇",
+   "shop": "啊怪",
+   "series": "7.0",
+   "films": "普通亮膜",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "10.8",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "商家页截图（用户提供）"
   },
   {
    "_id": "xhs-48ca887d40",
@@ -22131,6 +22151,20 @@
   {
    "shop": "啊怪",
    "name": "四季楼",
+   "data": {
+    "films": "特油亮膜"
+   }
+  },
+  {
+   "shop": "啊怪",
+   "name": "冬日校园",
+   "data": {
+    "films": "特油亮膜"
+   }
+  },
+  {
+   "shop": "啊怪",
+   "name": "老城的新春年味～",
    "data": {
     "films": "特油亮膜"
    }
