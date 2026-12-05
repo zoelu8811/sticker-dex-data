@@ -1,7 +1,7 @@
 {
- "builtAt": 1796401785140,
- "name": "prn",
- "title": "prn · 词条更新：最近加了 椿遇林间 云间仙阙、青藤 乌托邦之春、粒粒星球 蓝系列 等",
+ "builtAt": 1796455177023,
+ "name": "pro",
+ "title": "pro · 词条更新：最近加了 豆创工坊 花花公主、椿遇林间 云间仙阙、青藤 乌托邦之春 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,26 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-52f0c9f02f",
+   "name": "花花公主",
+   "shop": "豆创工坊",
+   "series": "",
+   "films": "",
+   "desc": "金羽、海豚、直镊",
+   "official": false,
+   "type": "工具",
+   "set": "",
+   "theme": "",
+   "price": "21.8",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 豆创工坊 商品页（用户 12-05 发）"
   },
   {
    "_id": "xhs-74b13ac840",
