@@ -1,7 +1,7 @@
 {
- "builtAt": 1796484327387,
- "name": "prt",
- "title": "prt · 词条更新：最近加了 InfeelMe英菲 小食街、InfeelMe英菲 五金店、InfeelMe英菲 空中杂货铺 等",
+ "builtAt": 1796484351389,
+ "name": "pru",
+ "title": "pru · 词条更新：最近加了 InfeelMe英菲 梦境合唱团、InfeelMe英菲 小食街、InfeelMe英菲 五金店 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,26 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-08e8ce2eb5",
+   "name": "梦境合唱团",
+   "shop": "InfeelMe英菲",
+   "series": "今日营业中65.0",
+   "films": "",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "7.8",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "商家页截图（用户提供）"
   },
   {
    "_id": "xhs-0d7a5b7b06",
@@ -21990,6 +22010,14 @@
    "data": {
     "series": "今日营业中71.0",
     "price": "4.4"
+   }
+  },
+  {
+   "shop": "InfeelMe英菲",
+   "name": "梦境合唱团",
+   "data": {
+    "series": "今日营业中65.0",
+    "price": "7.8"
    }
   }
  ],
