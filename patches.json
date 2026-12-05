@@ -1,7 +1,7 @@
 {
- "builtAt": 1796455457039,
- "name": "prp",
- "title": "prp · 词条更新：最近加了 舒里舒外工作室 桂殿欢嬉、豆创工坊 花花公主、椿遇林间 云间仙阙 等",
+ "builtAt": 1796455521357,
+ "name": "prq",
+ "title": "prq · 词条更新：最近加了 糊涂龙 晨巷早市、舒里舒外工作室 桂殿欢嬉、豆创工坊 花花公主 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,26 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-298aaf1e8e",
+   "name": "晨巷早市",
+   "shop": "糊涂龙",
+   "series": "21.0",
+   "films": "",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "12.8",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 糊涂龙 商品页（用户 12-05 发）"
   },
   {
    "_id": "xhs-654d2be0ab",
@@ -21667,6 +21687,14 @@
    "name": "花隅甜茶屋",
    "data": {
     "films": "特油亮膜"
+   }
+  },
+  {
+   "shop": "糊涂龙",
+   "name": "威城夏行",
+   "data": {
+    "price": "13.8",
+    "desc": "玻璃翻盖"
    }
   }
  ],
