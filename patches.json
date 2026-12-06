@@ -1,7 +1,7 @@
 {
- "builtAt": 1796543153543,
- "name": "psj",
- "title": "psj · 词条更新：最近加了 黑包 魔法学院·夜晚、黑包 魔法学院·白天、屋卡卡 Wkaka 紫色渐变 等",
+ "builtAt": 1796543256701,
+ "name": "psk",
+ "title": "psk · 词条更新：最近加了 布汁岛 以笔绘景、布汁岛 以食赴暖、黑包 魔法学院·夜晚 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,46 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-dae5b85319",
+   "name": "以笔绘景",
+   "shop": "布汁岛",
+   "series": "1.0",
+   "films": "",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "新十八(有课)",
+   "src": "小红书 布汁岛文创 图透（用户提供截图）"
+  },
+  {
+   "_id": "xhs-f6b94e5eab",
+   "name": "以食赴暖",
+   "shop": "布汁岛",
+   "series": "1.0",
+   "films": "",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "Jiu九晚",
+   "src": "小红书 布汁岛文创 图透（用户提供截图）"
   },
   {
    "_id": "xhs-506084c31e",
