@@ -1,7 +1,7 @@
 {
- "builtAt": 1796542948215,
- "name": "psi",
- "title": "psi · 词条更新：最近加了 黑包 魔法学院·夜晚、黑包 魔法学院·白天、屋卡卡 Wkaka 紫色渐变 等",
+ "builtAt": 1796543153543,
+ "name": "psj",
+ "title": "psj · 词条更新：最近加了 黑包 魔法学院·夜晚、黑包 魔法学院·白天、屋卡卡 Wkaka 紫色渐变 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -5188,7 +5188,7 @@
    "_id": "xhs-332f20bd11",
    "name": "冬日雪夜",
    "shop": "视造屋",
-   "series": "5.0 四季系列",
+   "series": "5.0",
    "films": "",
    "desc": "",
    "official": false,
@@ -5208,7 +5208,7 @@
    "_id": "xhs-2199f1d0bd",
    "name": "秋日魔法农场",
    "shop": "视造屋",
-   "series": "5.0 四季系列",
+   "series": "5.0",
    "films": "",
    "desc": "",
    "official": false,
@@ -23267,6 +23267,22 @@
     "price": "16.9",
     "films": "特油亮膜"
    }
+  },
+  {
+   "shop": "视造屋",
+   "name": "小镇老街",
+   "data": {
+    "size": "297×210mm",
+    "sheets": "PET×2"
+   }
+  },
+  {
+   "shop": "视造屋",
+   "name": "小镇新区",
+   "data": {
+    "size": "210×297mm",
+    "sheets": "PET×3"
+   }
   }
  ],
  "shopRename": {
@@ -31377,6 +31393,66 @@
    "expect": {
     "series": "猫喵侦探社 1.0"
    }
+  },
+  {
+   "shop": "视造屋",
+   "name": "夏日露营地",
+   "data": {
+    "series": "5.0"
+   },
+   "expect": {
+    "series": "5.0 四季系列"
+   }
+  },
+  {
+   "shop": "视造屋",
+   "name": "早安森林",
+   "data": {
+    "series": "5.0"
+   },
+   "expect": {
+    "series": "5.0 四季系列"
+   }
+  },
+  {
+   "shop": "视造屋",
+   "name": "潘多拉市场",
+   "data": {
+    "series": "5.0"
+   },
+   "expect": {
+    "series": "5.0 四季系列"
+   }
+  },
+  {
+   "shop": "视造屋",
+   "name": "春日骑楼",
+   "data": {
+    "series": "5.0"
+   },
+   "expect": {
+    "series": "5.0 四季系列"
+   }
+  },
+  {
+   "shop": "视造屋",
+   "name": "秋日魔法农场",
+   "data": {
+    "series": "5.0"
+   },
+   "expect": {
+    "series": "5.0 四季系列"
+   }
+  },
+  {
+   "shop": "视造屋",
+   "name": "冬日雪夜",
+   "data": {
+    "series": "5.0"
+   },
+   "expect": {
+    "series": "5.0 四季系列"
+   }
   }
  ],
  "drops": [
@@ -31999,6 +32075,17 @@
    "platform": "",
    "price": "",
    "note": "6.0 余量补货"
+  },
+  {
+   "tool": false,
+   "key": "s999a38ef538f8633",
+   "shop": "视造屋",
+   "series": "2.0",
+   "start": 1796814000000,
+   "end": null,
+   "platform": "全平台",
+   "price": "",
+   "note": "2.0 补货"
   }
  ],
  "shopStrip": "文创",
