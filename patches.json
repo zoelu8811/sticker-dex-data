@@ -1,7 +1,7 @@
 {
- "builtAt": 1796651585246,
- "name": "psx",
- "title": "psx · 词条更新：最近加了 七时木 SevenWood 春日宅、七时木 SevenWood 女生宿舍格子间、七时木 SevenWood 货担图 等",
+ "builtAt": 1796651800551,
+ "name": "psz",
+ "title": "psz · 词条更新：最近加了 七时木 SevenWood 雨中寝、七时木 SevenWood 春日宅、七时木 SevenWood 货担图 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1105,8 +1105,8 @@
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
   },
   {
-   "_id": "xhs-d9dcd7ab67",
-   "name": "春日宅",
+   "_id": "xhs-f3d39aeff2",
+   "name": "雨中寝",
    "shop": "七时木 SevenWood",
    "series": "1.0",
    "films": "",
@@ -1116,17 +1116,17 @@
    "set": "",
    "theme": "",
    "price": "",
-   "size": "",
-   "sheets": "",
+   "size": "200×280mm",
+   "sheets": "PET×2",
    "fit": "",
    "craft": "",
    "pieces": "",
    "artist": "",
-   "src": "小红书 七时木 SevenWood 笔记（用户截图 12-07）"
+   "src": "用户截图 12-07（包装图）"
   },
   {
-   "_id": "xhs-44da3752ff",
-   "name": "女生宿舍格子间",
+   "_id": "xhs-d9dcd7ab67",
+   "name": "春日宅",
    "shop": "七时木 SevenWood",
    "series": "1.0",
    "films": "",
@@ -23086,6 +23086,7 @@
   }
  ],
  "remove": [
+  "xhs-44da3752ff",
   "xhs-eea1bd009a",
   "xhs-84b3c3a4e7",
   "xhs-2e019d79ae",
