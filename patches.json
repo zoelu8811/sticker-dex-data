@@ -1,7 +1,7 @@
 {
- "builtAt": 1796613987430,
- "name": "psp",
- "title": "psp · 词条更新：最近加了 易然 感恩嘉年华、易然 星檐小镇、易然 赛博幻城 等",
+ "builtAt": 1796614170414,
+ "name": "psq",
+ "title": "psq · 词条更新：最近加了 智慧蜥蜴 慕夏繁光纪、易然 感恩嘉年华、易然 星檐小镇 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,26 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-64c00cb8ed",
+   "name": "慕夏繁光纪",
+   "shop": "智慧蜥蜴",
+   "series": "",
+   "films": "",
+   "desc": "特殊变色油墨，全定位",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "用户 12-07 补货信息"
   },
   {
    "_id": "xhs-0488da9209",
@@ -31962,6 +31982,86 @@
    "platform": "",
    "price": "",
    "note": "3.1"
+  },
+  {
+   "key": "dd7300912832e4215",
+   "shop": "喜樂粘粘",
+   "name": "侦探事务所",
+   "start": 1796641200000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "2.0 补货"
+  },
+  {
+   "key": "d89393bc7684ed79c",
+   "shop": "喜樂粘粘",
+   "name": "黑乌鸦酒馆",
+   "start": 1796641200000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "2.0 补货"
+  },
+  {
+   "key": "df8dd5c1cd4a5e19e",
+   "shop": "造梦管理局",
+   "name": "圣诞面包房",
+   "start": 1796641200000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "1.0 补货"
+  },
+  {
+   "key": "daffc8ae2e42d6aaa",
+   "shop": "造梦管理局",
+   "name": "缤纷厨房时光",
+   "start": 1796641200000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "5.0 补货"
+  },
+  {
+   "key": "d8a92fb6002d73ce2",
+   "shop": "造梦管理局",
+   "name": "复古田园厨趣",
+   "start": 1796641200000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "5.0 补货"
+  },
+  {
+   "key": "d5471714182662adb",
+   "shop": "造梦管理局",
+   "name": "奇幻蘑菇森林",
+   "start": 1796641200000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "6.0 补货"
+  },
+  {
+   "key": "d741862585a258b2c",
+   "shop": "造梦管理局",
+   "name": "瓦檐下的田间小院",
+   "start": 1796641200000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "6.0 补货"
+  },
+  {
+   "key": "d28c27156c6780331",
+   "shop": "智慧蜥蜴",
+   "name": "慕夏繁光纪",
+   "start": 1796644800000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "补货"
   }
  ],
  "dropsBySeries": [
@@ -32184,6 +32284,28 @@
    "platform": "全平台",
    "price": "",
    "note": "2.0 补货"
+  },
+  {
+   "tool": false,
+   "key": "s63222a5372caa04a",
+   "shop": "纸间童话",
+   "series": "38.0",
+   "start": 1796728500000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "38.0 上新"
+  },
+  {
+   "tool": false,
+   "key": "sfeeb2abdd7bd2e8c",
+   "shop": "纸间童话",
+   "series": "39.0",
+   "start": 1796728500000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "39.0 上新"
   }
  ],
  "shopStrip": "文创",
