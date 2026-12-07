@@ -1,7 +1,7 @@
 {
- "builtAt": 1796640128955,
- "name": "pss",
- "title": "pss · 词条更新：最近加了 一碗万粒 悠长食光、一碗万粒 绿野之上、一碗万粒 富士百鬼寻吃图 等",
+ "builtAt": 1796647064700,
+ "name": "pst",
+ "title": "pst · 词条更新：最近加了 巫巫巫 水墨丹青、巫巫巫 红楼一梦、一碗万粒 悠长食光 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,46 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-4378c11016",
+   "name": "水墨丹青",
+   "shop": "巫巫巫",
+   "series": "3.0",
+   "films": "贝壳光",
+   "desc": "激光模切，序号+颜色分区，贴纸上层有定位线",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "21.9",
+   "size": "28.5×21cm",
+   "sheets": "贴纸×3",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "商家页截图（用户提供 12-07）"
+  },
+  {
+   "_id": "xhs-733d2c2a31",
+   "name": "红楼一梦",
+   "shop": "巫巫巫",
+   "series": "3.0",
+   "films": "贝壳光",
+   "desc": "激光模切，序号+颜色分区，贴纸上层有定位线",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "21.9",
+   "size": "28.5×21cm",
+   "sheets": "贴纸×3",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "商家页截图（用户提供 12-07）"
   },
   {
    "_id": "xhs-6b9d5c69e7",
@@ -31974,36 +32014,6 @@
    "note": "大版53.0 上新"
   },
   {
-   "key": "d75a0047cfa80a222",
-   "shop": "叠梦",
-   "name": "爱丽丝",
-   "start": 1796554800000,
-   "end": null,
-   "platform": "",
-   "price": "19.8",
-   "note": "镊子开售"
-  },
-  {
-   "key": "d31c9e8d122db7f9c",
-   "shop": "叠梦",
-   "name": "红皇后",
-   "start": 1796554800000,
-   "end": null,
-   "platform": "",
-   "price": "19.8",
-   "note": "镊子开售"
-  },
-  {
-   "key": "d5b976c49a178c102",
-   "shop": "叠梦",
-   "name": "白皇后",
-   "start": 1796554800000,
-   "end": null,
-   "platform": "",
-   "price": "19.8",
-   "note": "镊子开售"
-  },
-  {
    "key": "dfe8b1c58b73d34be",
    "shop": "鑫悦",
    "name": "圣诞拾光集",
@@ -32262,6 +32272,26 @@
    "platform": "",
    "price": "11.9",
    "note": "B1 上新"
+  },
+  {
+   "key": "d8a333d9cc6c4b2ba",
+   "shop": "巫巫巫",
+   "name": "红楼一梦",
+   "start": 1797678060000,
+   "end": null,
+   "platform": "",
+   "price": "21.9",
+   "note": "3.0 上新"
+  },
+  {
+   "key": "da43fb67d3d206072",
+   "shop": "巫巫巫",
+   "name": "水墨丹青",
+   "start": 1797678060000,
+   "end": null,
+   "platform": "",
+   "price": "21.9",
+   "note": "3.0 上新"
   }
  ],
  "dropsBySeries": [
@@ -32399,39 +32429,6 @@
   },
   {
    "tool": false,
-   "key": "s167bcdb421677c53",
-   "shop": "巫巫巫",
-   "series": "1.0",
-   "start": 1796554800000,
-   "end": null,
-   "platform": "",
-   "price": "",
-   "note": "1.0 补货"
-  },
-  {
-   "tool": false,
-   "key": "s47147927e2ae1ad6",
-   "shop": "巫巫巫",
-   "series": "2.0",
-   "start": 1796554800000,
-   "end": null,
-   "platform": "",
-   "price": "",
-   "note": "2.0 补货"
-  },
-  {
-   "tool": false,
-   "key": "s68e3ea506ce9b474",
-   "shop": "糊涂龙",
-   "series": "21.0",
-   "start": 1796554800000,
-   "end": null,
-   "platform": "",
-   "price": "",
-   "note": "21.0 补货"
-  },
-  {
-   "tool": false,
    "key": "s58059b83049991eb",
    "shop": "三下五除二",
    "series": "2.0",
@@ -32451,17 +32448,6 @@
    "platform": "",
    "price": "",
    "note": "1.0 上新"
-  },
-  {
-   "tool": false,
-   "key": "s6d231b94f0892660",
-   "shop": "柿子",
-   "series": "17.0",
-   "start": 1796558400000,
-   "end": null,
-   "platform": "抖音",
-   "price": "",
-   "note": "17.0 上新"
   },
   {
    "tool": false,
