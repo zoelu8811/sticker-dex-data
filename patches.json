@@ -1,7 +1,7 @@
 {
- "builtAt": 1796548731460,
- "name": "pso",
- "title": "pso · 词条更新：最近加了 易然 感恩嘉年华、易然 星檐小镇、易然 赛博幻城 等",
+ "builtAt": 1796613987430,
+ "name": "psp",
+ "title": "psp · 词条更新：最近加了 易然 感恩嘉年华、易然 星檐小镇、易然 赛博幻城 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -23403,6 +23403,43 @@
     "size": "210×297mm",
     "sheets": "PET×3"
    }
+  },
+  {
+   "shop": "满庄",
+   "name": "猫咪镇广场",
+   "data": {
+    "price": "13.8",
+    "films": "特油亮膜"
+   }
+  },
+  {
+   "shop": "满庄",
+   "name": "彩虹糖果街",
+   "data": {
+    "price": "13.8",
+    "films": "特油亮膜"
+   }
+  },
+  {
+   "shop": "满庄",
+   "name": "晚安故事",
+   "data": {
+    "films": "特油亮膜"
+   }
+  },
+  {
+   "shop": "满庄",
+   "name": "海边别墅",
+   "data": {
+    "films": "特油亮膜"
+   }
+  },
+  {
+   "shop": "满庄",
+   "name": "圣诞小镇",
+   "data": {
+    "films": "特油亮膜"
+   }
   }
  ],
  "shopRename": {
@@ -31583,6 +31620,36 @@
    "expect": {
     "artist": "新十八(有课)"
    }
+  },
+  {
+   "shop": "满庄",
+   "name": "晚安故事",
+   "data": {
+    "price": "13.8"
+   },
+   "expect": {
+    "price": "11.7（艾兜文化用品）"
+   }
+  },
+  {
+   "shop": "满庄",
+   "name": "海边别墅",
+   "data": {
+    "price": "20.8"
+   },
+   "expect": {
+    "price": "19.8"
+   }
+  },
+  {
+   "shop": "满庄",
+   "name": "圣诞小镇",
+   "data": {
+    "price": "33.8"
+   },
+   "expect": {
+    "price": "26.8"
+   }
   }
  ],
  "drops": [
@@ -31900,17 +31967,6 @@
  "dropsBySeries": [
   {
    "tool": false,
-   "key": "s890fbf63590cf998",
-   "shop": "玩纸",
-   "series": "7.0",
-   "start": 1796468400000,
-   "end": null,
-   "platform": "抖音",
-   "price": "",
-   "note": "7.0 上新（具体时间未定）"
-  },
-  {
-   "tool": false,
    "key": "s09c7181c0f9459fe",
    "shop": "漫享时光",
    "series": "7.0",
@@ -31963,17 +32019,6 @@
    "platform": "抖音",
    "price": "",
    "note": "特油2.0 开售"
-  },
-  {
-   "tool": false,
-   "key": "s4e027144990f954f",
-   "shop": "朝釉",
-   "series": "14.0",
-   "start": 1796468400000,
-   "end": null,
-   "platform": "抖音",
-   "price": "",
-   "note": "特油 14.0 补货（具体时间未定）"
   },
   {
    "tool": false,
@@ -32032,28 +32077,6 @@
   },
   {
    "tool": false,
-   "key": "sce205b8afa6470aa",
-   "shop": "叁分间",
-   "series": "20.0",
-   "start": 1796468400000,
-   "end": null,
-   "platform": "",
-   "price": "",
-   "note": "20.0 上新"
-  },
-  {
-   "tool": false,
-   "key": "sad45dae4e255bbed",
-   "shop": "舒里舒外工作室",
-   "series": "6.0",
-   "start": 1796470200000,
-   "end": null,
-   "platform": "",
-   "price": "",
-   "note": "6.0 上新（12-05 汇总：19:30）"
-  },
-  {
-   "tool": false,
    "key": "s58fc85847ee9b1a4",
    "shop": "艺蓝",
    "series": "214.0",
@@ -32073,28 +32096,6 @@
    "platform": "",
    "price": "",
    "note": "16.0 上新（12-04 第二份预告：20:00）"
-  },
-  {
-   "tool": false,
-   "key": "se0beb2e829923381",
-   "shop": "咔咔呜",
-   "series": "34.0",
-   "start": 1796469300000,
-   "end": null,
-   "platform": "",
-   "price": "",
-   "note": "34.0 补货"
-  },
-  {
-   "tool": false,
-   "key": "se96e4d98a37f45ef",
-   "shop": "咔咔呜",
-   "series": "40.0",
-   "start": 1796469300000,
-   "end": null,
-   "platform": "",
-   "price": "",
-   "note": "40.0 补货"
   },
   {
    "tool": false,
@@ -32172,39 +32173,6 @@
    "platform": "抖音",
    "price": "",
    "note": "3.0 梦中贺卡系列 上新"
-  },
-  {
-   "tool": false,
-   "key": "sed7ecd05dc0c5c72",
-   "shop": "茶包包",
-   "series": "26.0",
-   "start": 1796471100000,
-   "end": null,
-   "platform": "",
-   "price": "",
-   "note": "26.0 补货"
-  },
-  {
-   "tool": false,
-   "key": "sa63ed333e84590a7",
-   "shop": "茶包包",
-   "series": "27.0",
-   "start": 1796471100000,
-   "end": null,
-   "platform": "",
-   "price": "",
-   "note": "27.0 补货"
-  },
-  {
-   "tool": false,
-   "key": "sa1bee2664e6fabe2",
-   "shop": "满月",
-   "series": "6.0",
-   "start": 1796472000000,
-   "end": null,
-   "platform": "",
-   "price": "",
-   "note": "6.0 余量补货"
   },
   {
    "tool": false,
