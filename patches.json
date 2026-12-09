@@ -1,7 +1,7 @@
 {
- "builtAt": 1796834484210,
- "name": "pta",
- "title": "pta · 词条更新：最近加了 七时木 SevenWood 雨中寝、七时木 SevenWood 春日宅、七时木 SevenWood 货担图 等",
+ "builtAt": 1796834589522,
+ "name": "ptb",
+ "title": "ptb · 词条更新：最近加了 七时木 SevenWood 雨中寝、七时木 SevenWood 春日宅、七时木 SevenWood 货担图 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1629,8 +1629,8 @@
    "name": "悠长食光",
    "shop": "一碗万粒",
    "series": "B1",
-   "films": "",
-   "desc": "",
+   "films": "亮膜",
+   "desc": "激光切模",
    "official": false,
    "type": "",
    "set": "",
@@ -1649,8 +1649,8 @@
    "name": "绿野之上",
    "shop": "一碗万粒",
    "series": "B1",
-   "films": "",
-   "desc": "",
+   "films": "亮膜",
+   "desc": "激光切模",
    "official": false,
    "type": "",
    "set": "",
