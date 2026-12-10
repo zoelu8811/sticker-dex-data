@@ -1,7 +1,7 @@
 {
- "builtAt": 1796891463884,
- "name": "ptk",
- "title": "ptk · 词条更新：最近加了 汝音 洞穴奇遇、脚落 养花人、脚落 做一只猫 等",
+ "builtAt": 1796917018989,
+ "name": "ptl",
+ "title": "ptl · 词条更新：最近加了 艾兜 星落小镇、艾兜 旧日童话镇、艾兜 复古杂货铺 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,106 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-a2aa6c2e34",
+   "name": "星落小镇",
+   "shop": "艾兜",
+   "series": "6.0",
+   "films": "特油亮膜",
+   "desc": "刀模切",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "用户发的补货汇总 12-11"
+  },
+  {
+   "_id": "xhs-f851e59d19",
+   "name": "旧日童话镇",
+   "shop": "艾兜",
+   "series": "6.0",
+   "films": "特油亮膜",
+   "desc": "刀模切",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "用户发的补货汇总 12-11"
+  },
+  {
+   "_id": "xhs-c150a639b8",
+   "name": "复古杂货铺",
+   "shop": "艾兜",
+   "series": "6.0",
+   "films": "特油亮膜",
+   "desc": "刀模切",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "用户发的补货汇总 12-11"
+  },
+  {
+   "_id": "xhs-7222a703e4",
+   "name": "旧街时光",
+   "shop": "纸先生",
+   "series": "",
+   "films": "亮膜",
+   "desc": "刀模切",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "430×293mm",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "用户发的上新汇总 12-11"
+  },
+  {
+   "_id": "xhs-34b9068fdc",
+   "name": "亡灵节的重逢之约",
+   "shop": "森游",
+   "series": "超大版14.0",
+   "films": "高透亮膜",
+   "desc": "保姆级定位，分区，双面场景卡",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "",
+   "sheets": "PET×10",
+   "fit": "",
+   "craft": "",
+   "pieces": "800+",
+   "artist": "",
+   "src": "用户发的上新汇总 12-11"
   },
   {
    "_id": "xhs-4b4c8c5e00",
@@ -4330,7 +4430,7 @@
    "shop": "鑫悦",
    "series": "",
    "films": "",
-   "desc": "",
+   "desc": "7点工艺",
    "official": false,
    "type": "",
    "set": "",
@@ -4340,7 +4440,7 @@
    "sheets": "",
    "fit": "",
    "craft": "",
-   "pieces": "",
+   "pieces": "790+",
    "artist": "",
    "src": "近期上新预告（用户 12-04 发）"
   },
@@ -5289,18 +5389,18 @@
    "name": "马戏团奇妙夜",
    "shop": "森游",
    "series": "大版53.0",
-   "films": "",
-   "desc": "",
+   "films": "高透亮膜",
+   "desc": "保姆级定位，分区，贴纸全编号，附详细步骤图",
    "official": false,
    "type": "",
    "set": "",
    "theme": "",
    "price": "",
-   "size": "",
-   "sheets": "",
+   "size": "757×204mm",
+   "sheets": "PET×4",
    "fit": "",
    "craft": "",
-   "pieces": "",
+   "pieces": "300+",
    "artist": "",
    "src": "开团预告（用户 12-03 发）"
   },
@@ -5309,18 +5409,18 @@
    "name": "睦邻小镇假日",
    "shop": "森游",
    "series": "大版52.0",
-   "films": "",
-   "desc": "",
+   "films": "高透亮膜",
+   "desc": "保姆级定位，分区，贴纸全编号，附详细步骤图",
    "official": false,
    "type": "",
    "set": "",
    "theme": "",
    "price": "",
-   "size": "",
-   "sheets": "",
+   "size": "757×204mm",
+   "sheets": "PET×4",
    "fit": "",
    "craft": "",
-   "pieces": "",
+   "pieces": "300+",
    "artist": "",
    "src": "开团预告（用户 12-03 发）"
   },
@@ -24817,6 +24917,38 @@
    "data": {
     "films": "特油亮膜"
    }
+  },
+  {
+   "shop": "橙子莉莉",
+   "name": "积木小镇",
+   "data": {
+    "films": "亮膜",
+    "desc": "立体拼贴"
+   }
+  },
+  {
+   "shop": "橙子莉莉",
+   "name": "草莓小镇",
+   "data": {
+    "films": "亮膜",
+    "desc": "立体拼贴"
+   }
+  },
+  {
+   "shop": "橙子莉莉",
+   "name": "甜心小屋",
+   "data": {
+    "films": "亮膜",
+    "desc": "立体拼贴"
+   }
+  },
+  {
+   "shop": "橙子莉莉",
+   "name": "铃兰庄园",
+   "data": {
+    "films": "亮膜",
+    "desc": "立体拼贴"
+   }
   }
  ],
  "shopRename": {
@@ -33349,6 +33481,56 @@
    "platform": "",
    "price": "",
    "note": "24.0 补货（和森林小屋两张一起卖 17.8）"
+  },
+  {
+   "key": "da5a90191ad97be81",
+   "shop": "森游",
+   "name": "亡灵节的重逢之约",
+   "start": 1796954400000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "超大版14.0 上新"
+  },
+  {
+   "key": "db0c11d87b0de2ae0",
+   "shop": "纸先生",
+   "name": "旧街时光",
+   "start": 1796986800000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "上新"
+  },
+  {
+   "key": "d927422237f17865a",
+   "shop": "艾兜",
+   "name": "复古杂货铺",
+   "start": 1796988600000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "6.0 补货"
+  },
+  {
+   "key": "d66cf9d228c363c31",
+   "shop": "艾兜",
+   "name": "旧日童话镇",
+   "start": 1796988600000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "6.0 补货"
+  },
+  {
+   "key": "d392d54e1e55e9b28",
+   "shop": "艾兜",
+   "name": "星落小镇",
+   "start": 1796988600000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "6.0 补货"
   }
  ],
  "dropsBySeries": [
@@ -33362,17 +33544,6 @@
    "platform": "抖音",
    "price": "",
    "note": "7.0 开售"
-  },
-  {
-   "tool": false,
-   "key": "s5493f4471700df6c",
-   "shop": "沐瑶",
-   "series": "31.0",
-   "start": 1796817600000,
-   "end": null,
-   "platform": "抖音",
-   "price": "",
-   "note": "31.0 开售"
   },
   {
    "tool": false,
@@ -33431,28 +33602,6 @@
   },
   {
    "tool": false,
-   "key": "s8d6e693eae96c077",
-   "shop": "大麦洛洛",
-   "series": "25.0",
-   "start": 1796814000000,
-   "end": null,
-   "platform": "抖音",
-   "price": "",
-   "note": "25.0 上新"
-  },
-  {
-   "tool": false,
-   "key": "s7d1c241127e8cbf8",
-   "shop": "大麦洛洛",
-   "series": "26.0",
-   "start": 1796814000000,
-   "end": null,
-   "platform": "抖音",
-   "price": "",
-   "note": "26.0 上新"
-  },
-  {
-   "tool": false,
    "key": "s911f600918d2a3ce",
    "shop": "挽风阁",
    "series": "5.0",
@@ -33461,17 +33610,6 @@
    "platform": "抖音",
    "price": "",
    "note": "5.0 上新"
-  },
-  {
-   "tool": false,
-   "key": "s8d997fa63839da83",
-   "shop": "嘟酱",
-   "series": "16.0",
-   "start": 1796817600000,
-   "end": null,
-   "platform": "",
-   "price": "",
-   "note": "16.0 上新（12-04 第二份预告：20:00）"
   },
   {
    "tool": false,
@@ -33494,17 +33632,6 @@
    "platform": "抖音",
    "price": "",
    "note": "3.0 梦中贺卡系列 上新"
-  },
-  {
-   "tool": false,
-   "key": "s999a38ef538f8633",
-   "shop": "视造屋",
-   "series": "2.0",
-   "start": 1796814000000,
-   "end": null,
-   "platform": "全平台",
-   "price": "",
-   "note": "2.0 补货"
   },
   {
    "tool": false,
@@ -33703,6 +33830,39 @@
    "platform": "抖音",
    "price": "",
    "note": "7.0 极繁系列 开售"
+  },
+  {
+   "tool": false,
+   "key": "sda68090762224c41",
+   "shop": "贴纸游乐园 Sticker Park",
+   "series": "3.0",
+   "start": 1796987700000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "3.0 补货"
+  },
+  {
+   "tool": false,
+   "key": "s08c020e13fad884a",
+   "shop": "JOYTOBOX",
+   "series": "2.0",
+   "start": 1796988600000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "2.0 补货（高清特油亮膜）"
+  },
+  {
+   "tool": false,
+   "key": "s7376a9c825b9bd96",
+   "shop": "橙子莉莉",
+   "series": "7.0",
+   "start": 1796990400000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "7.0 补货"
   }
  ],
  "shopStrip": "文创",
