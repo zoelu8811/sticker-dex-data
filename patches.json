@@ -1,7 +1,7 @@
 {
- "builtAt": 1796877809097,
- "name": "ptg",
- "title": "ptg · 词条更新：最近加了 咕鸪鸡 寻溪坞、咕鸪鸡 森林披萨屋、咕鸪鸡 大厨忙忙忙 等",
+ "builtAt": 1796878025751,
+ "name": "pth",
+ "title": "pth · 词条更新：最近加了 艾兜 烟火圣诞园、咕鸪鸡 寻溪坞、咕鸪鸡 森林披萨屋 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,26 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-3f355b09c7",
+   "name": "烟火圣诞园",
+   "shop": "艾兜",
+   "series": "7.0",
+   "films": "",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "13.8",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "322",
+   "artist": "",
+   "src": "抖音 艾兜文创 商品页截图（用户 12-10 发）"
   },
   {
    "_id": "xhs-170c0f3116",
@@ -24664,6 +24684,30 @@
    "data": {
     "films": "特油亮膜"
    }
+  },
+  {
+   "shop": "艾兜",
+   "name": "年货大集",
+   "data": {
+    "price": "15.8",
+    "pieces": "556"
+   }
+  },
+  {
+   "shop": "艾兜",
+   "name": "圣诞雪院里",
+   "data": {
+    "price": "14.8",
+    "pieces": "367"
+   }
+  },
+  {
+   "shop": "艾兜",
+   "name": "灯火迎新",
+   "data": {
+    "price": "13.8",
+    "pieces": "415"
+   }
   }
  ],
  "shopRename": {
@@ -33499,6 +33543,17 @@
    "platform": "",
    "price": "",
    "note": "19.0「从前·家」系列 补货"
+  },
+  {
+   "tool": false,
+   "key": "s582b0c59c08a10f8",
+   "shop": "艾兜",
+   "series": "7.0",
+   "start": 1797593400000,
+   "end": null,
+   "platform": "抖音",
+   "price": "",
+   "note": "7.0 极繁系列 开售"
   }
  ],
  "shopStrip": "文创",
