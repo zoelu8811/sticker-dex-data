@@ -1,7 +1,7 @@
 {
- "builtAt": 1796891331268,
- "name": "ptj",
- "title": "ptj · 词条更新：最近加了 脚落 养花人、脚落 做一只猫、脚落 没有标准答案的小孩 等",
+ "builtAt": 1796891463884,
+ "name": "ptk",
+ "title": "ptk · 词条更新：最近加了 汝音 洞穴奇遇、脚落 养花人、脚落 做一只猫 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,26 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-4b4c8c5e00",
+   "name": "洞穴奇遇",
+   "shop": "汝音",
+   "series": "1.0",
+   "films": "特油亮膜",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "31.6×23.5",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "约500",
+   "artist": "林遭遇",
+   "src": "小红书 汝音文创 图透（用户 12-10 发）"
   },
   {
    "_id": "xhs-68c9dfc220",
