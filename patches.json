@@ -1,7 +1,7 @@
 {
- "builtAt": 1796878025751,
- "name": "pth",
- "title": "pth · 词条更新：最近加了 艾兜 烟火圣诞园、咕鸪鸡 寻溪坞、咕鸪鸡 森林披萨屋 等",
+ "builtAt": 1796878228913,
+ "name": "pti",
+ "title": "pti · 词条更新：最近加了 艾兜 烟火圣诞园、咕鸪鸡 寻溪坞、咕鸪鸡 森林披萨屋 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -24708,6 +24708,35 @@
     "price": "13.8",
     "pieces": "415"
    }
+  },
+  {
+   "shop": "咔咔呜",
+   "name": "美少女公馆",
+   "data": {
+    "series": "24.0",
+    "films": "肤感膜"
+   }
+  },
+  {
+   "shop": "咔咔呜",
+   "name": "标本工作室",
+   "data": {
+    "films": "亮膜"
+   }
+  },
+  {
+   "shop": "咔咔呜",
+   "name": "森林小屋",
+   "data": {
+    "films": "特油亮膜"
+   }
+  },
+  {
+   "shop": "咔咔呜",
+   "name": "春日野餐",
+   "data": {
+    "films": "特油亮膜"
+   }
   }
  ],
  "shopRename": {
@@ -33200,6 +33229,46 @@
    "platform": "",
    "price": "",
    "note": "补货（约 18:00，无预约链接，到仓即补）"
+  },
+  {
+   "key": "d0b71dbcbebbcdbf0",
+   "shop": "咔咔呜",
+   "name": "美少女公馆",
+   "start": 1796899200000,
+   "end": null,
+   "platform": "",
+   "price": "14.8",
+   "note": "24.0 重置版 补货（超大版肤感膜）"
+  },
+  {
+   "key": "df90fd97da962248c",
+   "shop": "咔咔呜",
+   "name": "标本工作室",
+   "start": 1796899200000,
+   "end": null,
+   "platform": "",
+   "price": "12.8",
+   "note": "24.0 重置版 补货（亮膜）"
+  },
+  {
+   "key": "dfa240e05a3425707",
+   "shop": "咔咔呜",
+   "name": "森林小屋",
+   "start": 1796899200000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "24.0 补货（和春日野餐两张一起卖 17.8）"
+  },
+  {
+   "key": "d3eaadfe8e4d85a13",
+   "shop": "咔咔呜",
+   "name": "春日野餐",
+   "start": 1796899200000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "24.0 补货（和森林小屋两张一起卖 17.8）"
   }
  ],
  "dropsBySeries": [
