@@ -1,7 +1,7 @@
 {
- "builtAt": 1796835622749,
- "name": "ptf",
- "title": "ptf · 词条更新：最近加了 咕鸪鸡 寻溪坞、咕鸪鸡 森林披萨屋、咕鸪鸡 大厨忙忙忙 等",
+ "builtAt": 1796877809097,
+ "name": "ptg",
+ "title": "ptg · 词条更新：最近加了 咕鸪鸡 寻溪坞、咕鸪鸡 森林披萨屋、咕鸪鸡 大厨忙忙忙 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -24641,6 +24641,29 @@
    "data": {
     "films": "特油亮膜"
    }
+  },
+  {
+   "shop": "三脚喵",
+   "name": "赶早高峰",
+   "data": {
+    "films": "特油亮膜、哑膜",
+    "desc": "刀模模切"
+   }
+  },
+  {
+   "shop": "三脚喵",
+   "name": "泊渔码头",
+   "data": {
+    "films": "特油亮膜、哑膜",
+    "desc": "刀模模切"
+   }
+  },
+  {
+   "shop": "星落之地",
+   "name": "从前·怀旧小卖部",
+   "data": {
+    "films": "特油亮膜"
+   }
   }
  ],
  "shopRename": {
@@ -33123,6 +33146,16 @@
    "platform": "抖音",
    "price": "12.8",
    "note": "新年篇 上新"
+  },
+  {
+   "key": "de34da8d17e7d2f09",
+   "shop": "鱼有猫",
+   "name": "火爆披萨",
+   "start": 1796896800000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "补货（约 18:00，无预约链接，到仓即补）"
   }
  ],
  "dropsBySeries": [
@@ -33422,6 +33455,50 @@
    "platform": "",
    "price": "",
    "note": "18 期 上新"
+  },
+  {
+   "tool": false,
+   "key": "sfa98cc25a90566b9",
+   "shop": "咔咔呜",
+   "series": "24.0",
+   "start": 1796899200000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "24.0 重置版 补货"
+  },
+  {
+   "tool": false,
+   "key": "s655cd8f11c065960",
+   "shop": "咔咔呜",
+   "series": "29.0",
+   "start": 1796899200000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "29.0 重置版 补货"
+  },
+  {
+   "tool": false,
+   "key": "s1e130fe16f34f058",
+   "shop": "三脚喵",
+   "series": "30.0",
+   "start": 1796900400000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "30.0「辛苦啦」系列 补货"
+  },
+  {
+   "tool": false,
+   "key": "s4765396c3cfd2076",
+   "shop": "星落之地",
+   "series": "19.0",
+   "start": 1796902200000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "19.0「从前·家」系列 补货"
   }
  ],
  "shopStrip": "文创",
