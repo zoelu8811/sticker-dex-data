@@ -1,7 +1,7 @@
 {
- "builtAt": 1796964190141,
- "name": "pts",
- "title": "pts · 词条更新：最近加了 又木 汤丸酱·布丁船、艺蓝 好梦小羊、艺蓝 烘焙小羊 等",
+ "builtAt": 1796964251007,
+ "name": "ptt",
+ "title": "ptt · 词条更新：最近加了 艺蓝 好梦小羊、艺蓝 烘焙小羊、艺蓝 布丁小羊 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,26 +1103,6 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
-  },
-  {
-   "_id": "xhs-49cb4fbd11",
-   "name": "汤丸酱·布丁船",
-   "shop": "又木",
-   "series": "",
-   "films": "",
-   "desc": "直镊、金羽、海豚，渐变底漆、细闪、浮雕",
-   "official": false,
-   "type": "工具",
-   "set": "",
-   "theme": "",
-   "price": "",
-   "size": "",
-   "sheets": "",
-   "fit": "",
-   "craft": "",
-   "pieces": "",
-   "artist": "",
-   "src": "小红书 又木文创「汤丸酱·布丁船」商品页截图（用户 12-11 发；同一款分直镊 / 金羽 / 海豚，用户说算一个）"
   },
   {
    "_id": "xhs-1e09721117",
@@ -24101,7 +24081,8 @@
   "xhs-176f7d7ff5",
   "xhs-2252fdced9",
   "xhs-6ee15d8be2",
-  "xhs-09270f332b"
+  "xhs-09270f332b",
+  "xhs-49cb4fbd11"
  ],
  "fill": [
   {
@@ -33855,16 +33836,6 @@
    "platform": "",
    "price": "",
    "note": "1.0 首发"
-  },
-  {
-   "key": "d0b90ecf94f1edd90",
-   "shop": "又木",
-   "name": "汤丸酱·布丁船",
-   "start": 1797246000000,
-   "end": null,
-   "platform": "",
-   "price": "",
-   "note": "镊子"
   }
  ],
  "dropsBySeries": [
