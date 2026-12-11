@@ -1,7 +1,7 @@
 {
- "builtAt": 1796963431033,
- "name": "ptn",
- "title": "ptn · 词条更新：最近加了 谷予 部落星客、谷予 海滨小镇、JOYTOBOX 莎莫的一天 等",
+ "builtAt": 1796963545846,
+ "name": "pto",
+ "title": "pto · 词条更新：最近加了 苒桢 湮灭时间之海、谷予 部落星客、谷予 海滨小镇 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,26 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-24eedcd10d",
+   "name": "湮灭时间之海",
+   "shop": "苒桢",
+   "series": "1.0",
+   "films": "亮膜",
+   "desc": "CNC精刀，全定位",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "22.9",
+   "size": "",
+   "sheets": "PET×5",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "小红书 苒桢文创工作室 商品页截图（用户 12-11 发）"
   },
   {
    "_id": "xhs-536b37c63c",
@@ -33711,6 +33731,16 @@
    "platform": "",
    "price": "",
    "note": "6.0 补货"
+  },
+  {
+   "key": "d7ba5ff3ee911482f",
+   "shop": "苒桢",
+   "name": "湮灭时间之海",
+   "start": 1797591600000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "1.0 首发"
   }
  ],
  "dropsBySeries": [
