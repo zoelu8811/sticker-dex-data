@@ -1,7 +1,7 @@
 {
- "builtAt": 1796967374600,
- "name": "ptv",
- "title": "ptv · 词条更新：最近加了 半枝桔 夏天的画、半枝桔 你好，曼谷、半枝桔 美国旧城区的日常 等",
+ "builtAt": 1796967488760,
+ "name": "ptw",
+ "title": "ptw · 词条更新：最近加了 本爪爪 魔女的橱窗、半枝桔 夏天的画、半枝桔 你好，曼谷 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,26 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-5d53b24522",
+   "name": "魔女的橱窗",
+   "shop": "本爪爪",
+   "series": "1.0",
+   "films": "",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "11.8",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "淘宝 本爪爪 商品页截图（用户 12-11 发）"
   },
   {
    "_id": "xhs-c536bbb8f6",
