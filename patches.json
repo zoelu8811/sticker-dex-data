@@ -1,7 +1,7 @@
 {
- "builtAt": 1797005485709,
- "name": "puf",
- "title": "puf · 词条更新：最近加了 嘉画壹格 春日蜜语、嘉画壹格 丛林岛、嘉画壹格 钓鱼日记 等",
+ "builtAt": 1797005867170,
+ "name": "pug",
+ "title": "pug · 词条更新：最近加了 嗷呜星球 烟渡江南、嘉画壹格 春日蜜语、嘉画壹格 丛林岛 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,26 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-743bf2e098",
+   "name": "烟渡江南",
+   "shop": "嗷呜星球",
+   "series": "1.0",
+   "films": "贝壳光",
+   "desc": "颜色分区，序号标记，95%定位",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "雏兮",
+   "src": "小红书 嗷呜星球 Aowu 图透（用户 12-12 发；星球来信 No.001）"
   },
   {
    "_id": "xhs-f510faf2db",
