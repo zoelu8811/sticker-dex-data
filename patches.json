@@ -1,7 +1,7 @@
 {
- "builtAt": 1796971707079,
- "name": "puc",
- "title": "puc · 词条更新：最近加了 潮起山海 圣托里尼岛、橙枫计划 魔法小镇、沐里 悬浮之城 等",
+ "builtAt": 1796972020113,
+ "name": "pud",
+ "title": "pud · 词条更新：最近加了 次元裂缝 雨林方舟、次元裂缝 歪脖子树镇的午后、潮起山海 圣托里尼岛 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,46 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-66f51328c2",
+   "name": "雨林方舟",
+   "shop": "次元裂缝",
+   "series": "1.0",
+   "films": "特油亮膜",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "11.8",
+   "size": "",
+   "sheets": "PET×3",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 次元裂缝杂货铺 商品页截图（用户 12-11 发；PET特油贴纸）"
+  },
+  {
+   "_id": "xhs-94b3c95fdb",
+   "name": "歪脖子树镇的午后",
+   "shop": "次元裂缝",
+   "series": "2.0",
+   "films": "",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "9.8",
+   "size": "",
+   "sheets": "贴纸×2",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 次元裂缝杂货铺 商品页截图（用户 12-11 发）"
   },
   {
    "_id": "xhs-86a953f506",
