@@ -1,7 +1,7 @@
 {
- "builtAt": 1796969471029,
- "name": "pty",
- "title": "pty · 词条更新：最近加了 沐里 悬浮之城、沐里 岁末奇遇、沐里 繁花食光 等",
+ "builtAt": 1796969529612,
+ "name": "ptz",
+ "title": "ptz · 词条更新：最近加了 沐里 悬浮之城、沐里 岁末奇遇、沐里 繁花食光 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1129,8 +1129,8 @@
    "name": "岁末奇遇",
    "shop": "沐里",
    "series": "1.0",
-   "films": "肤感膜",
-   "desc": "双面场景卡，9大分区",
+   "films": "特油亮膜",
+   "desc": "双面场景卡（肤感膜），9大分区",
    "official": false,
    "type": "",
    "set": "",
@@ -1149,7 +1149,7 @@
    "name": "繁花食光",
    "shop": "沐里",
    "series": "1.0",
-   "films": "",
+   "films": "特油亮膜",
    "desc": "5大分区",
    "official": false,
    "type": "",
@@ -1169,7 +1169,7 @@
    "name": "秋日童话",
    "shop": "沐里",
    "series": "1.0",
-   "films": "",
+   "films": "特油亮膜",
    "desc": "4大分区",
    "official": false,
    "type": "",
@@ -33671,6 +33671,26 @@
    },
    "expect": {
     "films": "亮膜"
+   }
+  },
+  {
+   "shop": "沐里",
+   "name": "岁末奇遇",
+   "data": {
+    "films": "特油亮膜"
+   },
+   "expect": {
+    "films": "肤感膜"
+   }
+  },
+  {
+   "shop": "沐里",
+   "name": "岁末奇遇",
+   "data": {
+    "desc": "双面场景卡（肤感膜），9大分区"
+   },
+   "expect": {
+    "desc": "双面场景卡，9大分区"
    }
   }
  ],
