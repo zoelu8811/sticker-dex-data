@@ -1,7 +1,7 @@
 {
- "builtAt": 1796969665130,
- "name": "pua",
- "title": "pua · 词条更新：最近加了 沐里 悬浮之城、沐里 岁末奇遇、沐里 繁花食光 等",
+ "builtAt": 1796971670112,
+ "name": "pub",
+ "title": "pub · 词条更新：最近加了 橙枫计划 魔法小镇、沐里 悬浮之城、沐里 岁末奇遇 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,26 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-90bcc86a36",
+   "name": "魔法小镇",
+   "shop": "橙枫计划",
+   "series": "1.0",
+   "films": "亮膜",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "13.8",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "橙枫 1.0 图（用户 12-11 发，价格用户给）"
   },
   {
    "_id": "xhs-c9dfcaba41",
