@@ -1,7 +1,7 @@
 {
- "builtAt": 1796917211315,
- "name": "ptm",
- "title": "ptm · 词条更新：最近加了 JOYTOBOX 莎莫的一天、JOYTOBOX 养猫人、JOYTOBOX CORNERCAFE 等",
+ "builtAt": 1796963431033,
+ "name": "ptn",
+ "title": "ptn · 词条更新：最近加了 谷予 部落星客、谷予 海滨小镇、JOYTOBOX 莎莫的一天 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,46 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-536b37c63c",
+   "name": "部落星客",
+   "shop": "谷予",
+   "series": "1.0",
+   "films": "",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "12.7",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "小红书 谷予 商品页截图（用户 12-11 发）（限时85折 10.8，原价按 10.8÷0.85 算）"
+  },
+  {
+   "_id": "xhs-f50291bbe9",
+   "name": "海滨小镇",
+   "shop": "谷予",
+   "series": "1.0",
+   "films": "",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "12.7",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "小红书 谷予 商品页截图（用户 12-11 发）（限时85折 10.8，原价按 10.8÷0.85 算）"
   },
   {
    "_id": "xhs-5af48ef056",
@@ -34003,6 +34043,17 @@
    "platform": "",
    "price": "",
    "note": "7.0 补货"
+  },
+  {
+   "tool": false,
+   "key": "s8f2548d93f4c4270",
+   "shop": "谷予",
+   "series": "1.0",
+   "start": 1796983200000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "1.0 首发"
   }
  ],
  "shopStrip": "文创",
