@@ -1,7 +1,7 @@
 {
- "builtAt": 1796971670112,
- "name": "pub",
- "title": "pub · 词条更新：最近加了 橙枫计划 魔法小镇、沐里 悬浮之城、沐里 岁末奇遇 等",
+ "builtAt": 1796971707079,
+ "name": "puc",
+ "title": "puc · 词条更新：最近加了 潮起山海 圣托里尼岛、橙枫计划 魔法小镇、沐里 悬浮之城 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,26 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-86a953f506",
+   "name": "圣托里尼岛",
+   "shop": "潮起山海",
+   "series": "1.0",
+   "films": "特油亮膜",
+   "desc": "激光模切",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "14.8",
+   "size": "307×220mm",
+   "sheets": "PET×3",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "淘宝 潮起山海 商品页截图（用户 12-11 发，标 1.0；原文「特亮油膜」）"
   },
   {
    "_id": "xhs-90bcc86a36",
