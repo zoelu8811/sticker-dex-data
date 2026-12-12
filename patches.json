@@ -1,7 +1,7 @@
 {
- "builtAt": 1797054679911,
- "name": "pun",
- "title": "pun · 词条更新：最近加了 菠萝碎碎念 勇者世界之征、菠萝碎碎念 春樱町、花海 长街 等",
+ "builtAt": 1797054831481,
+ "name": "puo",
+ "title": "puo · 词条更新：最近加了 菠萝碎碎念 勇者世界之征、菠萝碎碎念 春樱町、花海 长街 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -35040,14 +35040,14 @@
   },
   {
    "tool": true,
-   "key": "sa426844d46363219",
-   "shop": "开心女孩",
+   "key": "s819ce1be123ac55b",
+   "shop": "Happy girl",
    "series": "2.0",
    "start": 1797422400000,
    "end": null,
    "platform": "",
    "price": "",
-   "note": "镊子 2.0"
+   "note": "镊子 2.0（清单写「开心女孩」）"
   },
   {
    "tool": false,
