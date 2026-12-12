@@ -1,7 +1,7 @@
 {
- "builtAt": 1797054831481,
- "name": "puo",
- "title": "puo · 词条更新：最近加了 菠萝碎碎念 勇者世界之征、菠萝碎碎念 春樱町、花海 长街 等",
+ "builtAt": 1797055221360,
+ "name": "pup",
+ "title": "pup · 词条更新：最近加了 蒸屿 Bunnies Cake、菠萝碎碎念 勇者世界之征、菠萝碎碎念 春樱町 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,26 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-02689020d6",
+   "name": "Bunnies Cake",
+   "shop": "蒸屿",
+   "series": "1.0",
+   "films": "",
+   "desc": "蓝、黄、粉三色，热处理，浮雕",
+   "official": false,
+   "type": "工具",
+   "set": "",
+   "theme": "",
+   "price": "22.8",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "咘哩Bulibuli",
+   "src": "抖音 蒸屿文创的店 商品页 + 小红书笔记（用户 12-12 发）"
   },
   {
    "_id": "xhs-b58c3b71eb",
