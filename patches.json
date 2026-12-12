@@ -1,7 +1,7 @@
 {
- "builtAt": 1797047479845,
- "name": "puj",
- "title": "puj · 词条更新：最近加了 团子造物社 玫瑰果酱坊、芋泥耶耶耶 暖冬圣诞晚会、芋泥耶耶耶 夏日农场 等",
+ "builtAt": 1797048276132,
+ "name": "puk",
+ "title": "puk · 词条更新：最近加了 太阳猫 捉迷藏、太阳猫 旧阁楼、鲸元 绿植小屋 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,106 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-8a7dd77de2",
+   "name": "捉迷藏",
+   "shop": "太阳猫",
+   "series": "1.0",
+   "films": "肤感膜",
+   "desc": "刀模",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "上新清单（用户 12-12 发）"
+  },
+  {
+   "_id": "xhs-7281942eaa",
+   "name": "旧阁楼",
+   "shop": "太阳猫",
+   "series": "1.0",
+   "films": "肤感膜",
+   "desc": "刀模",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "上新清单（用户 12-12 发）"
+  },
+  {
+   "_id": "xhs-cfcbfa62bb",
+   "name": "绿植小屋",
+   "shop": "鲸元",
+   "series": "3.0",
+   "films": "高透亮膜",
+   "desc": "刀模",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "8.6",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "上新清单（用户 12-12 发）"
+  },
+  {
+   "_id": "xhs-c98d53e5df",
+   "name": "水果小镇",
+   "shop": "鲸元",
+   "series": "3.0",
+   "films": "高透亮膜",
+   "desc": "刀模",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "8.6",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "上新清单（用户 12-12 发）"
+  },
+  {
+   "_id": "xhs-a0fa375728",
+   "name": "糖霜圣诞小镇",
+   "shop": "鲸元",
+   "series": "3.0",
+   "films": "高透亮膜",
+   "desc": "刀模",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "8.6",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "上新清单（用户 12-12 发）"
   },
   {
    "_id": "xhs-b3ed9d6ad8",
@@ -25940,6 +26040,15 @@
    "data": {
     "size": "295×200"
    }
+  },
+  {
+   "shop": "狗时运",
+   "name": "秋收好运柿",
+   "data": {
+    "price": "9.9",
+    "films": "肤感膜",
+    "desc": "全定位，数字编号"
+   }
   }
  ],
  "shopRename": {
@@ -34472,6 +34581,26 @@
    "platform": "",
    "price": "",
    "note": "镊子"
+  },
+  {
+   "key": "dae771b53735fe6fa",
+   "shop": "狗时运",
+   "name": "秋收好运柿",
+   "start": 1797075000000,
+   "end": null,
+   "platform": "",
+   "price": "9.9",
+   "note": "1.0 新商家首发"
+  },
+  {
+   "key": "de145ff651f838a2d",
+   "shop": "咔米酱",
+   "name": "秋日小狗",
+   "start": 1797333300000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "镊子 2.0 秋日小狗限定"
   }
  ],
  "dropsBySeries": [
@@ -34727,6 +34856,259 @@
    "platform": "",
    "price": "",
    "note": "水彩童话簿 1.0 补货"
+  },
+  {
+   "tool": false,
+   "key": "s2205dd02ff79daee",
+   "shop": "鲸元",
+   "series": "3.0",
+   "start": 1797069600000,
+   "end": null,
+   "platform": "",
+   "price": "8.6",
+   "note": "3.0 上新"
+  },
+  {
+   "tool": false,
+   "key": "sdd1a907de8227cc2",
+   "shop": "太阳猫",
+   "series": "1.0",
+   "start": 1797076800000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "1.0 微恐系列 上新 / 补货"
+  },
+  {
+   "tool": false,
+   "key": "s0d888fe484906452",
+   "shop": "三脚喵",
+   "series": "24.0",
+   "start": 1797073200000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "24.0 焕系列 补货（特油亮膜 / 特油哑膜，12.8–18.8）"
+  },
+  {
+   "tool": false,
+   "key": "sfc1918475cbfd58d",
+   "shop": "口袋山丘",
+   "series": "24.0",
+   "start": 1797246900000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "24.0 补货"
+  },
+  {
+   "tool": false,
+   "key": "s1c2b0a524192522e",
+   "shop": "口袋山丘",
+   "series": "25.0",
+   "start": 1797246900000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "25.0 上新"
+  },
+  {
+   "tool": false,
+   "key": "sdefdb753ae2cd313",
+   "shop": "口袋山丘",
+   "series": "26.0",
+   "start": 1797246900000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "26.0 上新"
+  },
+  {
+   "tool": false,
+   "key": "se451b30b5d038781",
+   "shop": "碎纸片",
+   "series": "1.0",
+   "start": 1797247200000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "1.0 上新（之前登的是 12-13 19:00）"
+  },
+  {
+   "tool": false,
+   "key": "s1cdedd9be315d644",
+   "shop": "小景浮生",
+   "series": "3.0",
+   "start": 1797249600000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "3.0 开售"
+  },
+  {
+   "tool": false,
+   "key": "s28eac3723b047b36",
+   "shop": "朝釉",
+   "series": "15.0",
+   "start": 1797332400000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "特油 15.0 上新"
+  },
+  {
+   "tool": false,
+   "key": "s45e07dab16f66e07",
+   "shop": "洛可造景",
+   "series": "3.0",
+   "start": 1797337080000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "3.0 开售"
+  },
+  {
+   "tool": false,
+   "key": "sb2cb4c2c0b95ced1",
+   "shop": "小狗手造",
+   "series": "1.0",
+   "start": 1797418800000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "1.0 上新"
+  },
+  {
+   "tool": false,
+   "key": "se1d425fa4014c90e",
+   "shop": "纸上微光",
+   "series": "2.0",
+   "start": 1797422400000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "2.0 上新（之前登的是 12-13 19:00）"
+  },
+  {
+   "tool": true,
+   "key": "sa426844d46363219",
+   "shop": "开心女孩",
+   "series": "2.0",
+   "start": 1797422400000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "镊子 2.0"
+  },
+  {
+   "tool": false,
+   "key": "s7fa7b9d61e71c466",
+   "shop": "花海",
+   "series": "2.0",
+   "start": 1797593280000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "2.0 上新"
+  },
+  {
+   "tool": true,
+   "key": "sf5571a914e16a8cb",
+   "shop": "蒸屿",
+   "series": "1.0",
+   "start": 1797597300000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "镊子 1.0"
+  },
+  {
+   "tool": false,
+   "key": "sd9fb03226825f9b1",
+   "shop": "纸间鹿",
+   "series": "3.0",
+   "start": 1797678300000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "3.0 上新"
+  },
+  {
+   "tool": false,
+   "key": "s1878f0afd712585f",
+   "shop": "粉星岛",
+   "series": "4.0",
+   "start": 1797764400000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "4.0 上新"
+  },
+  {
+   "tool": false,
+   "key": "s1a74af723a735778",
+   "shop": "满庄",
+   "series": "1.0",
+   "start": 1797768000000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "1.0 上新"
+  },
+  {
+   "tool": false,
+   "key": "s3f9fe003689c408d",
+   "shop": "山海邮局",
+   "series": "1.0",
+   "start": 1797762600000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "1.0 上新"
+  },
+  {
+   "tool": false,
+   "key": "sd89e0fc901615825",
+   "shop": "小船谣",
+   "series": "3.0",
+   "start": 1798025220000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "3.0 上新"
+  },
+  {
+   "tool": false,
+   "key": "s4d77311e216299cf",
+   "shop": "艾兜",
+   "series": "8.0",
+   "start": 1798025400000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "8.0 上新"
+  },
+  {
+   "tool": false,
+   "key": "sd41a8549db4b0d2e",
+   "shop": "菠萝碎碎念",
+   "series": "11.0",
+   "start": 1798095600000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "11.0 上新（果冻特油厚亮膜）"
+  },
+  {
+   "tool": false,
+   "key": "sd2b973b0e9d8879c",
+   "shop": "莓道理",
+   "series": "1.0",
+   "start": 1798455600000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "1.0 上新"
   }
  ],
  "shopStrip": "文创",
