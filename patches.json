@@ -1,7 +1,7 @@
 {
- "builtAt": 1797047422614,
- "name": "pui",
- "title": "pui · 词条更新：最近加了 芋泥耶耶耶 暖冬圣诞晚会、芋泥耶耶耶 夏日农场、芋泥耶耶耶 复古蛋糕烘焙店 等",
+ "builtAt": 1797047479845,
+ "name": "puj",
+ "title": "puj · 词条更新：最近加了 团子造物社 玫瑰果酱坊、芋泥耶耶耶 暖冬圣诞晚会、芋泥耶耶耶 夏日农场 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,26 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-b3ed9d6ad8",
+   "name": "玫瑰果酱坊",
+   "shop": "团子造物社",
+   "series": "2.0",
+   "films": "",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "小红书 团子造物社 2.0 图透（用户 12-12 发）"
   },
   {
    "_id": "xhs-f203d9bd1e",
