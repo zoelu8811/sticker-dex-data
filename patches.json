@@ -1,7 +1,7 @@
 {
- "builtAt": 1797048276132,
- "name": "puk",
- "title": "puk · 词条更新：最近加了 太阳猫 捉迷藏、太阳猫 旧阁楼、鲸元 绿植小屋 等",
+ "builtAt": 1797049025281,
+ "name": "pul",
+ "title": "pul · 词条更新：最近加了 太阳猫 捉迷藏、太阳猫 旧阁楼、鲸元 绿植小屋 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -34977,17 +34977,6 @@
    "platform": "",
    "price": "",
    "note": "1.0 上新"
-  },
-  {
-   "tool": false,
-   "key": "se1d425fa4014c90e",
-   "shop": "纸上微光",
-   "series": "2.0",
-   "start": 1797422400000,
-   "end": null,
-   "platform": "",
-   "price": "",
-   "note": "2.0 上新（之前登的是 12-13 19:00）"
   },
   {
    "tool": true,
