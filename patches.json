@@ -1,7 +1,7 @@
 {
- "builtAt": 1797054567487,
- "name": "pum",
- "title": "pum · 词条更新：最近加了 花海 长街、太阳猫 捉迷藏、太阳猫 旧阁楼 等",
+ "builtAt": 1797054679911,
+ "name": "pun",
+ "title": "pun · 词条更新：最近加了 菠萝碎碎念 勇者世界之征、菠萝碎碎念 春樱町、花海 长街 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,46 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-b58c3b71eb",
+   "name": "勇者世界之征",
+   "shop": "菠萝碎碎念",
+   "series": "11.0",
+   "films": "特油亮膜",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "19.8",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 商品页（用户 12-12 发）"
+  },
+  {
+   "_id": "xhs-710a5df57c",
+   "name": "春樱町",
+   "shop": "菠萝碎碎念",
+   "series": "11.0",
+   "films": "特油亮膜",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "22.8",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 商品页（用户 12-12 发）"
   },
   {
    "_id": "xhs-cdb185fb68",
