@@ -1,7 +1,7 @@
 {
- "builtAt": 1797150922217,
- "name": "puz",
- "title": "puz · 词条更新：最近加了 夯夯 幻栖集、夯夯 海底世界、知了 猫的部屋 等",
+ "builtAt": 1797151690083,
+ "name": "pva",
+ "title": "pva · 词条更新：最近加了 白日梦 天使恶魔兔、夯夯 幻栖集、夯夯 海底世界 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,26 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-be6f5469bb",
+   "name": "天使恶魔兔",
+   "shop": "白日梦",
+   "series": "3.0",
+   "films": "",
+   "desc": "黑、白两款，鎏金+细闪 / 局部滴胶+细闪",
+   "official": false,
+   "type": "工具",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "小红书 白日梦文创 图透（用户 12-13 发）"
   },
   {
    "_id": "xhs-a0ecfd5ba9",
