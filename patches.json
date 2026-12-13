@@ -1,7 +1,7 @@
 {
- "builtAt": 1797144893744,
- "name": "puy",
- "title": "puy · 词条更新：最近加了 知了 猫的部屋、知了 解忧杂货铺、知了 空中绿洲 等",
+ "builtAt": 1797150922217,
+ "name": "puz",
+ "title": "puz · 词条更新：最近加了 夯夯 幻栖集、夯夯 海底世界、知了 猫的部屋 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,46 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-a0ecfd5ba9",
+   "name": "幻栖集",
+   "shop": "夯夯",
+   "series": "1.0",
+   "films": "特油亮膜",
+   "desc": "精刀模切，全图定位，贴纸数字编号",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "326×216mm",
+   "sheets": "PET×4",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 夯夯文创 店铺页（用户 12-13 发）"
+  },
+  {
+   "_id": "xhs-3e081929da",
+   "name": "海底世界",
+   "shop": "夯夯",
+   "series": "1.0",
+   "films": "高透亮膜、贝壳光",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "300×216mm",
+   "sheets": "PET×4",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 夯夯文创 店铺页（用户 12-13 发）"
   },
   {
    "_id": "xhs-94918537d3",
@@ -35505,6 +35545,17 @@
    "end": null,
    "platform": "抖音",
    "price": "20.9",
+   "note": "1.0 首发"
+  },
+  {
+   "tool": false,
+   "key": "sc1a3ee9e785c19f8",
+   "shop": "夯夯",
+   "series": "1.0",
+   "start": 1797937200000,
+   "end": null,
+   "platform": "抖音",
+   "price": "",
    "note": "1.0 首发"
   }
  ],
