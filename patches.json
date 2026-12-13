@@ -1,7 +1,7 @@
 {
- "builtAt": 1797144466971,
- "name": "puu",
- "title": "puu · 词条更新：最近加了 桃夭 五彩圣歌、桃夭 桃花楼、爱丽丝 初入小人国 等",
+ "builtAt": 1797144541618,
+ "name": "puv",
+ "title": "puv · 词条更新：最近加了 星野 圣诞特辑、星野 古希腊神话、桃夭 五彩圣歌 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,46 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-08b5497f3c",
+   "name": "圣诞特辑",
+   "shop": "星野",
+   "series": "",
+   "films": "",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 星野文创 商品页（用户 12-13 发）"
+  },
+  {
+   "_id": "xhs-6c094acbdb",
+   "name": "古希腊神话",
+   "shop": "星野",
+   "series": "1.0",
+   "films": "",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 星野文创 商品页（用户 12-13 发）"
   },
   {
    "_id": "xhs-a2a69e07fe",
@@ -34833,6 +34873,26 @@
    "platform": "抖音",
    "price": "",
    "note": "20.0 格列芙游记 开售"
+  },
+  {
+   "key": "d7084cc58d2cea00a",
+   "shop": "星野",
+   "name": "古希腊神话",
+   "start": 1797768000000,
+   "end": null,
+   "platform": "抖音",
+   "price": "",
+   "note": "1.0 首发"
+  },
+  {
+   "key": "d50c602298d265a03",
+   "shop": "星野",
+   "name": "圣诞特辑",
+   "start": 1797768000000,
+   "end": null,
+   "platform": "抖音",
+   "price": "",
+   "note": "首发"
   }
  ],
  "dropsBySeries": [
