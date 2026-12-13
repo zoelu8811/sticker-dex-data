@@ -1,7 +1,7 @@
 {
- "builtAt": 1797143872286,
- "name": "put",
- "title": "put · 词条更新：最近加了 爱丽丝 初入小人国、毛球喵喵 拾珍小铺、毛球喵喵 瑰城绮巷 等",
+ "builtAt": 1797144466971,
+ "name": "puu",
+ "title": "puu · 词条更新：最近加了 桃夭 五彩圣歌、桃夭 桃花楼、爱丽丝 初入小人国 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,46 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-a2a69e07fe",
+   "name": "五彩圣歌",
+   "shop": "桃夭",
+   "series": "1.0",
+   "films": "",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "20.9",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 商品页（用户 12-13 发）"
+  },
+  {
+   "_id": "xhs-ed81b9771e",
+   "name": "桃花楼",
+   "shop": "桃夭",
+   "series": "1.0",
+   "films": "",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "20.9",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 商品页（用户 12-13 发）"
   },
   {
    "_id": "xhs-6ecf40fd9b",
@@ -35235,6 +35275,17 @@
    "platform": "",
    "price": "13.9 / 10.9",
    "note": "1.0 猫咪闲院、圣诞暖屋 开售"
+  },
+  {
+   "tool": false,
+   "key": "s21c89b9dd7521298",
+   "shop": "桃夭",
+   "series": "1.0",
+   "start": 1797505200000,
+   "end": null,
+   "platform": "抖音",
+   "price": "20.9",
+   "note": "1.0 首发"
   }
  ],
  "shopStrip": "文创",
