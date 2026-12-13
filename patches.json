@@ -1,7 +1,7 @@
 {
- "builtAt": 1797156485479,
- "name": "pvk",
- "title": "pvk · 词条更新：最近加了 方盒工坊 扁猫杭州游、方盒工坊 扁猫上海游、方盒工坊 医疗车厢 等",
+ "builtAt": 1797156522181,
+ "name": "pvl",
+ "title": "pvl · 词条更新：最近加了 方盒工坊 粉黛梦语、方盒工坊 浮岛果园、方盒工坊 扁猫杭州游 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,46 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-c25c50454e",
+   "name": "粉黛梦语",
+   "shop": "方盒工坊",
+   "series": "5.0",
+   "films": "",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "商品详情图（用户 12-13 发）"
+  },
+  {
+   "_id": "xhs-0b6d09adb7",
+   "name": "浮岛果园",
+   "shop": "方盒工坊",
+   "series": "5.0",
+   "films": "",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "商品详情图（用户 12-13 发）"
   },
   {
    "_id": "xhs-f181fe957c",
