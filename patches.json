@@ -1,7 +1,7 @@
 {
- "builtAt": 1797144842508,
- "name": "puw",
- "title": "puw · 词条更新：最近加了 知了 猫的部屋、知了 解忧杂货铺、知了 空中绿洲 等",
+ "builtAt": 1797144866732,
+ "name": "pux",
+ "title": "pux · 词条更新：最近加了 知了 猫的部屋、知了 解忧杂货铺、知了 空中绿洲 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1268,7 +1268,7 @@
    "_id": "xhs-08b5497f3c",
    "name": "圣诞特辑",
    "shop": "星野",
-   "series": "",
+   "series": "1.0",
    "films": "",
    "desc": "",
    "official": false,
