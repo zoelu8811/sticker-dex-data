@@ -1,7 +1,7 @@
 {
- "builtAt": 1797151717738,
- "name": "pvb",
- "title": "pvb · 词条更新：最近加了 白日梦 天使恶魔兔、夯夯 幻栖集、夯夯 海底世界 等",
+ "builtAt": 1797152242478,
+ "name": "pvc",
+ "title": "pvc · 词条更新：最近加了 可喜可爱Joyflora 海滨小市场、可喜可爱Joyflora 森林商店街、白日梦 天使恶魔兔 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,46 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-3249cf9fa1",
+   "name": "海滨小市场",
+   "shop": "可喜可爱Joyflora",
+   "series": "6.0",
+   "films": "",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "小红书 可喜可爱Joyflora 6.0 预告（用户 12-13 发）"
+  },
+  {
+   "_id": "xhs-799f3cf8e9",
+   "name": "森林商店街",
+   "shop": "可喜可爱Joyflora",
+   "series": "6.0",
+   "films": "",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "小红书 可喜可爱Joyflora 6.0 预告（用户 12-13 发）"
   },
   {
    "_id": "xhs-be6f5469bb",
