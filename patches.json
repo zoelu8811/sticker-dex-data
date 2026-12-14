@@ -1,7 +1,7 @@
 {
- "builtAt": 1797244265824,
- "name": "pvu",
- "title": "pvu · 词条更新：最近加了 YiYA 林间弦语、YiYA 盐渍日记、YiYA 紫烟汤梦 等",
+ "builtAt": 1797244297242,
+ "name": "pvv",
+ "title": "pvv · 词条更新：最近加了 YiYA 林间弦语、YiYA 盐渍日记、YiYA 紫烟汤梦 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1268,7 +1268,7 @@
    "_id": "xhs-825648eca3",
    "name": "河畔夜集",
    "shop": "YiYA",
-   "series": "",
+   "series": "4.0",
    "films": "特油亮膜",
    "desc": "",
    "official": false,
