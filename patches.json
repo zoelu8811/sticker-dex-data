@@ -1,7 +1,7 @@
 {
- "builtAt": 1797243664038,
- "name": "pvs",
- "title": "pvs · 词条更新：最近加了 YiYA 疯狂小镇、YiYA 线迹织梦、YiYA 皮相阁 等",
+ "builtAt": 1797244191942,
+ "name": "pvt",
+ "title": "pvt · 词条更新：最近加了 YiYA 小镇披萨屋、YiYA 阿野小院、YiYA 疯狂小镇 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,46 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-de01dc1ec6",
+   "name": "小镇披萨屋",
+   "shop": "YiYA",
+   "series": "1.0",
+   "films": "",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "180×210mm",
+   "sheets": "PET×2",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 商品详情图（用户 12-14 发）"
+  },
+  {
+   "_id": "xhs-e76bf9706e",
+   "name": "阿野小院",
+   "shop": "YiYA",
+   "series": "1.0",
+   "films": "",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "180×210mm",
+   "sheets": "PET×2",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 商品详情图（用户 12-14 发）"
   },
   {
    "_id": "xhs-64f3594257",
