@@ -1,7 +1,7 @@
 {
- "builtAt": 1797211998024,
- "name": "pvp",
- "title": "pvp · 词条更新：最近加了 口袋山丘 圣诞倒数、方盒工坊 冲浪小酒馆、方盒工坊 艺术展览馆 等",
+ "builtAt": 1797212076734,
+ "name": "pvq",
+ "title": "pvq · 词条更新：最近加了 口袋山丘 圣诞倒数、方盒工坊 冲浪小酒馆、方盒工坊 艺术展览馆 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -37116,6 +37116,50 @@
    "platform": "抖音",
    "price": "",
    "note": "1.0 首发"
+  },
+  {
+   "tool": false,
+   "key": "s1743821bca77bef6",
+   "shop": "语闲",
+   "series": "34.0",
+   "start": 1797816600000,
+   "end": null,
+   "platform": "抖音",
+   "price": "",
+   "note": "方寸秘境34.0 抖音上新"
+  },
+  {
+   "tool": false,
+   "key": "sa3f0b44bb9c32459",
+   "shop": "语闲",
+   "series": "35.0",
+   "start": 1797816600000,
+   "end": null,
+   "platform": "抖音",
+   "price": "",
+   "note": "方寸秘境35.0 抖音上新"
+  },
+  {
+   "tool": false,
+   "key": "sa9e29af417ab48eb",
+   "shop": "小狗手造",
+   "series": "1.0",
+   "start": 1797850800000,
+   "end": null,
+   "platform": "抖音",
+   "price": "12.8",
+   "note": "1.0 抖音上新"
+  },
+  {
+   "tool": false,
+   "key": "sbacafa8357e6e978",
+   "shop": "纸上微光",
+   "series": "2.0",
+   "start": 1797854400000,
+   "end": null,
+   "platform": "抖音",
+   "price": "",
+   "note": "2.0 抖音上新"
   }
  ],
  "shopStrip": "文创",
