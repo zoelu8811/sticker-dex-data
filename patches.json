@@ -1,7 +1,7 @@
 {
- "builtAt": 1797244297242,
- "name": "pvv",
- "title": "pvv · 词条更新：最近加了 YiYA 林间弦语、YiYA 盐渍日记、YiYA 紫烟汤梦 等",
+ "builtAt": 1797244344213,
+ "name": "pvw",
+ "title": "pvw · 词条更新：最近加了 YiYA 回到1989、YiYA 聆风居、YiYA 林间弦语 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,46 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-f44bd4ab81",
+   "name": "回到1989",
+   "shop": "YiYA",
+   "series": "mini",
+   "films": "特油亮膜",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "132×90mm",
+   "sheets": "PET×3",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 商品详情图（用户 12-14 发）"
+  },
+  {
+   "_id": "xhs-853bfd56c3",
+   "name": "聆风居",
+   "shop": "YiYA",
+   "series": "4.0",
+   "films": "特油亮膜",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "253×181mm",
+   "sheets": "PET×4",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 商品详情图（用户 12-14 发）"
   },
   {
    "_id": "xhs-424f33aa16",
