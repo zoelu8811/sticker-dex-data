@@ -1,7 +1,7 @@
 {
- "builtAt": 1797156600661,
- "name": "pvo",
- "title": "pvo · 词条更新：最近加了 方盒工坊 冲浪小酒馆、方盒工坊 艺术展览馆、方盒工坊 抛竿渔具铺 等",
+ "builtAt": 1797211998024,
+ "name": "pvp",
+ "title": "pvp · 词条更新：最近加了 口袋山丘 圣诞倒数、方盒工坊 冲浪小酒馆、方盒工坊 艺术展览馆 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,26 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-5a1931c9ce",
+   "name": "圣诞倒数",
+   "shop": "口袋山丘",
+   "series": "26.0",
+   "films": "",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 云逛街汇总（用户 12-14 发；26.0 只卖 allin 19.9，单张不卖）"
   },
   {
    "_id": "xhs-ac5d59b2c2",
@@ -6995,7 +7015,7 @@
    "type": "",
    "set": "",
    "theme": "",
-   "price": "",
+   "price": "7.8",
    "size": "250×180mm",
    "sheets": "贴纸×3",
    "fit": "",
@@ -7055,7 +7075,7 @@
    "type": "",
    "set": "",
    "theme": "",
-   "price": "",
+   "price": "7.8",
    "size": "250×180mm",
    "sheets": "贴纸×3",
    "fit": "",
@@ -7075,7 +7095,7 @@
    "type": "",
    "set": "",
    "theme": "",
-   "price": "",
+   "price": "4.6",
    "size": "125×173mm",
    "sheets": "贴纸×3",
    "fit": "",
@@ -9375,12 +9395,12 @@
    "type": "",
    "set": "",
    "theme": "",
-   "price": "",
-   "size": "",
+   "price": "16.8",
+   "size": "A3",
    "sheets": "",
    "fit": "",
    "craft": "",
-   "pieces": "",
+   "pieces": "800+",
    "artist": "",
    "src": "小红书 口袋山丘 25.0 图透（用户 12-02 发）"
   },
@@ -14429,7 +14449,7 @@
    "name": "苔藓汤屋",
    "shop": "小景浮生",
    "series": "3.0",
-   "films": "",
+   "films": "特油亮膜",
    "desc": "",
    "official": false,
    "type": "",
@@ -28093,6 +28113,117 @@
     "sheets": "贴纸×3",
     "desc": "精刀模切，保姆级定位"
    }
+  },
+  {
+   "shop": "InfeelMe英菲",
+   "name": "化妆室",
+   "data": {
+    "price": "4.6"
+   }
+  },
+  {
+   "shop": "InfeelMe英菲",
+   "name": "裂口女",
+   "data": {
+    "price": "7.8"
+   }
+  },
+  {
+   "shop": "InfeelMe英菲",
+   "name": "迷宫奇遇",
+   "data": {
+    "price": "7.8"
+   }
+  },
+  {
+   "shop": "口袋山丘",
+   "name": "疯狂赛车",
+   "data": {
+    "price": "12.6",
+    "size": "A4"
+   }
+  },
+  {
+   "shop": "碎纸片",
+   "name": "云朵上的甜品小镇",
+   "data": {
+    "price": "15.9",
+    "films": "特油亮膜"
+   }
+  },
+  {
+   "shop": "碎纸片",
+   "name": "莳光花屋",
+   "data": {
+    "price": "15.9",
+    "films": "特油亮膜"
+   }
+  },
+  {
+   "shop": "一笙一绘",
+   "name": "梵花之境",
+   "data": {
+    "films": "特油亮膜",
+    "size": "A4"
+   }
+  },
+  {
+   "shop": "朝釉",
+   "name": "树屋庄园",
+   "data": {
+    "films": "特油亮膜",
+    "sheets": "贴纸×3",
+    "pieces": "390+"
+   }
+  },
+  {
+   "shop": "朝釉",
+   "name": "空中花园",
+   "data": {
+    "films": "特油亮膜"
+   }
+  },
+  {
+   "shop": "朝釉",
+   "name": "今天玩过家家",
+   "data": {
+    "films": "特油亮膜"
+   }
+  },
+  {
+   "shop": "朝釉",
+   "name": "童心许愿驿站",
+   "data": {
+    "films": "特油亮膜"
+   }
+  },
+  {
+   "shop": "朝釉",
+   "name": "漫游乌托邦",
+   "data": {
+    "films": "特油亮膜"
+   }
+  },
+  {
+   "shop": "小狗手造",
+   "name": "春日花园",
+   "data": {
+    "price": "12.8"
+   }
+  },
+  {
+   "shop": "小狗手造",
+   "name": "巷陌拾光",
+   "data": {
+    "price": "12.8"
+   }
+  },
+  {
+   "shop": "小狗手造",
+   "name": "贪玩小狗",
+   "data": {
+    "price": "12.8"
+   }
   }
  ],
  "shopRename": {
@@ -36527,16 +36658,6 @@
    "note": "镊子"
   },
   {
-   "key": "dae771b53735fe6fa",
-   "shop": "狗时运",
-   "name": "秋收好运柿",
-   "start": 1797075000000,
-   "end": null,
-   "platform": "",
-   "price": "9.9",
-   "note": "1.0 新商家首发"
-  },
-  {
    "key": "de145ff651f838a2d",
    "shop": "咔米酱",
    "name": "秋日小狗",
@@ -36753,39 +36874,6 @@
    "platform": "",
    "price": "",
    "note": "镊子 3.0 首发"
-  },
-  {
-   "tool": false,
-   "key": "s6009e597835338ba",
-   "shop": "团子造物社",
-   "series": "1.0",
-   "start": 1797073200000,
-   "end": null,
-   "platform": "",
-   "price": "",
-   "note": "水彩童话簿 1.0 补货"
-  },
-  {
-   "tool": false,
-   "key": "sdd1a907de8227cc2",
-   "shop": "太阳猫",
-   "series": "1.0",
-   "start": 1797076800000,
-   "end": null,
-   "platform": "",
-   "price": "",
-   "note": "1.0 微恐系列 上新 / 补货"
-  },
-  {
-   "tool": false,
-   "key": "s0d888fe484906452",
-   "shop": "三脚喵",
-   "series": "24.0",
-   "start": 1797073200000,
-   "end": null,
-   "platform": "",
-   "price": "",
-   "note": "24.0 焕系列 补货（特油亮膜 / 特油哑膜，12.8–18.8）"
   },
   {
    "tool": false,
