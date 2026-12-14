@@ -1,7 +1,7 @@
 {
- "builtAt": 1797244344213,
- "name": "pvw",
- "title": "pvw · 词条更新：最近加了 YiYA 回到1989、YiYA 聆风居、YiYA 林间弦语 等",
+ "builtAt": 1797245250617,
+ "name": "pvx",
+ "title": "pvx · 词条更新：最近加了 遇见七月 公寓生活区、YiYA 回到1989、YiYA 聆风居 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,26 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-f075d0187f",
+   "name": "公寓生活区",
+   "shop": "遇见七月",
+   "series": "2.0",
+   "films": "高透亮膜",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "12.8",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 商品页（用户 12-14 发）"
   },
   {
    "_id": "xhs-f44bd4ab81",
@@ -28585,6 +28605,22 @@
    "data": {
     "price": "12.8"
    }
+  },
+  {
+   "shop": "遇见七月",
+   "name": "满满当当小厨房",
+   "data": {
+    "films": "高透亮膜",
+    "price": "10.8"
+   }
+  },
+  {
+   "shop": "遇见七月",
+   "name": "甜蜜时光",
+   "data": {
+    "films": "肤感膜",
+    "price": "10.8"
+   }
   }
  ],
  "shopRename": {
@@ -37532,6 +37568,17 @@
    "platform": "抖音",
    "price": "13.5",
    "note": "7.0 上新"
+  },
+  {
+   "tool": false,
+   "key": "sb378efd7420dbc59",
+   "shop": "遇见七月",
+   "series": "2.0",
+   "start": 1797336000000,
+   "end": null,
+   "platform": "抖音",
+   "price": "",
+   "note": "遇见 2.0（抖音商品页）"
   }
  ],
  "shopStrip": "文创",
