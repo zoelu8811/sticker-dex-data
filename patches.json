@@ -1,7 +1,7 @@
 {
- "builtAt": 1797327964725,
- "name": "pwe",
- "title": "pwe · 词条更新：最近加了 喵呜 骑士城堡、喵呜 私汤府邸、喵呜 天空之岛 等",
+ "builtAt": 1797328001046,
+ "name": "pwf",
+ "title": "pwf · 词条更新：最近加了 悠米 西瓜猫、悠米 水果猫、喵呜 骑士城堡 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,46 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-8491ee2cb8",
+   "name": "西瓜猫",
+   "shop": "悠米",
+   "series": "3.0",
+   "films": "",
+   "desc": "AB 面，轻浮雕光油",
+   "official": false,
+   "type": "工具",
+   "set": "",
+   "theme": "",
+   "price": "19.8",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 商品页（用户 12-15 发）"
+  },
+  {
+   "_id": "xhs-3273f27861",
+   "name": "水果猫",
+   "shop": "悠米",
+   "series": "3.0",
+   "films": "",
+   "desc": "AB 面，轻浮雕光油",
+   "official": false,
+   "type": "工具",
+   "set": "",
+   "theme": "",
+   "price": "19.8",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 商品页（用户 12-15 发）"
   },
   {
    "_id": "xhs-69364e3447",
@@ -38173,6 +38213,17 @@
    "platform": "抖音",
    "price": "",
    "note": "2.0 西幻城堡 开售"
+  },
+  {
+   "tool": true,
+   "key": "s6fe6ccafd00fe072",
+   "shop": "悠米",
+   "series": "3.0",
+   "start": 1797420600000,
+   "end": null,
+   "platform": "抖音",
+   "price": "19.8",
+   "note": "镊子 3.0 水果猫、西瓜猫"
   }
  ],
  "shopStrip": "文创",
