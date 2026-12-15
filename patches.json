@@ -1,7 +1,7 @@
 {
- "builtAt": 1797328001046,
- "name": "pwf",
- "title": "pwf · 词条更新：最近加了 悠米 西瓜猫、悠米 水果猫、喵呜 骑士城堡 等",
+ "builtAt": 1797338619438,
+ "name": "pwg",
+ "title": "pwg · 词条更新：最近加了 悠米 西瓜猫、悠米 水果猫、喵呜 骑士城堡 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -37501,6 +37501,116 @@
    "expect": {
     "desc": "双面场景卡（肤感膜），9大分区"
    }
+  },
+  {
+   "shop": "睡不着",
+   "name": "1号海豚",
+   "data": {
+    "name": "1号"
+   },
+   "expect": {
+    "name": "1号海豚",
+    "series": "6.0"
+   }
+  },
+  {
+   "shop": "睡不着",
+   "name": "2号海豚",
+   "data": {
+    "name": "2号"
+   },
+   "expect": {
+    "name": "2号海豚",
+    "series": "6.0"
+   }
+  },
+  {
+   "shop": "睡不着",
+   "name": "3号海豚",
+   "data": {
+    "name": "3号"
+   },
+   "expect": {
+    "name": "3号海豚",
+    "series": "6.0"
+   }
+  },
+  {
+   "shop": "睡不着",
+   "name": "4号海豚",
+   "data": {
+    "name": "4号"
+   },
+   "expect": {
+    "name": "4号海豚",
+    "series": "6.0"
+   }
+  },
+  {
+   "shop": "睡不着",
+   "name": "5号海豚",
+   "data": {
+    "name": "5号"
+   },
+   "expect": {
+    "name": "5号海豚",
+    "series": "6.0"
+   }
+  },
+  {
+   "shop": "睡不着",
+   "name": "6号金羽",
+   "data": {
+    "name": "6号"
+   },
+   "expect": {
+    "name": "6号金羽",
+    "series": "6.0"
+   }
+  },
+  {
+   "shop": "睡不着",
+   "name": "7号金羽",
+   "data": {
+    "name": "7号"
+   },
+   "expect": {
+    "name": "7号金羽",
+    "series": "6.0"
+   }
+  },
+  {
+   "shop": "睡不着",
+   "name": "8号金羽",
+   "data": {
+    "name": "8号"
+   },
+   "expect": {
+    "name": "8号金羽",
+    "series": "6.0"
+   }
+  },
+  {
+   "shop": "睡不着",
+   "name": "9号金羽",
+   "data": {
+    "name": "9号"
+   },
+   "expect": {
+    "name": "9号金羽",
+    "series": "6.0"
+   }
+  },
+  {
+   "shop": "睡不着",
+   "name": "10号金羽",
+   "data": {
+    "name": "10号"
+   },
+   "expect": {
+    "name": "10号金羽",
+    "series": "6.0"
+   }
   }
  ],
  "drops": [
@@ -37603,36 +37713,6 @@
    "platform": "",
    "price": "",
    "note": "1.0 首发"
-  },
-  {
-   "key": "ddb61d52d57043361",
-   "shop": "又木",
-   "name": "布丁船·粉色渐变",
-   "start": 1797246000000,
-   "end": null,
-   "platform": "",
-   "price": "",
-   "note": "镊子"
-  },
-  {
-   "key": "da7d0f66f9db55862",
-   "shop": "又木",
-   "name": "布丁船·绿色渐变",
-   "start": 1797246000000,
-   "end": null,
-   "platform": "",
-   "price": "",
-   "note": "镊子"
-  },
-  {
-   "key": "d8f839f1530dfb0b4",
-   "shop": "又木",
-   "name": "布丁船·黄紫渐变",
-   "start": 1797246000000,
-   "end": null,
-   "platform": "",
-   "price": "",
-   "note": "镊子"
   },
   {
    "key": "de145ff651f838a2d",
@@ -37839,61 +37919,6 @@
    "platform": "",
    "price": "",
    "note": "镊子 3.0 首发"
-  },
-  {
-   "tool": false,
-   "key": "sfc1918475cbfd58d",
-   "shop": "口袋山丘",
-   "series": "24.0",
-   "start": 1797246900000,
-   "end": null,
-   "platform": "",
-   "price": "",
-   "note": "24.0 补货"
-  },
-  {
-   "tool": false,
-   "key": "s1c2b0a524192522e",
-   "shop": "口袋山丘",
-   "series": "25.0",
-   "start": 1797246900000,
-   "end": null,
-   "platform": "",
-   "price": "",
-   "note": "25.0 上新"
-  },
-  {
-   "tool": false,
-   "key": "sdefdb753ae2cd313",
-   "shop": "口袋山丘",
-   "series": "26.0",
-   "start": 1797246900000,
-   "end": null,
-   "platform": "",
-   "price": "",
-   "note": "26.0 上新"
-  },
-  {
-   "tool": false,
-   "key": "se451b30b5d038781",
-   "shop": "碎纸片",
-   "series": "1.0",
-   "start": 1797247200000,
-   "end": null,
-   "platform": "",
-   "price": "",
-   "note": "1.0 上新（之前登的是 12-13 19:00）"
-  },
-  {
-   "tool": false,
-   "key": "s1cdedd9be315d644",
-   "shop": "小景浮生",
-   "series": "3.0",
-   "start": 1797249600000,
-   "end": null,
-   "platform": "",
-   "price": "",
-   "note": "3.0 开售"
   },
   {
    "tool": false,
