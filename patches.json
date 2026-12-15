@@ -1,7 +1,7 @@
 {
- "builtAt": 1797338619438,
- "name": "pwg",
- "title": "pwg · 词条更新：最近加了 悠米 西瓜猫、悠米 水果猫、喵呜 骑士城堡 等",
+ "builtAt": 1797355186247,
+ "name": "pwh",
+ "title": "pwh · 词条更新：最近加了 Juicy Room 喵喵木乃伊、悠米 西瓜猫、悠米 水果猫 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,26 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-3a607a90cb",
+   "name": "喵喵木乃伊",
+   "shop": "Juicy Room",
+   "series": "",
+   "films": "",
+   "desc": "",
+   "official": false,
+   "type": "工具",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "12-16 上新清单（用户 12-15 发）"
   },
   {
    "_id": "xhs-8491ee2cb8",
@@ -5789,8 +5809,8 @@
    "name": "团团圆圆年夜饭",
    "shop": "语闲",
    "series": "新年篇",
-   "films": "",
-   "desc": "",
+   "films": "高透膜",
+   "desc": "场景卡覆哑膜，保姆定位",
    "official": false,
    "type": "",
    "set": "",
@@ -5810,7 +5830,7 @@
    "shop": "语闲",
    "series": "新年篇",
    "films": "",
-   "desc": "",
+   "desc": "场景卡覆哑膜，保姆定位",
    "official": false,
    "type": "",
    "set": "",
@@ -5869,8 +5889,8 @@
    "name": "角落的宠物店",
    "shop": "语闲",
    "series": "方寸秘境35.0",
-   "films": "",
-   "desc": "",
+   "films": "高透膜",
+   "desc": "场景卡覆哑膜，保姆定位",
    "official": false,
    "type": "",
    "set": "",
@@ -5889,8 +5909,8 @@
    "name": "旧时光玩具屋",
    "shop": "语闲",
    "series": "方寸秘境34.0",
-   "films": "",
-   "desc": "",
+   "films": "亮膜",
+   "desc": "场景卡覆哑膜，保姆定位",
    "official": false,
    "type": "",
    "set": "",
@@ -6309,8 +6329,8 @@
    "name": "微缩工具箱",
    "shop": "纸上微光",
    "series": "2.0",
-   "films": "",
-   "desc": "",
+   "films": "特油亮膜",
+   "desc": "精雕刀模",
    "official": false,
    "type": "",
    "set": "",
@@ -6329,8 +6349,8 @@
    "name": "研究员的房子",
    "shop": "纸上微光",
    "series": "2.0",
-   "films": "",
-   "desc": "",
+   "films": "特油亮膜",
+   "desc": "精雕刀模",
    "official": false,
    "type": "",
    "set": "",
@@ -6349,14 +6369,14 @@
    "name": "去海边",
    "shop": "纸上微光",
    "series": "2.0",
-   "films": "",
-   "desc": "",
+   "films": "特油亮膜",
+   "desc": "精雕刀模",
    "official": false,
    "type": "",
    "set": "",
    "theme": "",
    "price": "13.8",
-   "size": "",
+   "size": "520×120mm",
    "sheets": "",
    "fit": "",
    "craft": "",
@@ -6369,14 +6389,14 @@
    "name": "码头与薯条",
    "shop": "纸上微光",
    "series": "2.0",
-   "films": "",
-   "desc": "",
+   "films": "特油亮膜",
+   "desc": "精雕刀模",
    "official": false,
    "type": "",
    "set": "",
    "theme": "",
    "price": "14.8",
-   "size": "",
+   "size": "450×155mm",
    "sheets": "",
    "fit": "",
    "craft": "",
@@ -29261,6 +29281,105 @@
     "films": "肤感膜",
     "price": "10.8"
    }
+  },
+  {
+   "shop": "小狗手造",
+   "name": "巷陌拾光",
+   "data": {
+    "films": "肤感膜",
+    "desc": "95%定位，全序号"
+   }
+  },
+  {
+   "shop": "小狗手造",
+   "name": "春日花园",
+   "data": {
+    "films": "肤感膜",
+    "desc": "95%定位，全序号"
+   }
+  },
+  {
+   "shop": "小狗手造",
+   "name": "贪玩小狗",
+   "data": {
+    "films": "肤感膜",
+    "desc": "95%定位，全序号"
+   }
+  },
+  {
+   "shop": "Happy girl",
+   "name": "提灯精灵",
+   "data": {
+    "desc": "直镊，细闪底，UV 打印"
+   }
+  },
+  {
+   "shop": "Happy girl",
+   "name": "花眠皇后",
+   "data": {
+    "desc": "直镊，细闪底，UV 打印"
+   }
+  },
+  {
+   "shop": "Happy girl",
+   "name": "月下献曲",
+   "data": {
+    "desc": "直镊，细闪底，UV 打印"
+   }
+  },
+  {
+   "shop": "Happy girl",
+   "name": "花中密语",
+   "data": {
+    "desc": "海豚，细闪底，UV 打印"
+   }
+  },
+  {
+   "shop": "Happy girl",
+   "name": "林中邂逅",
+   "data": {
+    "desc": "金羽，细闪底，UV 打印"
+   }
+  },
+  {
+   "shop": "漫享时光",
+   "name": "咖啡时光",
+   "data": {
+    "films": "特油亮膜",
+    "desc": "精刀模切，双面场景卡"
+   }
+  },
+  {
+   "shop": "漫享时光",
+   "name": "手帐时光",
+   "data": {
+    "films": "特油亮膜",
+    "desc": "精刀模切，双面场景卡"
+   }
+  },
+  {
+   "shop": "漫享时光",
+   "name": "缤纷西厨",
+   "data": {
+    "films": "特油亮膜",
+    "desc": "精刀模切，双面场景卡"
+   }
+  },
+  {
+   "shop": "漫享时光",
+   "name": "团团裁缝铺",
+   "data": {
+    "films": "特油亮膜",
+    "desc": "精刀模切，双面场景卡"
+   }
+  },
+  {
+   "shop": "漫享时光",
+   "name": "玩偶小居",
+   "data": {
+    "films": "特油亮膜",
+    "desc": "精刀模切，双面场景卡"
+   }
   }
  ],
  "shopRename": {
@@ -37763,6 +37882,76 @@
    "platform": "抖音",
    "price": "12.8",
    "note": "1.0（抖音商品页）"
+  },
+  {
+   "key": "d8cc0258d6651d458",
+   "shop": "Juicy Room",
+   "name": "喵喵木乃伊",
+   "start": 1797422400000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "镊子上新"
+  },
+  {
+   "key": "d0a23de7d29fbf731",
+   "shop": "三脚喵",
+   "name": "闪糖瓦楞",
+   "start": 1797418800000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "6.0 镊子补货（每个 IP 限购一支）"
+  },
+  {
+   "key": "da786cc631d66ea2e",
+   "shop": "漫享时光",
+   "name": "咖啡时光",
+   "start": 1797422400000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "1.0 补货"
+  },
+  {
+   "key": "ddb6061f5b961a356",
+   "shop": "漫享时光",
+   "name": "手帐时光",
+   "start": 1797422400000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "3.0 补货"
+  },
+  {
+   "key": "dab46a9bbe13bbe03",
+   "shop": "漫享时光",
+   "name": "缤纷西厨",
+   "start": 1797422400000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "4.0 补货"
+  },
+  {
+   "key": "ded32a1d5a0989790",
+   "shop": "漫享时光",
+   "name": "团团裁缝铺",
+   "start": 1797422400000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "4.0 补货"
+  },
+  {
+   "key": "d26ac9f6ec905c0c6",
+   "shop": "漫享时光",
+   "name": "玩偶小居",
+   "start": 1797422400000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "4.0 补货"
   }
  ],
  "dropsBySeries": [
@@ -38249,6 +38438,17 @@
    "platform": "抖音",
    "price": "19.8",
    "note": "镊子 3.0 水果猫、西瓜猫"
+  },
+  {
+   "tool": false,
+   "key": "se1d425fa4014c90e",
+   "shop": "纸上微光",
+   "series": "2.0",
+   "start": 1797422400000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "2.0 上新（all 前 3000 名赠冰箱贴）"
   }
  ],
  "shopStrip": "文创",
