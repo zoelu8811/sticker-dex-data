@@ -1,7 +1,7 @@
 {
- "builtAt": 1797323256023,
- "name": "pvz",
- "title": "pvz · 词条更新：最近加了 嘉画壹格 兔岛乐园、嘉画壹格 天使作业簿、饼干合伙人 尽头处 等",
+ "builtAt": 1797323667054,
+ "name": "pwa",
+ "title": "pwa · 词条更新：最近加了 回路 黑色童谣、嘉画壹格 兔岛乐园、嘉画壹格 天使作业簿 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,26 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-196e702cea",
+   "name": "黑色童谣",
+   "shop": "回路",
+   "series": "1.0",
+   "films": "特油亮膜",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "12.8",
+   "size": "281×201mm",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 商品页（用户 12-15 发）"
   },
   {
    "_id": "xhs-b7e7050ff1",
@@ -37153,6 +37173,16 @@
    "platform": "抖音",
    "price": "",
    "note": "首发"
+  },
+  {
+   "key": "da6c12476a6caf9b5",
+   "shop": "回路",
+   "name": "黑色童谣",
+   "start": 1797332400000,
+   "end": null,
+   "platform": "抖音",
+   "price": "12.8",
+   "note": "1.0（抖音商品页）"
   }
  ],
  "dropsBySeries": [
