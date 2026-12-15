@@ -1,7 +1,7 @@
 {
- "builtAt": 1797245336051,
- "name": "pvy",
- "title": "pvy · 词条更新：最近加了 饼干合伙人 尽头处、饼干合伙人 战斗时、饼干合伙人 蘑菇镇 等",
+ "builtAt": 1797323256023,
+ "name": "pvz",
+ "title": "pvz · 词条更新：最近加了 嘉画壹格 兔岛乐园、嘉画壹格 天使作业簿、饼干合伙人 尽头处 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,46 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-b7e7050ff1",
+   "name": "兔岛乐园",
+   "shop": "嘉画壹格",
+   "series": "5.0",
+   "films": "特油亮膜",
+   "desc": "双面定位",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "18.8",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 商品页（用户 12-15 发）"
+  },
+  {
+   "_id": "xhs-85a4fe91cc",
+   "name": "天使作业簿",
+   "shop": "嘉画壹格",
+   "series": "5.0",
+   "films": "特油亮膜",
+   "desc": "双面定位",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "13.8",
+   "size": "205×332mm",
+   "sheets": "贴纸×3",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 商品页（用户 12-15 发）"
   },
   {
    "_id": "xhs-021ac93d91",
@@ -3849,13 +3889,13 @@
    "name": "春日蜜语",
    "shop": "嘉画壹格",
    "series": "5.0",
-   "films": "",
-   "desc": "",
+   "films": "特油亮膜",
+   "desc": "双面定位",
    "official": false,
    "type": "",
    "set": "",
    "theme": "",
-   "price": "",
+   "price": "14.8",
    "size": "",
    "sheets": "",
    "fit": "",
@@ -36965,66 +37005,6 @@
    "note": "镊子开售"
   },
   {
-   "key": "d2f7c077ec6201e76",
-   "shop": "InfeelMe英菲",
-   "name": "千禧小屋",
-   "start": 1797213600000,
-   "end": null,
-   "platform": "",
-   "price": "",
-   "note": "我的小屋41.0"
-  },
-  {
-   "key": "d0f825b09f0df9b5a",
-   "shop": "InfeelMe英菲",
-   "name": "化妆室",
-   "start": 1797213600000,
-   "end": null,
-   "platform": "",
-   "price": "",
-   "note": "我的小屋41.0"
-  },
-  {
-   "key": "d8003d0c85b798234",
-   "shop": "InfeelMe英菲",
-   "name": "裂口女",
-   "start": 1797213600000,
-   "end": null,
-   "platform": "",
-   "price": "",
-   "note": "今日营业中66.0"
-  },
-  {
-   "key": "d83e0a7c4a8ba4a5b",
-   "shop": "InfeelMe英菲",
-   "name": "八尺大人",
-   "start": 1797213600000,
-   "end": null,
-   "platform": "",
-   "price": "",
-   "note": "今日营业中66.0"
-  },
-  {
-   "key": "d81eb3c0fb85fbddf",
-   "shop": "InfeelMe英菲",
-   "name": "星际冒险",
-   "start": 1797213600000,
-   "end": null,
-   "platform": "",
-   "price": "",
-   "note": "今日营业中74.0"
-  },
-  {
-   "key": "db913270e40d2a555",
-   "shop": "InfeelMe英菲",
-   "name": "迷宫奇遇",
-   "start": 1797213600000,
-   "end": null,
-   "platform": "",
-   "price": "",
-   "note": "今日营业中74.0"
-  },
-  {
    "key": "d04fd9260db286fa9",
    "shop": "安宠",
    "name": "奶雾浅秋咖",
@@ -37219,28 +37199,6 @@
    "platform": "抖音",
    "price": "",
    "note": "特油2.0 开售"
-  },
-  {
-   "tool": false,
-   "key": "s9119ff0cf522feb1",
-   "shop": "碎纸片",
-   "series": "1.0",
-   "start": 1797159600000,
-   "end": null,
-   "platform": "",
-   "price": "",
-   "note": "1.0 上新"
-  },
-  {
-   "tool": false,
-   "key": "s5edaa1d7d4650825",
-   "shop": "纸上微光",
-   "series": "2.0",
-   "start": 1797159600000,
-   "end": null,
-   "platform": "",
-   "price": "",
-   "note": "2.0 上新"
   },
   {
    "tool": false,
@@ -37670,6 +37628,17 @@
    "platform": "抖音",
    "price": "6.9",
    "note": "地下城 1.0（抖音商品页）"
+  },
+  {
+   "tool": false,
+   "key": "sa1c69e27f576ec4b",
+   "shop": "嘉画壹格",
+   "series": "5.0",
+   "start": 1797503400000,
+   "end": null,
+   "platform": "抖音",
+   "price": "",
+   "note": "5.0 天使作业簿、春日蜜语、兔岛乐园（抖音商品页）"
   }
  ],
  "shopStrip": "文创",
