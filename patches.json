@@ -1,7 +1,7 @@
 {
- "builtAt": 1797402796617,
- "name": "pwk",
- "title": "pwk · 词条更新：最近加了 箱月笺 镰仓侦探小镇、箱月笺 市井万象、箱月笺 农家别院 等",
+ "builtAt": 1797402824318,
+ "name": "pwl",
+ "title": "pwl · 词条更新：最近加了 湘月笺 镰仓侦探小镇、湘月笺 市井万象、湘月笺 农家别院 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1105,9 +1105,9 @@
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
   },
   {
-   "_id": "xhs-6014dcc5a0",
+   "_id": "xhs-581dbdc8d5",
    "name": "镰仓侦探小镇",
-   "shop": "箱月笺",
+   "shop": "湘月笺",
    "series": "1.0",
    "films": "",
    "desc": "",
@@ -1125,9 +1125,9 @@
    "src": "商品页截图（用户 12-16 发）"
   },
   {
-   "_id": "xhs-0f46420642",
+   "_id": "xhs-e9887faccb",
    "name": "市井万象",
-   "shop": "箱月笺",
+   "shop": "湘月笺",
    "series": "1.0",
    "films": "",
    "desc": "",
@@ -1145,9 +1145,9 @@
    "src": "商品页截图（用户 12-16 发）"
   },
   {
-   "_id": "xhs-e1dfa7db33",
+   "_id": "xhs-e3dd61bd31",
    "name": "农家别院",
-   "shop": "箱月笺",
+   "shop": "湘月笺",
    "series": "1.0",
    "films": "",
    "desc": "",
@@ -28103,7 +28103,10 @@
   "xhs-49cb4fbd11",
   "xhs-9a4130c57f",
   "xhs-6658d016e6",
-  "xhs-5a1931c9ce"
+  "xhs-5a1931c9ce",
+  "xhs-6014dcc5a0",
+  "xhs-0f46420642",
+  "xhs-e1dfa7db33"
  ],
  "fill": [
   {
