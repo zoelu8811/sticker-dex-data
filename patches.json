@@ -1,7 +1,7 @@
 {
- "builtAt": 1797403897233,
- "name": "pwn",
- "title": "pwn · 词条更新：最近加了 狗时运 我见青山多妩媚、乌托邦造景局 拾光杂货铺、乌托邦造景局 圣诞准备中 等",
+ "builtAt": 1797404182776,
+ "name": "pwo",
+ "title": "pwo · 词条更新：最近加了 凌墨 入煞重制版、凌墨 逃不出的局、狗时运 我见青山多妩媚 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,46 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-71fa7bdbf6",
+   "name": "入煞重制版",
+   "shop": "凌墨",
+   "series": "4.0",
+   "films": "特油亮膜",
+   "desc": "刀模精切，全数字编号",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "13.9",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 商品页（用户 12-16 发）"
+  },
+  {
+   "_id": "xhs-a6ea8407d9",
+   "name": "逃不出的局",
+   "shop": "凌墨",
+   "series": "4.0",
+   "films": "特油亮膜",
+   "desc": "刀模精切，全数字编号",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "13.9",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 商品页（用户 12-16 发）"
   },
   {
    "_id": "xhs-a710183d12",
@@ -38743,6 +38783,17 @@
    "platform": "抖音",
    "price": "",
    "note": "1.0 圣诞准备中、拾光杂货铺 开售"
+  },
+  {
+   "tool": false,
+   "key": "sae9e611ae4f07ce0",
+   "shop": "凌墨",
+   "series": "4.0",
+   "start": 1798282800000,
+   "end": null,
+   "platform": "抖音",
+   "price": "",
+   "note": "4.0 逃不出的局、入煞重制版 开售"
   }
  ],
  "shopStrip": "文创",
