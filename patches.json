@@ -1,7 +1,7 @@
 {
- "builtAt": 1797404254082,
- "name": "pwp",
- "title": "pwp · 词条更新：最近加了 子亦 霜月呢喃、子亦 萤光之森、凌墨 入煞重制版 等",
+ "builtAt": 1797404288122,
+ "name": "pwq",
+ "title": "pwq · 词条更新：最近加了 子亦 霜月呢喃、子亦 萤光之森、凌墨 入煞重制版 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -38834,6 +38834,61 @@
    "platform": "抖音",
    "price": "",
    "note": "4.0 逃不出的局、入煞重制版 开售"
+  },
+  {
+   "tool": false,
+   "key": "s9f84958dde5a8bba",
+   "shop": "子亦",
+   "series": "13.0",
+   "start": 1797472800000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "13.0 上新"
+  },
+  {
+   "tool": false,
+   "key": "s915b9d516d7ebadb",
+   "shop": "月光夏",
+   "series": "6.0",
+   "start": 1797505200000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "6.0 上新"
+  },
+  {
+   "tool": true,
+   "key": "sa4cfdcb06c7420ec",
+   "shop": "咔米酱",
+   "series": "2.0",
+   "start": 1797505500000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "镊子 2.0 上新"
+  },
+  {
+   "tool": false,
+   "key": "s63342133347c1932",
+   "shop": "笔笔鸭",
+   "series": "5.0",
+   "start": 1797506100000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "5.0 补货"
+  },
+  {
+   "tool": false,
+   "key": "s94f3a7b8d7ab0122",
+   "shop": "笔笔鸭",
+   "series": "9.0",
+   "start": 1797506100000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "9.0 补货"
   }
  ],
  "shopStrip": "文创",
