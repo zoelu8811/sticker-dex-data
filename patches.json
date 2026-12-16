@@ -1,7 +1,7 @@
 {
- "builtAt": 1797402875842,
- "name": "pwm",
- "title": "pwm · 词条更新：最近加了 乌托邦造景局 拾光杂货铺、乌托邦造景局 圣诞准备中、湘月笺 镰仓侦探小镇 等",
+ "builtAt": 1797403897233,
+ "name": "pwn",
+ "title": "pwn · 词条更新：最近加了 狗时运 我见青山多妩媚、乌托邦造景局 拾光杂货铺、乌托邦造景局 圣诞准备中 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,26 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-a710183d12",
+   "name": "我见青山多妩媚",
+   "shop": "狗时运",
+   "series": "1.0",
+   "films": "亮膜",
+   "desc": "双面印刷，全定位",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "257×182mm",
+   "sheets": "PET×4",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "小红书 狗时运 图透（用户 12-16 发）"
   },
   {
    "_id": "xhs-dc41fbda83",
