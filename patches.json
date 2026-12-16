@@ -1,7 +1,7 @@
 {
- "builtAt": 1797402824318,
- "name": "pwl",
- "title": "pwl · 词条更新：最近加了 湘月笺 镰仓侦探小镇、湘月笺 市井万象、湘月笺 农家别院 等",
+ "builtAt": 1797402875842,
+ "name": "pwm",
+ "title": "pwm · 词条更新：最近加了 乌托邦造景局 拾光杂货铺、乌托邦造景局 圣诞准备中、湘月笺 镰仓侦探小镇 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,46 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-dc41fbda83",
+   "name": "拾光杂货铺",
+   "shop": "乌托邦造景局",
+   "series": "1.0",
+   "films": "",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "11.9",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 商品页（用户 12-16 发）"
+  },
+  {
+   "_id": "xhs-c5c40afcfa",
+   "name": "圣诞准备中",
+   "shop": "乌托邦造景局",
+   "series": "1.0",
+   "films": "",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "9.9",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "抖音 商品页（用户 12-16 发）"
   },
   {
    "_id": "xhs-581dbdc8d5",
@@ -38672,6 +38712,17 @@
    "platform": "",
    "price": "",
    "note": "2.0 上新（all 前 3000 名赠冰箱贴）"
+  },
+  {
+   "tool": false,
+   "key": "sbc445c81c1a853b2",
+   "shop": "乌托邦造景局",
+   "series": "1.0",
+   "start": 1797593400000,
+   "end": null,
+   "platform": "抖音",
+   "price": "",
+   "note": "1.0 圣诞准备中、拾光杂货铺 开售"
   }
  ],
  "shopStrip": "文创",
