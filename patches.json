@@ -1,7 +1,7 @@
 {
- "builtAt": 1797404288122,
- "name": "pwq",
- "title": "pwq · 词条更新：最近加了 子亦 霜月呢喃、子亦 萤光之森、凌墨 入煞重制版 等",
+ "builtAt": 1797414609426,
+ "name": "pwr",
+ "title": "pwr · 词条更新：最近加了 子亦 霜月呢喃、子亦 萤光之森、凌墨 逃不出的局 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1143,26 +1143,6 @@
    "pieces": "",
    "artist": "",
    "src": "小红书 子亦 图透（用户 12-16 发）"
-  },
-  {
-   "_id": "xhs-71fa7bdbf6",
-   "name": "入煞重制版",
-   "shop": "凌墨",
-   "series": "4.0",
-   "films": "特油亮膜",
-   "desc": "刀模精切，全数字编号",
-   "official": false,
-   "type": "",
-   "set": "",
-   "theme": "",
-   "price": "13.9",
-   "size": "",
-   "sheets": "",
-   "fit": "",
-   "craft": "",
-   "pieces": "",
-   "artist": "",
-   "src": "抖音 商品页（用户 12-16 发）"
   },
   {
    "_id": "xhs-a6ea8407d9",
@@ -28246,7 +28226,8 @@
   "xhs-5a1931c9ce",
   "xhs-6014dcc5a0",
   "xhs-0f46420642",
-  "xhs-e1dfa7db33"
+  "xhs-e1dfa7db33",
+  "xhs-71fa7bdbf6"
  ],
  "fill": [
   {
@@ -29752,6 +29733,14 @@
    "name": "10号",
    "data": {
     "desc": "金羽镊"
+   }
+  },
+  {
+   "shop": "凌墨",
+   "name": "入煞",
+   "data": {
+    "films": "特油亮膜",
+    "desc": "刀模精切，全数字编号"
    }
   }
  ],
@@ -38102,6 +38091,16 @@
    "expect": {
     "name": "10号金羽",
     "series": "6.0"
+   }
+  },
+  {
+   "shop": "凌墨",
+   "name": "入煞",
+   "data": {
+    "series": "4.0"
+   },
+   "expect": {
+    "series": "微恐1.0"
    }
   }
  ],
