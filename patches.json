@@ -1,7 +1,7 @@
 {
- "builtAt": 1797404182776,
- "name": "pwo",
- "title": "pwo · 词条更新：最近加了 凌墨 入煞重制版、凌墨 逃不出的局、狗时运 我见青山多妩媚 等",
+ "builtAt": 1797404254082,
+ "name": "pwp",
+ "title": "pwp · 词条更新：最近加了 子亦 霜月呢喃、子亦 萤光之森、凌墨 入煞重制版 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,46 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-079dd132f9",
+   "name": "霜月呢喃",
+   "shop": "子亦",
+   "series": "14.0",
+   "films": "冷烫镭射银",
+   "desc": "素材编号，99%定位",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "A4",
+   "sheets": "贴纸×3",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "小红书 子亦 图透（用户 12-16 发）"
+  },
+  {
+   "_id": "xhs-f8591fb748",
+   "name": "萤光之森",
+   "shop": "子亦",
+   "series": "14.0",
+   "films": "冷烫镭射银",
+   "desc": "素材编号，99%定位",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "",
+   "size": "A4",
+   "sheets": "贴纸×3",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "小红书 子亦 图透（用户 12-16 发）"
   },
   {
    "_id": "xhs-71fa7bdbf6",
