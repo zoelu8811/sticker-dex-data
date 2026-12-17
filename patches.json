@@ -1,7 +1,7 @@
 {
- "builtAt": 1797480559677,
- "name": "pwx",
- "title": "pwx · 词条更新：最近加了 月光夏 微风、月光夏 栖月、月光夏 中世纪小镇 等",
+ "builtAt": 1797487750228,
+ "name": "pwy",
+ "title": "pwy · 词条更新：最近加了 糊涂龙 晴天有售、糊涂龙 雨后彩虹、月光夏 微风 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,46 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-638f6d6288",
+   "name": "晴天有售",
+   "shop": "糊涂龙",
+   "series": "27.0",
+   "films": "",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "13.8",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "糊涂龙 选款截图（用户 12-17 发）"
+  },
+  {
+   "_id": "xhs-a5d6ac0cb7",
+   "name": "雨后彩虹",
+   "shop": "糊涂龙",
+   "series": "27.0",
+   "films": "",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "14.8",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "糊涂龙 选款截图（用户 12-17 发）"
   },
   {
    "_id": "xhs-fb6f93ba10",
@@ -39334,6 +39374,17 @@
    "platform": "",
    "price": "15.8",
    "note": "1.0 稻田派对、叠屋漫记"
+  },
+  {
+   "tool": false,
+   "key": "s4a92d948a1851bca",
+   "shop": "糊涂龙",
+   "series": "27.0",
+   "start": 1798196400000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "27.0 雨后彩虹、晴天有售"
   }
  ],
  "shopStrip": "文创",
