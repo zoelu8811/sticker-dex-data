@@ -1,7 +1,7 @@
 {
- "builtAt": 1797487750228,
- "name": "pwy",
- "title": "pwy · 词条更新：最近加了 糊涂龙 晴天有售、糊涂龙 雨后彩虹、月光夏 微风 等",
+ "builtAt": 1797490517585,
+ "name": "pwz",
+ "title": "pwz · 词条更新：最近加了 醒醒 移动城堡、醒醒 环球游乐园、醒醒 月下花町 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,66 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-86601c8bda",
+   "name": "移动城堡",
+   "shop": "醒醒",
+   "series": "10.0",
+   "films": "",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "13.9",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "小奎",
+   "src": "醒醒 选款截图（用户 12-17 发）"
+  },
+  {
+   "_id": "xhs-7d542f5d93",
+   "name": "环球游乐园",
+   "shop": "醒醒",
+   "series": "10.0",
+   "films": "",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "13.9",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "小奎",
+   "src": "醒醒 选款截图（用户 12-17 发）"
+  },
+  {
+   "_id": "xhs-e41a4ce527",
+   "name": "月下花町",
+   "shop": "醒醒",
+   "series": "10.0",
+   "films": "",
+   "desc": "",
+   "official": false,
+   "type": "",
+   "set": "",
+   "theme": "",
+   "price": "16.9",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "醒醒 选款截图（用户 12-17 发）"
   },
   {
    "_id": "xhs-638f6d6288",
@@ -30336,6 +30396,13 @@
    "data": {
     "price": "15.8"
    }
+  },
+  {
+   "shop": "醒醒",
+   "name": "太白醉歌行",
+   "data": {
+    "artist": "小奎"
+   }
   }
  ],
  "shopRename": {
@@ -39385,6 +39452,17 @@
    "platform": "",
    "price": "",
    "note": "27.0 雨后彩虹、晴天有售"
+  },
+  {
+   "tool": false,
+   "key": "s7c8a0356da8c614b",
+   "shop": "醒醒",
+   "series": "10.0",
+   "start": 1797937200000,
+   "end": null,
+   "platform": "",
+   "price": "",
+   "note": "10.0 月下花町、环球游乐园、移动城堡"
   }
  ],
  "shopStrip": "文创",
