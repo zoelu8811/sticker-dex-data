@@ -1,7 +1,7 @@
 {
- "builtAt": 1797480091079,
- "name": "pwu",
- "title": "pwu · 词条更新：最近加了 月光夏 中世纪小镇、月光夏 缝梦工厂、月光夏 落日托斯卡纳 等",
+ "builtAt": 1797480121921,
+ "name": "pwv",
+ "title": "pwv · 词条更新：最近加了 月光夏 微风、月光夏 栖月、月光夏 中世纪小镇 等",
  "update": [
   {
    "id": "xhs-0ff9e55a53",
@@ -1103,6 +1103,46 @@
    "craft": "PET",
    "theme": "街景店铺",
    "src": "https://post.smzdm.com/p/a3mo3qdk/"
+  },
+  {
+   "_id": "xhs-fb6f93ba10",
+   "name": "微风",
+   "shop": "月光夏",
+   "series": "",
+   "films": "",
+   "desc": "",
+   "official": false,
+   "type": "工具",
+   "set": "",
+   "theme": "",
+   "price": "14.8",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "月光夏 镊子选款截图（用户 12-17 发）"
+  },
+  {
+   "_id": "xhs-4d19906181",
+   "name": "栖月",
+   "shop": "月光夏",
+   "series": "",
+   "films": "",
+   "desc": "",
+   "official": false,
+   "type": "工具",
+   "set": "",
+   "theme": "",
+   "price": "14.8",
+   "size": "",
+   "sheets": "",
+   "fit": "",
+   "craft": "",
+   "pieces": "",
+   "artist": "",
+   "src": "月光夏 镊子选款截图（用户 12-17 发）"
   },
   {
    "_id": "xhs-18553b9aaf",
